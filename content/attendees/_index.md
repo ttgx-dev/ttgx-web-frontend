@@ -44,32 +44,32 @@ All badge options include admission to the convention during the applicable date
 <!-- TODO: Replace the Deluxe and All-In visual placeholders with product mockups at assets/images/merch/ttgx-deluxe-merch.webp and assets/images/merch/ttgx-all-in-merch.webp (1200x900 px each). -->
 <div class="ttgx-attendee-pricing">
   <article class="ttgx-price-card">
-    <h3>3-Day Base — $50</h3>
+    <h3>3-Day Base</h3>
+    <p class="ttgx-price">$50</p>
     <p>Admission for all three days, four giveaway entries, and a collectible TTGX meeple set.</p>
-    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day Base</a>
-    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    <a class="ttgx-button" aria-label="Buy 3-Day Base badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Badge</a>
   </article>
   <article class="ttgx-price-card">
+    <h3>3-Day Deluxe</h3>
+    <p class="ttgx-price">$100</p>
     <p class="ttgx-price-label">Early Bird through Dec 31</p>
-    <h3>3-Day Deluxe — $100</h3>
     <p>Full weekend admission and five giveaway entries.</p>
     <div class="ttgx-merch-visual" aria-label="Deluxe merchandise: tote bag, dice bag, pin, coin, and collectible meeple set">
       <span>Tote Bag</span><span>Dice Bag</span><span>Pin</span><span>Coin</span><span>Meeple Set</span>
     </div>
     <p>Includes the tote bag, dice bag, collectible TTGX pin, coin, and meeple set.</p>
-    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day Deluxe</a>
-    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    <a class="ttgx-button" aria-label="Buy 3-Day Deluxe badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Badge</a>
   </article>
   <article class="ttgx-price-card ttgx-price-card--featured">
+    <h3>3-Day All-In</h3>
+    <p class="ttgx-price">$150</p>
     <p class="ttgx-price-label">Early Bird through Dec 31</p>
-    <h3>3-Day All-In — $150</h3>
     <p>Full weekend admission, six giveaway entries, the full Deluxe merchandise bundle, priority badge pickup, and access to a supporter appreciation event.</p>
     <div class="ttgx-merch-visual" aria-label="All-In includes the Deluxe tote bag, dice bag, pin, coin, and collectible meeple set">
       <span>Tote Bag</span><span>Dice Bag</span><span>Pin</span><span>Coin</span><span>Meeple Set</span>
     </div>
     <p>Includes All-In event registration starting February 19, 2027.</p>
-    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day All-In</a>
-    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    <a class="ttgx-button" aria-label="Buy 3-Day All-In badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Badge</a>
   </article>
 </div>
 
@@ -80,9 +80,9 @@ All badge options include admission to the convention during the applicable date
     <li><strong>Saturday Only — $30:</strong> Saturday, April 17, from 8 AM - midnight, plus one giveaway entry.</li>
     <li><strong>Sunday Only — $20:</strong> Sunday, April 18, from 8 AM - 4 PM, plus one giveaway entry.</li>
   </ul>
-  <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Single-Day Badges</a>
-  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+  <a class="ttgx-button" aria-label="Buy Single-Day badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Badge</a>
 </div>
+<p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
 
 Badges are refundable and transferable until April 15, 2027, one day before the first day of TTGX. Refunds are subject to a 6% processing fee and are issued to the original payment method. Transfer requests must come from the original purchaser and include the new attendee's full name and email address. No-shows are not eligible for refunds. 
 
