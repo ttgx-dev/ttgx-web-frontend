@@ -5,10 +5,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 Twin Cities Tabletop Games Expo is a Minnesota tabletop gaming convention taking place April 16-18, 2027, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430.
 
 ### What to Expect
@@ -36,21 +32,57 @@ The exhibit hall is open during these hours:
 
 All badge options include admission to the convention during the applicable dates. Taxes and Tabletop.Events fees are added at checkout.
 
-<br />
+<aside class="ttgx-early-callout">
+  <h3>Why Buy Early?</h3>
+  <ul>
+    <li>Lock in Early Bird Deluxe and All-In rates before December 31.</li>
+    <li>Get automatic entry into every remaining monthly game giveaway.</li>
+    <li>All-In badge holders get early event registration starting February 19, before the schedule and general registration open February 26, 2027.</li>
+  </ul>
+</aside>
 
-{{< hextra/hero-button text="Buy Badges" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes" >}}
+<!-- TODO: Replace the Deluxe and All-In visual placeholders with product mockups at assets/images/merch/ttgx-deluxe-merch.webp and assets/images/merch/ttgx-all-in-merch.webp (1200x900 px each). -->
+<div class="ttgx-attendee-pricing">
+  <article class="ttgx-price-card">
+    <h3>3-Day Base — $50</h3>
+    <p>Admission for all three days, four giveaway entries, and a collectible TTGX meeple set.</p>
+    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day Base</a>
+    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+  </article>
+  <article class="ttgx-price-card">
+    <p class="ttgx-price-label">Early Bird through Dec 31</p>
+    <h3>3-Day Deluxe — $100</h3>
+    <p>Full weekend admission and five giveaway entries.</p>
+    <div class="ttgx-merch-visual" aria-label="Deluxe merchandise: tote bag, dice bag, pin, coin, and collectible meeple set">
+      <span>Tote Bag</span><span>Dice Bag</span><span>Pin</span><span>Coin</span><span>Meeple Set</span>
+    </div>
+    <p>Includes the tote bag, dice bag, collectible TTGX pin, coin, and meeple set.</p>
+    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day Deluxe</a>
+    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+  </article>
+  <article class="ttgx-price-card ttgx-price-card--featured">
+    <p class="ttgx-price-label">Early Bird through Dec 31</p>
+    <h3>3-Day All-In — $150</h3>
+    <p>Full weekend admission, six giveaway entries, the full Deluxe merchandise bundle, priority badge pickup, and access to a supporter appreciation event.</p>
+    <div class="ttgx-merch-visual" aria-label="All-In includes the Deluxe tote bag, dice bag, pin, coin, and collectible meeple set">
+      <span>Tote Bag</span><span>Dice Bag</span><span>Pin</span><span>Coin</span><span>Meeple Set</span>
+    </div>
+    <p>Includes All-In event registration starting February 19, 2027.</p>
+    <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day All-In</a>
+    <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+  </article>
+</div>
 
-**Full weekend badges**
-
-- **3 Day Base - $50:** Admission for all three days, four giveaway entries, and a collectible TTGX meeple set.
-- **3 Day Deluxe - $100:** Full weekend admission, five giveaway entries, a tote bag, dice bag, and collectible TTGX pin, coin, and meeple set.
-- **3 Day All-In - $150:** Full weekend admission, six giveaway entries, the Deluxe merchandise bundle, All-In event registration starting February 19th, 2027, priority badge pickup, and access to a supporter appreciation event.
-
-**Single-day badges**
-
-- **Friday Only - $20:** Friday, April 16, from 12 PM - midnight, plus one giveaway entry.
-- **Saturday Only - $30:** Saturday, April 17, from 8 AM - midnight, plus one giveaway entry.
-- **Sunday Only - $20:** Sunday, April 18, from 8 AM - 4 PM, plus one giveaway entry.
+<div class="ttgx-single-day">
+  <h3>Single-Day Badges</h3>
+  <ul>
+    <li><strong>Friday Only — $20:</strong> Friday, April 16, from 12 PM - midnight, plus one giveaway entry.</li>
+    <li><strong>Saturday Only — $30:</strong> Saturday, April 17, from 8 AM - midnight, plus one giveaway entry.</li>
+    <li><strong>Sunday Only — $20:</strong> Sunday, April 18, from 8 AM - 4 PM, plus one giveaway entry.</li>
+  </ul>
+  <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Single-Day Badges</a>
+  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+</div>
 
 Badges are refundable and transferable until April 15, 2027, one day before the first day of TTGX. Refunds are subject to a 6% processing fee and are issued to the original payment method. Transfer requests must come from the original purchaser and include the new attendee's full name and email address. No-shows are not eligible for refunds. 
 

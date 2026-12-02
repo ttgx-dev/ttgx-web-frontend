@@ -1,6 +1,6 @@
 ---
-title: "Combinatarial Games Company"
-description: Combinatarial Games Company makes Chess Cubes, a chess-variant game played with cube-shaped pieces.
+title: "Combinatorial Games Company"
+description: Combinatorial Games Company makes Chess Cubes, a chess-variant game played with cube-shaped pieces.
 toc: false
 type: blog
 sidebar:
@@ -11,9 +11,9 @@ build:
 
 <head><link rel="stylesheet" href="/styles.css"></head>
 
-{{< exhibitor-image image="images/exhibitors/combinatorial games company.png" alt="Combinatarial Games Company" >}}
+{{< exhibitor-image image="images/exhibitors/combinatorial games company.png" alt="Combinatorial Games Company" >}}
 
-[Visit the Combinatarial Games Company website](http://chesscubes.com)
+[Visit the Combinatorial Games Company website](http://chesscubes.com)
 
 Chess Cubes are cube-shaped chess pieces that move like the piece shown on the top of the cube. A Chess Cube can be every different kind of chess piece.
 
@@ -22,5 +22,5 @@ Chess Cubes are cube-shaped chess pieces that move like the piece shown on the t
 
 ## Social Media
 
-Combinatarial Games Company is not currently active on social media.
+Combinatorial Games Company is not currently active on social media.
 

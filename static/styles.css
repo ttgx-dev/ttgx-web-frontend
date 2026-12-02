@@ -15,7 +15,244 @@ article {
     background-color: rgba(255,255,255,0.90);
 }
 
+.hextra-banner {
+    background: #016183;
+    color: #fff;
+}
+
+.hextra-banner a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+.hextra-nav-menu-toggle:hover + .hextra-nav-menu-items,
+.hextra-nav-menu-toggle:focus-within + .hextra-nav-menu-items,
+.hextra-nav-menu-items:hover {
+    display: block;
+}
+
+.hextra-nav-menu-toggle:hover + .hextra-nav-menu-items,
+.hextra-nav-menu-toggle:focus-within + .hextra-nav-menu-items {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    z-index: 1000;
+    transform: translateX(-50%);
+}
+
+.hextra-nav-container nav > a[href*="tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes"] {
+    border-radius: 0.4rem;
+    background: #016183;
+    color: #fff;
+    font-weight: 700;
+    padding: 0.55rem 0.85rem;
+}
+
+.ttgx-checkout-note {
+    color: #4b5563;
+    font-size: 0.82rem;
+    line-height: 1.45;
+    margin: 0.7rem 0 0;
+}
+
+.ttgx-highlights,
+.ttgx-perks {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 2rem 0;
+}
+
+.ttgx-highlights > div,
+.ttgx-perks > div {
+    align-items: center;
+    background: #fff;
+    border: 1px solid #d5e0e5;
+    border-radius: 0.7rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 6rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+.ttgx-highlights strong,
+.ttgx-perks strong {
+    color: #075b77;
+    font-size: 1.05rem;
+}
+
+.ttgx-highlights span,
+.ttgx-perks span {
+    color: #4b5563;
+    font-size: 0.9rem;
+}
+
+.ttgx-badge-section {
+    margin: 2.5rem 0;
+    scroll-margin-top: 6rem;
+}
+
+.ttgx-pricing-grid,
+.ttgx-attendee-pricing {
+    display: grid;
+    gap: 1rem;
+    margin: 1.25rem 0;
+}
+
+.ttgx-pricing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ttgx-attendee-pricing {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+}
+
+.ttgx-price-card {
+    background: #fff;
+    border: 1px solid #d5e0e5;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1.25rem;
+}
+
+.ttgx-price-card h3 {
+    margin: 0;
+}
+
+.ttgx-price {
+    color: #075b77;
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin: 0.5rem 0;
+}
+
+.ttgx-price span {
+    color: #4b5563;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.ttgx-price-label {
+    align-self: flex-start;
+    background: #fff0c2;
+    border-radius: 999px;
+    color: #6b4700;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin: 0 0 0.5rem;
+    padding: 0.25rem 0.65rem;
+}
+
+.ttgx-price-card--featured {
+    border: 2px solid #016183;
+    box-shadow: 0 0.35rem 1.25rem rgba(1, 97, 131, 0.12);
+}
+
+.ttgx-button {
+    background: #016183;
+    border: 1px solid #016183;
+    border-radius: 0.4rem;
+    color: #fff !important;
+    display: inline-block;
+    font-weight: 700;
+    margin-top: auto;
+    padding: 0.65rem 0.9rem;
+    text-align: center;
+    text-decoration: none !important;
+}
+
+.ttgx-button:hover,
+.ttgx-button:focus-visible {
+    background: #014b66;
+}
+
+.ttgx-perks {
+    background: #e4f2f6;
+    border-radius: 0.75rem;
+    padding: 1rem;
+}
+
+.ttgx-perks > div {
+    background: transparent;
+    border: 0;
+    min-height: 4rem;
+    padding: 0.5rem;
+}
+
+.ttgx-early-callout {
+    background: #fff6dc;
+    border: 1px solid #e8c86d;
+    border-left: 5px solid #d59b16;
+    border-radius: 0.6rem;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+}
+
+.ttgx-early-callout h3 {
+    margin-top: 0;
+}
+
+.ttgx-early-callout ul {
+    margin-bottom: 0;
+}
+
+.ttgx-merch-visual {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.5rem 0;
+}
+
+.ttgx-merch-visual span {
+    align-items: center;
+    background: #eaf3f6;
+    border: 1px solid #c5dbe3;
+    border-radius: 0.45rem;
+    color: #075b77;
+    display: inline-flex;
+    font-size: 0.78rem;
+    font-weight: 700;
+    justify-content: center;
+    min-height: 2.4rem;
+    padding: 0.35rem 0.55rem;
+}
+
+.ttgx-single-day {
+    background: #fff;
+    border: 1px solid #d5e0e5;
+    border-radius: 0.75rem;
+    margin: 1.25rem 0 2rem;
+    padding: 1.25rem;
+}
+
+.ttgx-single-day .ttgx-button {
+    margin-top: 0;
+}
+
+.ttgx-footer-copyright {
+    color: #4b5563;
+    font-size: 0.75rem;
+    margin: 1rem 0;
+}
+
 /* Hide search until we have actual pages to search */
 .hextra-search-input {
     display: none;
+}
+
+@media (max-width: 767px) {
+    .ttgx-highlights,
+    .ttgx-perks,
+    .ttgx-pricing-grid,
+    .ttgx-attendee-pricing {
+        grid-template-columns: 1fr;
+    }
+
+    .ttgx-perks {
+        gap: 0.25rem;
+    }
 }

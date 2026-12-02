@@ -7,7 +7,6 @@ description: An annual tabletop gaming convention featuring a large exhibit hall
 ---
 
 <head>
-    <link rel="stylesheet" href="/styles.css">
     <link rel="preconnect" href="https://assets.brevo.com" crossorigin="">
     <link rel="preconnect" href="https://bd3f8dd0.sibforms.com" crossorigin="">
 </head>
@@ -28,12 +27,55 @@ An annual tabletop gaming convention featuring a large exhibit hall with local g
 {{< hextra/feature-grid cols="1" >}}
   {{< hextra/hero-button style="background-color: #016183; border-color: #016183;" text="Buy Badges" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes" >}}
 {{< /hextra/feature-grid >}}
+<p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+
+<section class="ttgx-highlights" aria-label="Attendee highlights">
+  <div><strong>13,000 Sq. Ft.</strong><span>Exhibit Hall</span></div>
+  <div><strong>Huge</strong><span>Free-Play Library</span></div>
+  <div><strong>Scheduled</strong><span>Tournaments &amp; RPGs</span></div>
+</section>
 
 Come join TTGX in connecting with the culture behind the scenes: publishers and designers of your favorite games, local indies in your city, and the board gaming communities that tie it all together.
 
 Minnesota and the Midwest are powerhouses of board game business and culture, hosting world-class publishers, unbeatable conventions, and a long and storied history of playing tabletop games. TTGX brings them front and center.
 
 Join us for scheduled and free play board games, card games, big-game events, giveaways, local board game communities, and a one-of-a-kind exhibitor hall packed with local publishers big and small!
+
+<section class="ttgx-badge-section" id="badges">
+  <h2>Choose Your Badge</h2>
+  <p>All badges include admission for the dates covered. Taxes and Tabletop.Events fees are added at checkout.</p>
+  <div class="ttgx-pricing-grid">
+    <article class="ttgx-price-card">
+      <h3>Single Day</h3>
+      <p class="ttgx-price">$20<span>+</span></p>
+      <p>Friday and Sunday badges start at $20; Saturday is $30. Includes one giveaway entry.</p>
+      <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Single-Day Badges</a>
+      <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    </article>
+    <article class="ttgx-price-card">
+      <h3>3-Day Base</h3>
+      <p class="ttgx-price">$50</p>
+      <p>Full weekend admission, four giveaway entries, and a collectible TTGX meeple set.</p>
+      <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy 3-Day Base</a>
+      <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    </article>
+    <article class="ttgx-price-card ttgx-price-card--featured">
+      <p class="ttgx-price-label">Early Bird through Dec 31</p>
+      <h3>Deluxe / All-In</h3>
+      <p class="ttgx-price">$100 <span>Deluxe</span></p>
+      <p class="ttgx-price">$150 <span>All-In</span></p>
+      <p>Deluxe includes five giveaway entries and the merch bundle. All-In adds six entries, early event registration, priority pickup, and a supporter appreciation event.</p>
+      <a class="ttgx-button" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes">Buy Deluxe or All-In</a>
+      <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+    </article>
+  </div>
+</section>
+
+<section class="ttgx-perks" aria-label="Know before you go">
+  <div><strong>Free Parking</strong><span>At the Heritage Center</span></div>
+  <div><strong>Kids 6 &amp; Under Free</strong><span>With a registered adult</span></div>
+  <div><strong>Connected Embassy Suites</strong><span>TTGX room block from $145/night</span></div>
+</section>
 
 <iframe width="540" height="225" title="Subscribe to TTGX news" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen style="overflow:hidden;display: block;margin-left: auto;margin-right: auto;padding: 0;max-width: 100%;"></iframe>
 
@@ -49,12 +91,37 @@ Join us for scheduled and free play board games, card games, big-game events, gi
 🕒 Late Event Submissions Close - March 19th, 2027\
 🥳 First Day of Expo - April 16th, 2027
 
-## Exhibitors
+## Confirmed Exhibitors
 
-{{< cards >}}
-  {{< card title="Apply To Exhibit" subtitle="Request a booth in our exhibit hall by filling out this application." icon="document-report" image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
-  {{< card title="See Exhibitors" icon="eye" subtitle="See which exhibitors are bringing their games and goods to the exhibit hall." image="images/buy-games.webp" link="/exhibitors#attending-exhibitors" >}}
+{{< cards cols="4" >}}
+  {{< card title="Adam's Apple Games" image="images/exhibitors/adams apple games.png" link="/exhibitors/details/adams-apple-games" >}}
+  {{< card title="Athenium Games" image="images/exhibitors/athenium games.jpg" link="/exhibitors/details/athenium-games" >}}
+  {{< card title="The Bird Hive" image="images/exhibitors/the bird hive.png" link="/exhibitors/details/the-bird-hive" >}}
+  {{< card title="BrightBard" image="images/exhibitors/brightbard.png" link="/exhibitors/details/brightbard" >}}
+  {{< card title="Chip Theory Games" image="images/exhibitors/chip theory games.png" link="/exhibitors/details/chip-theory-games" >}}
+  {{< card title="Combinatorial Games Company" image="images/exhibitors/combinatorial games company.png" link="/exhibitors/details/combinatorial-games-company" >}}
+  {{< card title="Dead Alive Games" image="images/exhibitors/dead alive games.png" link="/exhibitors/details/dead-alive-games" >}}
+  {{< card title="Earthborne Games" image="images/exhibitors/earthborne.png" link="/exhibitors/details/earthborne-games" >}}
+  {{< card title="Ephyrean Games" image="images/exhibitors/ephyrean games.png" link="/exhibitors/details/ephyrean-games" >}}
+  {{< card title="Factions: Battlegrounds" image="images/exhibitors/factions battlegrounds.png" link="/exhibitors/details/factions-battlegrounds" >}}
+  {{< card title="Featherstone Games" image="images/exhibitors/featherstone games.jpeg" link="/exhibitors/details/featherstone-games" >}}
+  {{< card title="Flying Unicorns" image="images/exhibitors/flying unicorns.png" link="/exhibitors/details/flying-unicorns" >}}
+  {{< card title="Hall of Heroes Gaming" image="images/exhibitors/hall of heroes gaming.png" link="/exhibitors/details/hall-of-heroes-gaming" >}}
+  {{< card title="Looking For Greatness LLC" image="images/exhibitors/final strike.png" link="/exhibitors/details/looking-for-greatness-llc" >}}
+  {{< card title="Little Panda Art Studio" image="images/exhibitors/little panda art studio.jpg" link="/exhibitors/details/little-panda-art-studio" >}}
+  {{< card title="Mayhem and Delight Games" image="images/exhibitors/mayhem and delight.jpg" link="/exhibitors/details/mayhem-and-delight-games" >}}
+  {{< card title="Melody Hollow" image="images/exhibitors/melody hollow.png" link="/exhibitors/details/melody-hollow" >}}
+  {{< card title="Merlin Pool Creative" image="images/exhibitors/merlin pool creative.png" link="/exhibitors/details/merlin-pool-creative" >}}
+  {{< card title="Office Dog Games" image="images/exhibitors/office dog.png" link="/exhibitors/details/office-dog-games" >}}
+  {{< card title="Orca Island Games" image="images/exhibitors/orca island games.jpg" link="/exhibitors/details/orca-island-games" >}}
+  {{< card title="Rakshasa Games" image="images/exhibitors/rakshasa games.jpg" link="/exhibitors/details/rakshasa-games" >}}
+  {{< card title="Sophisticated Cerberus Games" image="images/exhibitors/sophisticated cerberus games.png" link="/exhibitors/details/sophisticated-cerberus-games" >}}
+  {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" >}}
+  {{< card title="Spy Alley Partners L.L.P." image="images/exhibitors/spy alley partners.jpg" link="/exhibitors/details/spy-alley-partners" >}}
+  {{< card title="Tabletop Foundry" image="images/exhibitors/tabletop foundry.png" link="/exhibitors/details/tabletop-foundry" >}}
 {{< /cards >}}
+
+[View All Exhibitors →](/exhibitors#attending-exhibitors)
 
 ## Sponsors
 
@@ -62,3 +129,7 @@ Join us for scheduled and free play board games, card games, big-game events, gi
   {{< card title="Office Dog Games" image="images/exhibitors/office dog.png" link="/exhibitors/details/office-dog-games" method="Resize" options="600x q80 webp" >}}
   {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" method="Resize" options="600x q80 webp" >}}
 {{< /cards >}}
+
+## Apply to Exhibit
+
+Interested in exhibiting? [Apply for a booth through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).

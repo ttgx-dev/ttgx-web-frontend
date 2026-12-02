@@ -26,9 +26,9 @@ markup:
 
 menu:
   main:
-    - name: Exhibitors
-      weight: 2
-      url: /exhibitors
+    - name: Home
+      weight: 1
+      url: /
       params:
         type: link
     - name: Attendees
@@ -37,33 +37,45 @@ menu:
       params:
         type: link
     - name: Events
-      weight: 2
+      weight: 3
       url: /events
       params:
         type: link
+    - name: Exhibitors
+      weight: 4
+      url: /exhibitors
+      params:
+        type: link
+    - name: Info
+      weight: 5
     - name: Volunteers
-      weight: 2
+      parent: Info
+      weight: 1
       url: /volunteers
       params:
         type: link
     - name: About Us
-      weight: 3
+      parent: Info
+      weight: 2
       url: /about-us
       params:
         type: link
     - name: News
-      weight: 4
+      parent: Info
+      weight: 3
       url: /news
       params:
         type: link
     - name: Buy Badges
-      weight: 5
+      weight: 6
       url: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes
       params:
         type: link
         icon: external-link
 
 params:
+  banner:
+    message: '[Early Bird Deluxe & All-In Pricing Ends Dec 31 — Plus Automatic Entry into Monthly Game Giveaways!](/#badges)'
   externalLinkDecoration: true
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"
@@ -82,5 +94,5 @@ params:
     displayToggle: false
 
   footer:
-    displayCopyright: true
+    displayCopyright: false
     displayPoweredBy: false
