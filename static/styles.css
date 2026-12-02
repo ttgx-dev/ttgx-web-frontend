@@ -104,11 +104,11 @@ article {
 }
 
 .ttgx-pricing-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .ttgx-attendee-pricing {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .ttgx-price-card {
@@ -122,6 +122,16 @@ article {
 
 .ttgx-price-card h3 {
     margin: 0;
+}
+
+.ttgx-badge-benefits {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ttgx-badge-benefits li + li {
+    margin-top: 0.5rem;
 }
 
 .ttgx-price {
@@ -164,6 +174,21 @@ article {
 .ttgx-price-card__action {
     margin-top: auto;
     padding-top: 1.25rem;
+}
+
+.ttgx-badge-reason {
+    background: #eaf3f6;
+    border-left: 3px solid #016183;
+    border-radius: 0.25rem;
+    color: #374151;
+    margin: 0 0 0.75rem;
+    padding: 0.75rem;
+}
+
+.ttgx-badge-reason strong {
+    color: #075b77;
+    display: block;
+    margin-bottom: 0.2rem;
 }
 
 .ttgx-price-card__action .ttgx-button {
