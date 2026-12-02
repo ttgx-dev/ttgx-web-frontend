@@ -33,7 +33,8 @@ article {
 }
 
 .hextra-nav-menu-toggle:hover + .hextra-nav-menu-items,
-.hextra-nav-menu-toggle:focus-within + .hextra-nav-menu-items {
+.hextra-nav-menu-toggle:focus-within + .hextra-nav-menu-items,
+.hextra-nav-menu-items:hover {
     position: absolute;
     top: 100%;
     left: 50%;
