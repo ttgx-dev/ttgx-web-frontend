@@ -301,6 +301,7 @@
     content.className = "ttgx-consent__content";
 
     title = document.createElement("h2");
+    title.textContent = "Your privacy choices";
     title.className = "ttgx-consent__title";
     title.id = "ttgx-consent-title";
 

@@ -26,11 +26,6 @@ markup:
 
 menu:
   main:
-    - name: Home
-      weight: 1
-      url: /
-      params:
-        type: link
     - name: Exhibitors
       weight: 2
       url: /exhibitors
