@@ -74,33 +74,33 @@ Join us for scheduled and free play board games, card games, big-game events, gi
 
 ## Confirmed Exhibitors
 
-{{< cards cols="4" >}}
-  {{< card title="Adam's Apple Games" image="images/exhibitors/adams apple games.png" link="/exhibitors/details/adams-apple-games" >}}
-  {{< card title="Athenium Games" image="images/exhibitors/athenium games.jpg" link="/exhibitors/details/athenium-games" >}}
-  {{< card title="The Bird Hive" image="images/exhibitors/the bird hive.png" link="/exhibitors/details/the-bird-hive" >}}
-  {{< card title="BrightBard" image="images/exhibitors/brightbard.png" link="/exhibitors/details/brightbard" >}}
-  {{< card title="Chip Theory Games" image="images/exhibitors/chip theory games.png" link="/exhibitors/details/chip-theory-games" >}}
-  {{< card title="Combinatorial Games Company" image="images/exhibitors/combinatorial games company.png" link="/exhibitors/details/combinatorial-games-company" >}}
-  {{< card title="Dead Alive Games" image="images/exhibitors/dead alive games.png" link="/exhibitors/details/dead-alive-games" >}}
-  {{< card title="Earthborne Games" image="images/exhibitors/earthborne.png" link="/exhibitors/details/earthborne-games" >}}
-  {{< card title="Ephyrean Games" image="images/exhibitors/ephyrean games.png" link="/exhibitors/details/ephyrean-games" >}}
-  {{< card title="Factions: Battlegrounds" image="images/exhibitors/factions battlegrounds.png" link="/exhibitors/details/factions-battlegrounds" >}}
-  {{< card title="Featherstone Games" image="images/exhibitors/featherstone games.jpeg" link="/exhibitors/details/featherstone-games" >}}
-  {{< card title="Flying Unicorns" image="images/exhibitors/flying unicorns.png" link="/exhibitors/details/flying-unicorns" >}}
-  {{< card title="Hall of Heroes Gaming" image="images/exhibitors/hall of heroes gaming.png" link="/exhibitors/details/hall-of-heroes-gaming" >}}
-  {{< card title="Looking For Greatness LLC" image="images/exhibitors/final strike.png" link="/exhibitors/details/looking-for-greatness-llc" >}}
-  {{< card title="Little Panda Art Studio" image="images/exhibitors/little panda art studio.jpg" link="/exhibitors/details/little-panda-art-studio" >}}
-  {{< card title="Mayhem and Delight Games" image="images/exhibitors/mayhem and delight.jpg" link="/exhibitors/details/mayhem-and-delight-games" >}}
-  {{< card title="Melody Hollow" image="images/exhibitors/melody hollow.png" link="/exhibitors/details/melody-hollow" >}}
-  {{< card title="Merlin Pool Creative" image="images/exhibitors/merlin pool creative.png" link="/exhibitors/details/merlin-pool-creative" >}}
-  {{< card title="Office Dog Games" image="images/exhibitors/office dog.png" link="/exhibitors/details/office-dog-games" >}}
-  {{< card title="Orca Island Games" image="images/exhibitors/orca island games.jpg" link="/exhibitors/details/orca-island-games" >}}
-  {{< card title="Rakshasa Games" image="images/exhibitors/rakshasa games.jpg" link="/exhibitors/details/rakshasa-games" >}}
-  {{< card title="Sophisticated Cerberus Games" image="images/exhibitors/sophisticated cerberus games.png" link="/exhibitors/details/sophisticated-cerberus-games" >}}
-  {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" >}}
-  {{< card title="Spy Alley Partners L.L.P." image="images/exhibitors/spy alley partners.jpg" link="/exhibitors/details/spy-alley-partners" >}}
-  {{< card title="Tabletop Foundry" image="images/exhibitors/tabletop foundry.png" link="/exhibitors/details/tabletop-foundry" >}}
-{{< /cards >}}
+<div class="ttgx-exhibitor-mosaic" aria-label="Confirmed exhibitor logos">
+  {{< exhibitor-mosaic-item title="Adam's Apple Games" image="images/exhibitors/adams apple games.png" link="/exhibitors/details/adams-apple-games" >}}
+  {{< exhibitor-mosaic-item title="Athenium Games" image="images/exhibitors/athenium games.jpg" link="/exhibitors/details/athenium-games" >}}
+  {{< exhibitor-mosaic-item title="The Bird Hive" image="images/exhibitors/the bird hive.png" link="/exhibitors/details/the-bird-hive" >}}
+  {{< exhibitor-mosaic-item title="BrightBard" image="images/exhibitors/brightbard.png" link="/exhibitors/details/brightbard" >}}
+  {{< exhibitor-mosaic-item title="Chip Theory Games" image="images/exhibitors/chip theory games.png" link="/exhibitors/details/chip-theory-games" >}}
+  {{< exhibitor-mosaic-item title="Combinatorial Games Company" image="images/exhibitors/combinatorial games company.png" link="/exhibitors/details/combinatorial-games-company" >}}
+  {{< exhibitor-mosaic-item title="Dead Alive Games" image="images/exhibitors/dead alive games.png" link="/exhibitors/details/dead-alive-games" >}}
+  {{< exhibitor-mosaic-item title="Earthborne Games" image="images/exhibitors/earthborne.png" link="/exhibitors/details/earthborne-games" >}}
+  {{< exhibitor-mosaic-item title="Ephyrean Games" image="images/exhibitors/ephyrean games.png" link="/exhibitors/details/ephyrean-games" >}}
+  {{< exhibitor-mosaic-item title="Factions: Battlegrounds" image="images/exhibitors/factions battlegrounds.png" link="/exhibitors/details/factions-battlegrounds" >}}
+  {{< exhibitor-mosaic-item title="Featherstone Games" image="images/exhibitors/featherstone games.jpeg" link="/exhibitors/details/featherstone-games" >}}
+  {{< exhibitor-mosaic-item title="Flying Unicorns" image="images/exhibitors/flying unicorns.png" link="/exhibitors/details/flying-unicorns" >}}
+  {{< exhibitor-mosaic-item title="Hall of Heroes Gaming" image="images/exhibitors/hall of heroes gaming.png" link="/exhibitors/details/hall-of-heroes-gaming" >}}
+  {{< exhibitor-mosaic-item title="Looking For Greatness LLC" image="images/exhibitors/final strike.png" link="/exhibitors/details/looking-for-greatness-llc" >}}
+  {{< exhibitor-mosaic-item title="Little Panda Art Studio" image="images/exhibitors/little panda art studio.jpg" link="/exhibitors/details/little-panda-art-studio" >}}
+  {{< exhibitor-mosaic-item title="Mayhem and Delight Games" image="images/exhibitors/mayhem and delight.jpg" link="/exhibitors/details/mayhem-and-delight-games" >}}
+  {{< exhibitor-mosaic-item title="Melody Hollow" image="images/exhibitors/melody hollow.png" link="/exhibitors/details/melody-hollow" >}}
+  {{< exhibitor-mosaic-item title="Merlin Pool Creative" image="images/exhibitors/merlin pool creative.png" link="/exhibitors/details/merlin-pool-creative" >}}
+  {{< exhibitor-mosaic-item title="Office Dog Games" image="images/exhibitors/office dog.png" link="/exhibitors/details/office-dog-games" >}}
+  {{< exhibitor-mosaic-item title="Orca Island Games" image="images/exhibitors/orca island games.jpg" link="/exhibitors/details/orca-island-games" >}}
+  {{< exhibitor-mosaic-item title="Rakshasa Games" image="images/exhibitors/rakshasa games.jpg" link="/exhibitors/details/rakshasa-games" >}}
+  {{< exhibitor-mosaic-item title="Sophisticated Cerberus Games" image="images/exhibitors/sophisticated cerberus games.png" link="/exhibitors/details/sophisticated-cerberus-games" >}}
+  {{< exhibitor-mosaic-item title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" >}}
+  {{< exhibitor-mosaic-item title="Spy Alley Partners L.L.P." image="images/exhibitors/spy alley partners.jpg" link="/exhibitors/details/spy-alley-partners" >}}
+  {{< exhibitor-mosaic-item title="Tabletop Foundry" image="images/exhibitors/tabletop foundry.png" link="/exhibitors/details/tabletop-foundry" >}}
+</div>
 
 [View All Exhibitors →](/exhibitors#attending-exhibitors)
 

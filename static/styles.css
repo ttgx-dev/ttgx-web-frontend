@@ -228,6 +228,54 @@ article {
     padding: 0.5rem;
 }
 
+.ttgx-exhibitor-mosaic {
+    background: linear-gradient(135deg, #dceef3, #eff7f9);
+    border: 1px solid #c5dbe3;
+    border-radius: 0.9rem;
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 0.16rem;
+    margin: 1rem auto 1.25rem;
+    max-width: 52rem;
+    padding: 0.4rem;
+}
+
+.ttgx-exhibitor-mosaic__tile {
+    align-items: center;
+    background: #fff;
+    border: 1px solid rgba(1, 97, 131, 0.14);
+    border-radius: 0.6rem;
+    box-shadow: 0 2px 6px rgba(1, 60, 82, 0.08);
+    display: flex;
+    justify-content: center;
+    min-width: 0;
+    overflow: hidden;
+    aspect-ratio: 1;
+    transition: box-shadow 150ms ease, transform 150ms ease;
+}
+
+.ttgx-exhibitor-mosaic__tile:nth-child(even) {
+    background: #f8fcfd;
+}
+
+.ttgx-exhibitor-mosaic__tile img {
+    height: 100%;
+    object-fit: contain;
+    padding: 0.4rem;
+    border-radius: 0.45rem;
+    width: 100%;
+}
+
+.ttgx-exhibitor-mosaic__tile:hover {
+    box-shadow: 0 5px 14px rgba(1, 60, 82, 0.2);
+    transform: translateY(-2px);
+}
+
+.ttgx-exhibitor-mosaic__tile:focus-visible {
+    outline: 3px solid #016183;
+    outline-offset: 2px;
+}
+
 .ttgx-early-callout {
     background: #fff6dc;
     border: 1px solid #e8c86d;
@@ -285,7 +333,21 @@ article {
         grid-template-columns: 1fr;
     }
 
+    .ttgx-exhibitor-mosaic {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 0.14rem;
+        padding: 0.35rem;
+    }
+
     .ttgx-perks {
         gap: 0.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .ttgx-exhibitor-mosaic {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 0.12rem;
+        padding: 0.3rem;
     }
 }
