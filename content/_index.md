@@ -44,44 +44,12 @@ Join us for scheduled and free play board games, card games, big-game events, gi
   <h2>Choose Your Badge</h2>
   <p>All badges include admission for the dates covered. Taxes and Tabletop.Events fees are added at checkout.</p>
   <div class="ttgx-pricing-grid">
-    <article class="ttgx-price-card">
-      <h3>Friday Only</h3>
-      <p class="ttgx-price">$20</p>
-      <p>Friday, April 16, from 12 PM to midnight, plus one giveaway entry.</p>
-      <a class="ttgx-button" aria-label="Buy Friday Only badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/friday-only200">Buy</a>
-    </article>
-    <article class="ttgx-price-card">
-      <h3>Saturday Only</h3>
-      <p class="ttgx-price">$30</p>
-      <p>Saturday, April 17, from 8 AM to midnight, plus one giveaway entry.</p>
-      <a class="ttgx-button" aria-label="Buy Saturday Only badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/saturday-only220">Buy</a>
-    </article>
-    <article class="ttgx-price-card">
-      <h3>Sunday Only</h3>
-      <p class="ttgx-price">$20</p>
-      <p>Sunday, April 18, from 8 AM to 4 PM, plus one giveaway entry.</p>
-      <a class="ttgx-button" aria-label="Buy Sunday Only badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/sunday-only184">Buy</a>
-    </article>
-    <article class="ttgx-price-card">
-      <h3>3-Day Base</h3>
-      <p class="ttgx-price">$50</p>
-      <p>Full weekend admission, four giveaway entries, and a collectible TTGX meeple set.</p>
-      <a class="ttgx-button" aria-label="Buy 3-Day Base badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base">Buy</a>
-    </article>
-    <article class="ttgx-price-card ttgx-price-card--featured">
-      <h3>3-Day Deluxe</h3>
-      <p class="ttgx-price"><del>$100</del> $90</p>
-      <p class="ttgx-price-label">Early Bird Ends 12/31</p>
-      <p>Full weekend admission, five giveaway entries, a tote bag, dice bag, TTGX pin, coin, and meeple set.</p>
-      <a class="ttgx-button" aria-label="Buy 3-Day Deluxe badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe">Buy</a>
-    </article>
-    <article class="ttgx-price-card ttgx-price-card--featured">
-      <h3>3-Day All-In</h3>
-      <p class="ttgx-price"><del>$150</del> $140</p>
-      <p class="ttgx-price-label">Early Bird Ends 12/31</p>
-      <p>Six giveaway entries, Deluxe merch, Feb 19 event registration, priority pickup, and supporter event access.</p>
-      <a class="ttgx-button" aria-label="Buy 3-Day All-In badge" href="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in">Buy</a>
-    </article>
+    {{< badge-card name="Friday Only" price="$20" description="Friday, April 16, from 12 PM to midnight, plus one giveaway entry." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/friday-only200" >}}
+    {{< badge-card name="Saturday Only" price="$30" description="Saturday, April 17, from 8 AM to midnight, plus one giveaway entry." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/saturday-only220" >}}
+    {{< badge-card name="Sunday Only" price="$20" description="Sunday, April 18, from 8 AM to 4 PM, plus one giveaway entry." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/sunday-only184" >}}
+    {{< badge-card name="3-Day Base" price="$50" description="Admission for all three days, four giveaway entries, and a collectible TTGX meeple set." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base" >}}
+    {{< badge-card name="3-Day Deluxe" price="$90" original-price="$100" price-label="Early Bird Ends 12/31" description="Full weekend admission and five giveaway entries." merch="Tote Bag|Dice Bag|Pin|Coin|Meeple Set" detail="Includes the tote bag, dice bag, collectible TTGX pin, coin, and meeple set." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe" >}}
+    {{< badge-card name="3-Day All-In" price="$140" original-price="$150" price-label="Early Bird Ends 12/31" description="Full weekend admission, six giveaway entries, the full Deluxe merchandise bundle, priority badge pickup, and access to a supporter appreciation event." merch="Tote Bag|Dice Bag|Pin|Coin|Meeple Set" detail="Includes All-In event registration starting February 19, 2027." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in" >}}
   </div>
   <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
 </section>

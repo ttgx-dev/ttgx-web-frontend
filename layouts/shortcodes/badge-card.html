@@ -1,0 +1,33 @@
+{{- $name := .Get "name" -}}
+{{- $price := .Get "price" -}}
+{{- $description := .Get "description" -}}
+{{- $url := .Get "url" -}}
+{{- if or (not $name) (not $price) (not $description) (not $url) -}}
+  {{- errorf "badge-card shortcode requires name, price, description, and url" -}}
+{{- end -}}
+{{- $originalPrice := .Get "original-price" -}}
+{{- $priceLabel := .Get "price-label" -}}
+{{- $detail := .Get "detail" -}}
+{{- $merch := .Get "merch" -}}
+{{- $class := cond $originalPrice "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
+<article class="{{ $class }}">
+  <h3>{{ $name }}</h3>
+  <p class="ttgx-price">{{- with $originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $price }}</p>
+  {{- with $priceLabel }}
+  <p class="ttgx-price-label">{{ . }}</p>
+  {{- end }}
+  <p>{{ $description }}</p>
+  {{- with $merch }}
+  <div class="ttgx-merch-visual" aria-label="{{ $name }} merchandise: {{ . | replaceRE `\|` ", " }}">
+    {{- range (split . "|") }}
+    <span>{{ . }}</span>
+    {{- end }}
+  </div>
+  {{- end }}
+  {{- with $detail }}
+  <p>{{ . }}</p>
+  {{- end }}
+  <div class="ttgx-price-card__action">
+    <a class="ttgx-button" aria-label="Buy {{ $name }} badge" href="{{ $url }}">Buy</a>
+  </div>
+</article>

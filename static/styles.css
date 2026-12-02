@@ -161,6 +161,16 @@ article {
     box-shadow: 0 0.35rem 1.25rem rgba(1, 97, 131, 0.12);
 }
 
+.ttgx-price-card__action {
+    margin-top: auto;
+    padding-top: 1.25rem;
+}
+
+.ttgx-price-card__action .ttgx-button {
+    display: block;
+    width: 100%;
+}
+
 .ttgx-button {
     background: #016183;
     border: 1px solid #016183;
@@ -229,18 +239,6 @@ article {
     justify-content: center;
     min-height: 2.4rem;
     padding: 0.35rem 0.55rem;
-}
-
-.ttgx-single-day {
-    background: #fff;
-    border: 1px solid #d5e0e5;
-    border-radius: 0.75rem;
-    margin: 1.25rem 0 2rem;
-    padding: 1.25rem;
-}
-
-.ttgx-single-day .ttgx-button {
-    margin-top: 0;
 }
 
 .ttgx-footer-copyright {
