@@ -29,9 +29,9 @@ An annual tabletop gaming convention featuring a large exhibit hall with local g
 {{< /hextra/feature-grid >}}
 
 <section class="ttgx-highlights" aria-label="Attendee highlights">
-  <div><strong>13,000 Sq. Ft.</strong><span>Exhibit Hall</span></div>
-  <div><strong>Huge</strong><span>Free-Play Library</span></div>
-  <div><strong>Scheduled</strong><span>Tournaments &amp; RPGs</span></div>
+  <div><strong>13,000 Sq. Ft.</strong><span>Exhibit Hall filled with publishers and artists</span></div>
+  <div><strong>Huge</strong><span>Free-Play Library with thousands of games</span></div>
+  <div><strong>Scheduled</strong><span>Learn-to-Plays, Tournaments &amp; RPGs</span></div>
 </section>
 
 Come join TTGX in connecting with the culture behind the scenes: publishers and designers of your favorite games, local indies in your city, and the board gaming communities that tie it all together.
@@ -44,10 +44,10 @@ Join us for scheduled and free play board games, card games, big-game events, gi
   <h2>Choose Your Badge</h2>
   <p>All badges include admission for the dates covered. Taxes and Tabletop.Events fees are added at checkout.</p>
   <div class="ttgx-pricing-grid">
-    {{< badge-card name="1-Day Badges" price="$20+" benefits="One day admission|1 sweepstakes entry|Access to the exhibit hall|Access to the free-play game library|Event sign-ups" reason="Choose the day that fits your schedule and enjoy a full day of games." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes" >}}
-    {{< badge-card name="3-Day Base" price="$50" benefits="Full weekend admission|4 sweepstakes entries|A collectible TTGX meeple set" reason="Get the full TTGX experience at a discounted price." url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base" >}}
-    {{< badge-card name="3-Day Deluxe" price="$90" original-price="$100" price-label="Early Bird Ends 12/31" benefits="Full weekend admission|5 sweepstakes entries|A tote bag and dice bag|A collectible TTGX pin, coin, and meeple set" reason="Enjoy the full weekend with a bundle of TTGX keepsakes." merch="Tote Bag|Dice Bag|Pin|Coin|Meeple Set" url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe" >}}
-    {{< badge-card name="3-Day All-In" price="$140" original-price="$150" price-label="Early Bird Ends 12/31" benefits="Full weekend admission|6 sweepstakes entries|The Deluxe merch bundle|Early event signup starting February 19, 2027|Priority badge pickup|Access to a supporter appreciation event|Crisp high fives" reason="Get the most from TTGX with early signup, added perks, and a little extra appreciation." merch="Tote Bag|Dice Bag|Pin|Coin|Meeple Set" url="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in" >}}
+    {{< badge-card id="one_day" >}}
+    {{< badge-card id="three_day_base" >}}
+    {{< badge-card id="three_day_deluxe" >}}
+    {{< badge-card id="three_day_all_in" >}}
   </div>
   <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
 </section>

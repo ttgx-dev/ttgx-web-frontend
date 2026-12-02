@@ -1,38 +1,35 @@
-{{- $name := .Get "name" -}}
-{{- $price := .Get "price" -}}
-{{- $url := .Get "url" -}}
-{{- $benefits := .Get "benefits" -}}
-{{- $reason := .Get "reason" -}}
-{{- if or (not $name) (not $benefits) (not $reason) -}}
-  {{- errorf "badge-card shortcode requires name, benefits, and reason" -}}
+{{- $id := .Get "id" -}}
+{{- if not $id -}}
+  {{- errorf "badge-card shortcode requires an id" -}}
 {{- end -}}
-{{- $originalPrice := .Get "original-price" -}}
-{{- $priceLabel := .Get "price-label" -}}
-{{- $merch := .Get "merch" -}}
-{{- if or (not $price) (not $url) -}}
-  {{- errorf "badge-card shortcode requires price and url" -}}
+{{- $badge := index .Site.Data.badges $id -}}
+{{- if not $badge -}}
+  {{- errorf "badge-card shortcode references unknown badge id %q" $id -}}
 {{- end -}}
-{{- $class := cond $originalPrice "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
+{{- if or (not $badge.name) (not $badge.price) (not $badge.benefits) (not $badge.reason) (not $badge.url) -}}
+  {{- errorf "badge data for %q must include name, price, benefits, reason, and url" $id -}}
+{{- end -}}
+{{- $class := cond $badge.originalPrice "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
 <article class="{{ $class }}">
-  <h3>{{ $name }}</h3>
-  <p class="ttgx-price">{{- with $originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $price }}</p>
-  {{- with $priceLabel }}
+  <h3>{{ $badge.name }}</h3>
+  <p class="ttgx-price">{{- with $badge.originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $badge.price }}</p>
+  {{- with $badge.priceLabel }}
   <p class="ttgx-price-label">{{ . }}</p>
   {{- end }}
   <ul class="ttgx-badge-benefits">
-    {{- range (split $benefits "|") }}
-    <li>{{ trim . " " }}</li>
+    {{- range $badge.benefits }}
+    <li>{{ . }}</li>
     {{- end }}
   </ul>
-  {{- with $merch }}
-  <div class="ttgx-merch-visual" aria-label="{{ $name }} merchandise: {{ . | replaceRE `\|` ", " }}">
-    {{- range (split . "|") }}
+  {{- with $badge.merch }}
+  <div class="ttgx-merch-visual" aria-label="{{ $badge.name }} merchandise: {{ delimit . ", " }}">
+    {{- range . }}
     <span>{{ . }}</span>
     {{- end }}
   </div>
   {{- end }}
   <div class="ttgx-price-card__action">
-    <p class="ttgx-badge-reason">{{ $reason }}</p>
-    <a class="ttgx-button" aria-label="Buy {{ $name }}" href="{{ $url }}">Buy</a>
+    <p class="ttgx-badge-reason">{{ $badge.reason }}</p>
+    <a class="ttgx-button" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}">Buy</a>
   </div>
 </article>
