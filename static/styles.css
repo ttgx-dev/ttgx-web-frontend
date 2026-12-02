@@ -326,6 +326,10 @@ article {
 }
 
 @media (max-width: 767px) {
+    .hextra-banner {
+        position: static;
+    }
+
     .ttgx-highlights,
     .ttgx-perks,
     .ttgx-pricing-grid,
