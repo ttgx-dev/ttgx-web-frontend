@@ -261,8 +261,6 @@ article {
 .ttgx-exhibitor-mosaic__tile img {
     height: 100%;
     object-fit: contain;
-    padding: 0.4rem;
-    border-radius: 0.45rem;
     width: 100%;
 }
 

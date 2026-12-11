@@ -72,9 +72,9 @@ Join us for scheduled and free play board games, card games, big-game events, gi
 🕒 Late Event Submissions Close - March 19th, 2027\
 🥳 First Day of Expo - April 16th, 2027
 
-## Confirmed Exhibitors
+## Exhibitors
 
-<div class="ttgx-exhibitor-mosaic" aria-label="Confirmed exhibitor logos">
+<div class="ttgx-exhibitor-mosaic" aria-label="Exhibitor logos">
   {{< exhibitor-mosaic-item title="Adam's Apple Games" image="images/exhibitors/adams apple games.png" link="/exhibitors/details/adams-apple-games" >}}
   {{< exhibitor-mosaic-item title="Athenium Games" image="images/exhibitors/athenium games.jpg" link="/exhibitors/details/athenium-games" >}}
   {{< exhibitor-mosaic-item title="The Bird Hive" image="images/exhibitors/the bird hive.png" link="/exhibitors/details/the-bird-hive" >}}
