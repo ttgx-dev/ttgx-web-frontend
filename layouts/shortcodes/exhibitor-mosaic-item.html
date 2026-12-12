@@ -1,8 +1,0 @@
-{{- $title := .Get "title" -}}
-{{- with resources.Get (.Get "image") -}}
-  {{- with .Resize "480x q80 webp" | fingerprint -}}
-    <a class="ttgx-exhibitor-mosaic__tile" href="{{ $.Get "link" }}" aria-label="{{ $title }}">
-      <img src="{{ .RelPermalink }}" alt="" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" decoding="async">
-    </a>
-  {{- end -}}
-{{- end -}}

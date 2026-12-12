@@ -1,0 +1,21 @@
+{{- $exhibitors := .Site.Data.exhibitors -}}
+{{- if not $exhibitors -}}
+  {{- errorf "exhibitor-mosaic shortcode requires a non-empty data/exhibitors.json file" -}}
+{{- end -}}
+
+<div class="ttgx-exhibitor-mosaic" aria-label="Exhibitor logos">
+  {{- range $exhibitors -}}
+    {{- $exhibitor := . -}}
+    {{- if or (not .title) (not .image) (not .link) -}}
+      {{- errorf "each exhibitor must include title, image, and link" -}}
+    {{- end -}}
+    {{- $image := resources.Get .image -}}
+    {{- if not $image -}}
+      {{- errorf "exhibitor %q references missing image %q" .title .image -}}
+    {{- end -}}
+    {{- $processedImage := $image.Resize "480x q80 webp" | fingerprint -}}
+    <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $exhibitor.title }}">
+      <img src="{{ $processedImage.RelPermalink }}" alt="" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
+    </a>
+  {{- end -}}
+</div>
