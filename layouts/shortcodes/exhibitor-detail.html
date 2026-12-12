@@ -1,0 +1,83 @@
+{{- $slug := .Get "slug" -}}
+{{- if not $slug -}}
+  {{- errorf "exhibitor-detail shortcode requires a slug argument" -}}
+{{- end -}}
+{{- $matches := where .Site.Data.exhibitors "slug" $slug -}}
+{{- if ne (len $matches) 1 -}}
+  {{- errorf "exhibitor-detail shortcode references unknown exhibitor %q" $slug -}}
+{{- end -}}
+{{- $exhibitor := index $matches 0 -}}
+{{- if or (not $exhibitor.title) (not $exhibitor.image) (not $exhibitor.description) (not $exhibitor.descriptionHtml) (not $exhibitor.websiteLabel) (not $exhibitor.website) -}}
+  {{- errorf "exhibitor data for %q must include title, image, description, descriptionHtml, websiteLabel, and website" $slug -}}
+{{- end -}}
+{{- $image := resources.Get $exhibitor.image -}}
+{{- if not $image -}}
+  {{- errorf "exhibitor %q references missing image %q" $exhibitor.title $exhibitor.image -}}
+{{- end -}}
+{{- $processedImage := $image.Resize "600x q80 webp" | fingerprint -}}
+
+<img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }}" width="240" height="160" style="width: 240px; height: 160px; object-fit: contain;">
+
+<p><a href="{{ $exhibitor.website }}">{{ $exhibitor.websiteLabel }}</a></p>
+<div class="ttgx-exhibitor-description">{{- $exhibitor.descriptionHtml | safeHTML -}}</div>
+{{- "\n" -}}
+{{- with $exhibitor.youtube -}}
+<br/>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/{{ . }}?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+</div>
+{{- end -}}
+
+{{- if or $exhibitor.socials $exhibitor.socialNote -}}
+<h2>Social Media<span class="hx:absolute hx:-mt-20" id="social-media"></span>
+  <a href="#social-media" class="subheading-anchor" aria-label="Permalink for this section"></a>
+</h2>
+  {{- with $exhibitor.socials }}
+<div class="hextra-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+    {{- range . }}
+      {{- if or (not .link) (not .title) -}}
+        {{- errorf "social links for exhibitor %q must include title and link" $exhibitor.title -}}
+      {{- end -}}
+      {{- partial "shortcodes/card" (dict "link" .link "title" .title "icon" .icon) -}}
+    {{- end }}
+</div>
+  {{- end }}
+  {{- with $exhibitor.socialNote }}
+<p>{{ . }}</p>
+  {{- end }}
+{{- end }}
+
+{{- with $exhibitor.gamesTitle }}
+  {{- $heading := . -}}
+  {{- $anchor := anchorize . -}}
+<h2>{{ $heading }}<span class="hx:absolute hx:-mt-20" id="{{ $anchor }}"></span>
+  <a href="#{{ $anchor }}" class="subheading-anchor" aria-label="Permalink for this section"></a>
+</h2>
+  {{- with $exhibitor.gamesIntro }}
+<p>{{ . }}</p>
+  {{- end }}
+  {{- with $exhibitor.games }}
+<div class="hextra-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+    {{- range . }}
+      {{- $game := . -}}
+      {{- if or (not .title) (not .link) (not .image) -}}
+        {{- errorf "games for exhibitor %q must include title, link, and image" $exhibitor.title -}}
+      {{- end -}}
+      {{- $source := or ($.Page.Resources.Get .image) (resources.Get .image) -}}
+      {{- if not $source -}}
+        {{- errorf "exhibitor game %q references missing image %q" .title .image -}}
+      {{- end -}}
+      {{- $gameImage := $source.Process "Resize 800x webp q80" -}}
+      {{- partial "shortcodes/card" (dict
+        "link" $game.link
+        "title" $game.title
+        "image" $gameImage.RelPermalink
+        "alt" $game.title
+        "width" $gameImage.Width
+        "height" $gameImage.Height
+        "imageStyle" $game.imageStyle
+      ) -}}
+    {{- end }}
+</div>
+  {{- end }}
+{{- end }}
