@@ -19,7 +19,11 @@ Spy Alley Partners publishes board and card games, including Spy Alley.
 
 ## Social Media
 
-Spy Alley Partners L.L.P. is not currently active on social media.
+{{< cards >}}
+  {{< card link="https://www.facebook.com/spyalleypartners/" title="Facebook" icon="facebook" >}}
+  {{< card link="https://www.instagram.com/spyalleypartners/" title="Instagram" icon="instagram" >}}
+  {{< card link="https://www.youtube.com/channel/UCjWdoJKE_k3lRVNa0gVEw_g" title="YouTube" icon="youtube" >}}
+{{< /cards >}}
 
 ## Top Games
 

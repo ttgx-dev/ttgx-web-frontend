@@ -21,6 +21,18 @@ Speedrobo Games is a long-running indie tabletop games publisher, developer, dis
 
 {{< cards >}}
   {{< card link="https://www.facebook.com/speedrobogames" title="Facebook" icon="facebook" >}}
-  {{< card link="https://discord.gg/c975A8DEw" title="Discord" icon="discord" >}}
+  {{< card link="https://www.instagram.com/speedrobo/" title="Instagram" icon="instagram" >}}
+  {{< card link="https://www.youtube.com/@SpeedroboGames" title="YouTube" icon="youtube" >}}
+  {{< card link="https://x.com/speedrobogames" title="Twitter/X" icon="twitter" >}}
+  {{< card link="https://bsky.app/profile/speedrobo.bsky.social" title="Bluesky" icon="bluesky" >}}
+  {{< card link="https://discord.gg/XfcPVmq3Sw" title="Discord" icon="discord" >}}
+{{< /cards >}}
+
+## Featured Games
+
+Click a game to visit Speedrobo Games.
+
+{{< cards cols="3" >}}
+  {{< card title="NecroMansters" image="speedrobo-necromansters.png" imageStyle="width:100%; aspect-ratio:1/1; object-fit:contain; object-position:center;" link="https://speedrobogames.com/" >}}
 {{< /cards >}}
 

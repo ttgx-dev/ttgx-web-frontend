@@ -24,6 +24,7 @@ Welcome to a world where playful chaos meets clever strategy. Orca Island Games 
 
 {{< cards >}}
   {{< card link="https://www.instagram.com/orcaislandgames" title="Instagram" icon="instagram" >}}
+  {{< card link="https://www.youtube.com/@OrcaIslandGames" title="YouTube" icon="youtube" >}}
 {{< /cards >}}
 
 ## Top Games

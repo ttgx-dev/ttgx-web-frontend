@@ -24,6 +24,9 @@ Our mission is to create the games we’ve always wanted to play. We strive to c
 {{< cards >}}
   {{< card link="https://www.instagram.com/hallofheroesgaming" title="Instagram" icon="instagram" >}}
   {{< card link="https://www.facebook.com/HallofHeroesGaming/" title="Facebook" icon="facebook" >}}
+  {{< card link="https://bsky.app/profile/hallofheroesgaming.bsky.social" title="Bluesky" icon="bluesky" >}}
+  {{< card link="https://x.com/HallofHeroesGms" title="Twitter/X" icon="twitter" >}}
+  {{< card link="https://www.tiktok.com/@hallofheroesgaming" title="TikTok" icon="link" >}}
 {{< /cards >}}
 
 ## Top Games

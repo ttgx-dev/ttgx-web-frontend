@@ -28,6 +28,7 @@ We love making board games with stunning table presence and creative components 
   {{< card link="https://twitter.com/adamsapplegames" title="Twitter/X" icon="twitter" >}}
   {{< card link="https://instagram.com/adamsapplegames" title="Instagram" icon="instagram" >}}
   {{< card link="https://facebook.com/adamsapplegames" title="Facebook" icon="facebook" >}}
+  {{< card link="https://www.youtube.com/@AdamsAppleGames" title="YouTube" icon="youtube" >}}
 {{< /cards >}}
 
 ## Top Games

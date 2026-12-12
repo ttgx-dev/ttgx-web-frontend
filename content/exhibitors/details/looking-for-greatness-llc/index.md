@@ -21,5 +21,17 @@ Final Strike is a game published by Looking For Greatness LLC, a small Minnesota
 
 {{< cards >}}
   {{< card link="https://magichammerclub.myshopify.com/" title="Online Shop" icon="shopping-cart" >}}
+  {{< card link="https://www.instagram.com/magichammerclub" title="Instagram" icon="instagram" >}}
+  {{< card link="https://www.facebook.com/magichammerclub/" title="Facebook" icon="facebook" >}}
+  {{< card link="https://x.com/FinalStrikeGame" title="Twitter/X" icon="twitter" >}}
+  {{< card link="https://linktr.ee/magichammerclub" title="Linktree" icon="link" >}}
+{{< /cards >}}
+
+## Top Games
+
+Click a game to visit its BoardGameGeek page.
+
+{{< cards cols="3" >}}
+  {{< card title="Final Strike" image="looking-for-greatness-final-strike.png" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/365503/final-strike" >}}
 {{< /cards >}}
 

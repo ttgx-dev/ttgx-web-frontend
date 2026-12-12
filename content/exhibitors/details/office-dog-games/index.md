@@ -28,6 +28,7 @@ Office Dog is a gamerâ€™s best friend. Founded in 2022 as Asmodee North Americaâ
   {{< card link="https://www.facebook.com/profile.php?id=100094630364392" title="Facebook" icon="facebook" >}}
   {{< card link="https://www.instagram.com/officedoggames" title="Instagram" icon="instagram" >}}
   {{< card link="https://www.youtube.com/@OfficeDogGames" title="YouTube" icon="youtube" >}}
+  {{< card link="https://bsky.app/profile/officedoggames.bsky.social" title="Bluesky" icon="bluesky" >}}
 {{< /cards >}}
 
 ## Top Games

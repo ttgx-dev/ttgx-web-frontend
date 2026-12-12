@@ -26,6 +26,9 @@ Earthborne Games creates breathtaking tabletop games that prioritize environment
   {{< card link="https://bsky.app/profile/earthbornegames.bsky.social" title="Bluesky" icon="bluesky" >}}
   {{< card link="https://www.instagram.com/earthbornegames/" title="Instagram" icon="instagram" >}}
   {{< card link="https://www.youtube.com/@earthbornegames" title="YouTube" icon="youtube" >}}
+  {{< card link="https://www.facebook.com/earthbornegames/" title="Facebook" icon="facebook" >}}
+  {{< card link="https://twitter.com/earthbornegames" title="Twitter/X" icon="twitter" >}}
+  {{< card link="https://discord.com/invite/mXN2cUNPXE" title="Discord" icon="discord" >}}
 {{< /cards >}}
 
 ## Top Games

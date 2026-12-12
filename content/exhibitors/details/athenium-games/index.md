@@ -24,6 +24,8 @@ Founded in 2019 by Dan Besemann, Athenium Games grew from his more than 20 years
 {{< cards >}}
   {{< card link="https://www.instagram.com/atheniumgames" title="Instagram" icon="instagram" >}}
   {{< card link="https://www.facebook.com/AtheniumGames" title="Facebook" icon="facebook" >}}
+  {{< card link="https://x.com/AtheniumGames" title="Twitter/X" icon="twitter" >}}
+  {{< card link="https://www.youtube.com/@atheniumgames235" title="YouTube" icon="youtube" >}}
 {{< /cards >}}
 
 ## Top Games
@@ -31,6 +33,7 @@ Founded in 2019 by Dan Besemann, Athenium Games grew from his more than 20 years
 Click a game to visit its BoardGameGeek page.
 
 {{< cards cols="3" >}}
-  {{< card title="Inight: The Elements" image="athenium-insight-the-elements.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/349729/insight-the-elements" >}}
+  {{< card title="Insight: The Elements" image="athenium-insight-the-elements.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/349729/insight-the-elements" >}}
+  {{< card title="Isomer: Chemical Connections" image="athenium-isomer.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/469298/isomer-chemical-connections" >}}
 {{< /cards >}}
 

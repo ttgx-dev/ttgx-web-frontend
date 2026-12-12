@@ -36,6 +36,7 @@ Click an exhibitor to visit their info page and learn more about them.
   {{< card title="Mayhem and Delight Games" image="images/exhibitors/mayhem and delight.jpg" link="/exhibitors/details/mayhem-and-delight-games" method="Resize" options="600x q80 webp" >}}
   {{< card title="Melody Hollow" image="images/exhibitors/melody hollow.png" link="/exhibitors/details/melody-hollow" method="Resize" options="600x q80 webp" >}}
   {{< card title="Merlin Pool Creative" image="images/exhibitors/merlin pool creative.png" link="/exhibitors/details/merlin-pool-creative" method="Resize" options="600x q80 webp" >}}
+  {{< card title="Mindwatts" image="images/exhibitors/mindwatts.png" link="/exhibitors/details/mindwatts" method="Resize" options="600x q80 webp" >}}
   {{< card title="Office Dog Games" image="images/exhibitors/office dog.png" link="/exhibitors/details/office-dog-games" method="Resize" options="600x q80 webp" >}}
   {{< card title="Orca Island Games" image="images/exhibitors/orca island games.jpg" link="/exhibitors/details/orca-island-games" method="Resize" options="600x q80 webp" >}}
   {{< card title="Rakshasa Games" image="images/exhibitors/rakshasa games.jpg" link="/exhibitors/details/rakshasa-games" method="Resize" options="600x q80 webp" >}}
@@ -43,6 +44,7 @@ Click an exhibitor to visit their info page and learn more about them.
   {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" method="Resize" options="600x q80 webp" >}}
   {{< card title="Spy Alley Partners L.L.P." image="images/exhibitors/spy alley partners.jpg" link="/exhibitors/details/spy-alley-partners" method="Resize" options="600x q80 webp" >}}
   {{< card title="Tabletop Foundry" image="images/exhibitors/tabletop foundry.png" link="/exhibitors/details/tabletop-foundry" method="Resize" options="600x q80 webp" >}}
+  {{< card title="Test Your Connection" image="images/exhibitors/test your connection.png" link="/exhibitors/details/test-your-connection" method="Resize" options="600x q80 webp" >}}
 {{< /cards >}}
 
 {{< callout >}}

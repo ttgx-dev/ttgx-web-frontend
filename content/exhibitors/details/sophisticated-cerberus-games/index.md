@@ -29,6 +29,7 @@ In The Stifling Dark, players use acrylic flashlights to track line of sight in 
   {{< card link="https://www.instagram.com/sophcerb" title="Instagram" icon="instagram" >}}
   {{< card link="https://x.com/sophcerb" title="X" icon="twitter" >}}
   {{< card link="https://bsky.app/profile/sophcerb.bsky.social" title="Bluesky" icon="bluesky" >}}
+  {{< card link="https://www.youtube.com/@sophcerb" title="YouTube" icon="youtube" >}}
 {{< /cards >}}
 
 ## Top Games

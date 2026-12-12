@@ -29,3 +29,11 @@ Witches' Quarrel comes in 36 sealed envelopes. The first game starts with just t
   {{< card link="https://www.instagram.com/witchesquarrel" title="Instagram" icon="instagram" >}}
 {{< /cards >}}
 
+## Top Games
+
+Click a game to visit its BoardGameGeek page.
+
+{{< cards cols="3" >}}
+  {{< card title="Witches' Quarrel: Small Beginnings" image="images/exhibitors/rakshasa games.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/334709/witches-quarrel-small-beginnings" >}}
+{{< /cards >}}
+

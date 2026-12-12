@@ -26,3 +26,13 @@ Chip Theory Games (CTG) is a renowned board game company known for its innovativ
   {{< card link="https://x.com/chiptheorygames?lang=en" title="Twitter" icon="twitter" >}}
   {{< card link="https://www.youtube.com/c/ChipTheoryGames" title="YouTube" icon="youtube" >}}
 {{< /cards >}}
+
+## Top Games
+
+Click a game to visit its BoardGameGeek page.
+
+{{< cards cols="3" >}}
+  {{< card title="Too Many Bones" image="ctg-too-many-bones.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/192135/too-many-bones" >}}
+  {{< card title="Cloudspire" image="ctg-cloudspire.jpg" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/262211/cloudspire" >}}
+  {{< card title="The Elder Scrolls: Betrayal of the Second Era" image="ctg-elder-scrolls.png" imageStyle="width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;" link="https://boardgamegeek.com/boardgame/356080/the-elder-scrolls-betrayal-of-the-second-era" >}}
+{{< /cards >}}

@@ -24,4 +24,8 @@ I have two businesses in Minnesota: I am a freelance illustrator for fantasy and
 {{< cards >}}
   {{< card link="https://www.instagram.com/thebirdhive" title="Instagram" icon="instagram" >}}
   {{< card link="https://www.instagram.com/addyvin" title="Addy Vin on Instagram" icon="instagram" >}}
+  {{< card link="https://www.facebook.com/BirdHiveDesign" title="Facebook" icon="facebook" >}}
+  {{< card link="https://bsky.app/profile/thebirdhive.bsky.social" title="Bluesky" icon="bluesky" >}}
+  {{< card link="https://www.tiktok.com/@thebirdhive" title="TikTok" icon="link" >}}
+  {{< card link="https://www.pinterest.com/addyvin0726/" title="Pinterest" icon="link" >}}
 {{< /cards >}}
