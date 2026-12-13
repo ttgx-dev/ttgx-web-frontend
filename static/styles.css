@@ -120,8 +120,25 @@ article {
     border: 1px solid #d5e0e5;
     border-radius: 0.75rem;
     display: flex;
+    flex: 1;
     flex-direction: column;
     padding: 1.25rem;
+}
+
+.ttgx-price-card-link {
+    color: inherit;
+    display: flex;
+    text-decoration: none;
+}
+
+.ttgx-price-card-link:hover .ttgx-price-card {
+    border-color: #016183;
+}
+
+.ttgx-price-card-link:focus-visible {
+    border-radius: 0.75rem;
+    outline: 3px solid #016183;
+    outline-offset: 3px;
 }
 
 .ttgx-price-card h3 {
@@ -193,30 +210,6 @@ article {
     color: #075b77;
     display: block;
     margin-bottom: 0.2rem;
-}
-
-.ttgx-price-card__action .ttgx-button {
-    display: block;
-    width: 100%;
-}
-
-.ttgx-button {
-    background: #016183;
-    border: 1px solid #016183;
-    border-radius: 0.4rem;
-    color: #fff !important;
-    display: inline-block;
-    font-weight: 700;
-    margin-top: auto;
-    padding: 0.65rem 0.9rem;
-    text-align: center;
-    text-decoration: none !important;
-    white-space: nowrap;
-}
-
-.ttgx-button:hover,
-.ttgx-button:focus-visible {
-    background: #014b66;
 }
 
 .ttgx-perks {

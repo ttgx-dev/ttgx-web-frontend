@@ -10,6 +10,7 @@
   {{- errorf "badge data for %q must include name, price, benefits, and url" $id -}}
 {{- end -}}
 {{- $class := cond $badge.originalPrice "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
+<a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}" target="_blank">
 <article class="{{ $class }}">
   <h3>{{ $badge.name }}</h3>
   <p class="ttgx-price">{{- with $badge.originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $badge.price }}</p>
@@ -18,7 +19,7 @@
   {{- end }}
   <ul class="ttgx-badge-benefits">
     {{- range $badge.benefits }}
-    <li>{{ . }}</li>
+    <li>{{ . | $.Page.RenderString (dict "display" "inline") }}</li>
     {{- end }}
   </ul>
   {{- with $badge.merch }}
@@ -32,6 +33,6 @@
     {{- with $badge.reason }}
     <p class="ttgx-badge-reason">{{ . }}</p>
     {{- end }}
-    <a class="ttgx-button" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}">Buy</a>
   </div>
 </article>
+</a>

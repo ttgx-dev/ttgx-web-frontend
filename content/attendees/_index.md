@@ -12,8 +12,8 @@ Twin Cities Tabletop Games Expo is a Minnesota tabletop gaming convention taking
 Attendees can shop from 30+ booths featuring local and internationally recognized board game publishers, play games from the free game library, and take part in tournaments, giveaways, community-submitted scheduled games, and other tabletop events. The event schedule is currently planned for publication on February 26, 2027, when event registration opens. Events are included with admission by default, although some events may charge a premium to cover the cost of materials or items attendees take home.
 
 {{< cards cols="3" >}}
-  {{< card title="Join Our Community" subtitle="Join our community Discord server to discuss the event and the boardgaming hobby!"  icon="discord" image="images/attendees.webp" link="https://discord.gg/uEZ8jdZC5v" >}}
-  {{< card title="Volunteer" subtitle="Earn a free badge, help shape the event, and bring it to life by volunteering your time." icon="user-group" image="images/volunteers.webp" link="/volunteers" >}}
+  {{< card title="Join Our Community" subtitle="Join our community Discord server to discuss the event and the boardgaming hobby!"  icon="discord" link="https://discord.gg/uEZ8jdZC5v" >}}
+  {{< card title="Volunteer" subtitle="Earn a free badge, help shape the event, and bring it to life by volunteering your time." icon="user-group" link="/volunteers" >}}
 {{< /cards >}}
 
 ### Convention Hours
@@ -29,8 +29,6 @@ The exhibit hall is open during these hours:
 - Sunday: 10 AM - 4 PM
 
 ### Badge Options and Policies
-
-All badge options include admission to the convention during the applicable dates. Taxes and Tabletop.Events fees are added at checkout.
 
 <aside class="ttgx-early-callout">
   <h3>Why Buy Early?</h3>
@@ -48,7 +46,7 @@ All badge options include admission to the convention during the applicable date
   {{< badge-card id="three_day_deluxe" >}}
   {{< badge-card id="three_day_all_in" >}}
 </div>
-<p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+<p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
 
 Badges are refundable and transferable until April 15, 2027, one day before the first day of TTGX. Refunds are subject to a 6% processing fee and are issued to the original payment method. Transfer requests must come from the original purchaser and include the new attendee's full name and email address. No-shows are not eligible for refunds. 
 
@@ -64,7 +62,7 @@ The [Embassy Suites by Hilton Minneapolis North](https://www.hilton.com/en/book/
 
 <br />
 
-{{< hextra/hero-button text="Get Driving Directions" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
+{{< hextra/hero-button text="Get Driving Directions" style="background-color: #016183; border-color: #016183;" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
 
 ### Food and Concessions
 

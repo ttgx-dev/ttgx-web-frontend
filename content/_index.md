@@ -27,9 +27,9 @@ description: An annual tabletop gaming convention featuring a large exhibit hall
 {{< /hextra/feature-grid >}}
 
 <section class="ttgx-highlights" aria-label="Attendee highlights">
-  <div><strong>Exhibit Hall</strong><span>13,000-square-feet filled with publishers and creators</span></div>
-  <div><strong>Game Library</strong><span>1,000's of games available to play all weekend</span></div>
-  <div><strong>Scheduled Events</strong><span>Learn-to-Plays, meetups, tournaments, and more!</span></div>
+  <div><a href="/exhibitors"><strong>Exhibit Hall</strong></a><span>13,000-square-feet filled with publishers and creators</span></div>
+  <div><a href="https://boardgamegeek.com/collection/user/Tabletop2DCon"><strong>Game Library</strong></a><span>1,000's of games available to play all weekend</span></div>
+  <div><a href="/events"><strong>Scheduled Events</strong></a><span>Learn-to-Plays, meetups, tournaments, and more!</span></div>
 </section>
 
 **Celebrate the Midwest's thriving tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us for three days of open gaming, scheduled events, and a 13,000-square-foot exhibit hall packed with local creators.
@@ -51,13 +51,13 @@ Whether you want to browse a one-of-a-kind show floor or spend the entire weeken
     {{< badge-card id="three_day_deluxe" >}}
     {{< badge-card id="three_day_all_in" >}}
   </div>
-  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
+  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
 </section>
 
 <section class="ttgx-perks" aria-label="Know before you go">
-  <div><strong>Free Parking</strong><span>At the Heritage Center</span></div>
-  <div><strong>Kids 6 &amp; Under Free</strong><span>With a registered adult</span></div>
-  <div><strong>Connected Hotel</strong><span>Room block from $145/night</span></div>
+  <div><a href="https://heritagecenter.mn"><strong>Free Parking</strong></a><span>At the Heritage Center</span></div>
+  <div><a href="/attendees/#accessibility-and-family-information"><strong>Kids 6 &amp; Under Free</strong></a><span>With a registered adult</span></div>
+  <div><a href="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT"><strong>Connected Hotel</strong></a><span>Room block from $145/night</span></div>
 </section>
 
 <iframe width="540" height="225" title="Subscribe to TTGX news" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen style="overflow:hidden;display: block;margin-left: auto;margin-right: auto;padding: 0;max-width: 100%;"></iframe>
@@ -69,4 +69,4 @@ Whether you want to browse a one-of-a-kind show floor or spend the entire weeken
   {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" method="Resize" options="600x q80 webp" >}}
 {{< /cards >}}
 
-Interested in exhibiting at the event, or sponsoring it? [Apply through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
+Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
