@@ -9,7 +9,6 @@
       "Game library access",
       "Scheduled event access"
     ],
-    "reason": "Choose the day that fits your schedule and enjoy a full day of games.",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes"
   },
   "three_day_base": {
@@ -23,7 +22,6 @@
       "Scheduled event access",
       "Collectible TTGX meeple set"
     ],
-    "reason": "Get the full TTGX experience at a discounted price.",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base"
   },
   "three_day_deluxe": {
@@ -32,24 +30,12 @@
     "originalPrice": "$100",
     "priceLabel": "Early Bird Ends 12/31",
     "benefits": [
-      "Full weekend admission",
-      "5 sweepstakes entries",
-      "Exhibit hall access",
-      "Game library access",
-      "Scheduled event access",
-      "Collectible TTGX meeple set",
+      "Includes everything in 3-Day Deluxe",
+      "1 sweepstakes entry (5 total)",
       "Premium tote bag",
       "Custom dice bag",
       "Metal 1st player coin",
       "Commemorative TTGX pin"
-    ],
-    "reason": "Enjoy the full weekend with a bundle of TTGX keepsakes.",
-    "merch": [
-      "Tote Bag",
-      "Dice Bag",
-      "Pin",
-      "Coin",
-      "Meeple Set"
     ],
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe"
   },
@@ -59,25 +45,10 @@
     "originalPrice": "$150",
     "priceLabel": "Early Bird Ends 12/31",
     "benefits": [
-      "Full weekend admission",
-      "6 sweepstakes entries",
-      "Exhibit hall access",
-      "Game library access",
-      "Scheduled event access",
-      "Collectible TTGX meeple set",
-      "Deluxe merch bundle",
-      "Early event signup",
+      "Includes everything in 3-Day Deluxe",
+      "1 sweepstakes entry (6 total)",
       "Priority badge pickup",
-      "Supporter appreciation event",
-      "Crisp high fives 🙌"
-    ],
-    "reason": "Get the most from TTGX with early signup, added perks, and a little extra appreciation.",
-    "merch": [
-      "Tote Bag",
-      "Dice Bag",
-      "Pin",
-      "Coin",
-      "Meeple Set"
+      "Supporter appreciation event"
     ],
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in"
   }

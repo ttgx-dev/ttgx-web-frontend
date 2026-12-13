@@ -6,8 +6,8 @@
 {{- if not $badge -}}
   {{- errorf "badge-card shortcode references unknown badge id %q" $id -}}
 {{- end -}}
-{{- if or (not $badge.name) (not $badge.price) (not $badge.benefits) (not $badge.reason) (not $badge.url) -}}
-  {{- errorf "badge data for %q must include name, price, benefits, reason, and url" $id -}}
+{{- if or (not $badge.name) (not $badge.price) (not $badge.benefits) (not $badge.url) -}}
+  {{- errorf "badge data for %q must include name, price, benefits, and url" $id -}}
 {{- end -}}
 {{- $class := cond $badge.originalPrice "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
 <article class="{{ $class }}">
@@ -29,7 +29,9 @@
   </div>
   {{- end }}
   <div class="ttgx-price-card__action">
-    <p class="ttgx-badge-reason">{{ $badge.reason }}</p>
+    {{- with $badge.reason }}
+    <p class="ttgx-badge-reason">{{ . }}</p>
+    {{- end }}
     <a class="ttgx-button" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}">Buy</a>
   </div>
 </article>

@@ -27,29 +27,31 @@ description: An annual tabletop gaming convention featuring a large exhibit hall
 {{< /hextra/feature-grid >}}
 
 <section class="ttgx-highlights" aria-label="Attendee highlights">
-  <div><strong>13,000 Sq. Ft.</strong><span>Exhibit Hall filled with publishers and artists</span></div>
-  <div><strong>Huge</strong><span>Free-Play Library with thousands of games</span></div>
-  <div><strong>Scheduled</strong><span>Learn-to-Plays, Tournaments &amp; RPGs</span></div>
+  <div><strong>Exhibit Hall</strong><span>13,000-square-feet filled with publishers and creators</span></div>
+  <div><strong>Game Library</strong><span>1,000's of games available to play all weekend</span></div>
+  <div><strong>Scheduled Events</strong><span>Learn-to-Plays, meetups, tournaments, and more!</span></div>
 </section>
 
-An annual tabletop gaming convention featuring a large exhibit hall with local game publishers, a huge open play game library, organized gaming events, and more!
+**Celebrate the Midwest's thriving tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us for three days of open gaming, scheduled events, and a 13,000-square-foot exhibit hall packed with local creators.
 
-Come join TTGX in connecting with the culture behind the scenes: publishers and designers of your favorite games, local indies in your city, and the board gaming communities that tie it all together.
+Minnesota and the Midwest have a deep history of tabletop gaming. TTGX puts that local scene front and center in Brooklyn Center, bringing together the publishers, indie designers, and neighborhood gaming groups that make the hobby great.
 
-Minnesota and the Midwest are powerhouses of board game business and culture, hosting world-class publishers, unbeatable conventions, and a long and storied history of playing tabletop games. TTGX brings them front and center.
+Whether you want to browse a one-of-a-kind show floor or spend the entire weekend rolling dice, there is a spot at the table for you:
 
-Join us for scheduled and free play board games, card games, big-game events, giveaways, local board game communities, and a one-of-a-kind exhibitor hall packed with local publishers big and small!
+- **[Explore the Exhibit Hall](/exhibitors):** Browse booths from local publishers big and small, demo new games, and buy directly from the people who made them.
+- **[Play From the Game Library](https://boardgamegeek.com/collection/user/Tabletop2DCon):** Grab a seat in the open-play area with your friends or join a pickup group to try hundreds of board and card games.
+- **[Join Scheduled Events](/events):** Sign up for organized tournaments, big-game sessions, and community-run events throughout the weekend.
+- **Meet the Community:** Connect with local Twin Cities gaming clubs and enter giveaways all weekend long.
 
 <section class="ttgx-badge-section" id="badges">
   <h2>Choose Your Badge</h2>
-  <p>All badges include admission for the dates covered. Taxes and Tabletop.Events fees are added at checkout.</p>
   <div class="ttgx-pricing-grid">
     {{< badge-card id="one_day" >}}
     {{< badge-card id="three_day_base" >}}
     {{< badge-card id="three_day_deluxe" >}}
     {{< badge-card id="three_day_all_in" >}}
   </div>
-  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets.</p>
+  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events—you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
 </section>
 
 <section class="ttgx-perks" aria-label="Know before you go">
@@ -67,6 +69,4 @@ Join us for scheduled and free play board games, card games, big-game events, gi
   {{< card title="Speedrobo Games" image="images/exhibitors/speedrobo games.jpg" link="/exhibitors/details/speedrobo-games" method="Resize" options="600x q80 webp" >}}
 {{< /cards >}}
 
-## Apply to Exhibit
-
-Interested in exhibiting? [Apply for a booth through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
+Interested in exhibiting at the event, or sponsoring it? [Apply through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
