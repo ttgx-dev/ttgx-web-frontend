@@ -1,7 +1,7 @@
 {
   "one_day": {
     "name": "1-Day Badges",
-    "price": "$20+",
+    "price": "$20 - $30",
     "benefits": [
       "One day admission",
       "1 sweepstakes entry",
@@ -47,6 +47,7 @@
     "benefits": [
       "**Everything in 3-Day Deluxe**",
       "1 sweepstakes entry (6 total)",
+      "Early event signup",
       "Priority badge pickup",
       "Supporter appreciation event"
     ],

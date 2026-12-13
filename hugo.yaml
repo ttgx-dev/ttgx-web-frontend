@@ -74,6 +74,9 @@ menu:
         icon: external-link
 
 params:
+  title: Twin Cities Tabletop Games Expo
+  images:
+    - /images/social-card.webp
   banner:
     message: '[Early Bird Deluxe & All-In Pricing Ends Dec 31 — Plus Automatic Entry into Monthly Game Giveaways!](/#badges)'
   externalLinkDecoration: true

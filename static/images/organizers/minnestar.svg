@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="icon" clip-path="url(#clip-icon)">
+    <rect width="512" height="512" fill="#fff"/>
+    <g id="Group_1" data-name="Group 1">
+      <path id="Path_122" data-name="Path 122" d="M98.19,79.328V40.348h20.682V79.328l33.562-19.661,10.505,17.966-33.562,19.32,33.562,19.32L152.766,134.58l-33.895-19.661v38.639H98.19V114.918L63.957,134.58l-9.831-18.307,33.216-19.32L54.127,77.633l10.51-17.966Z" transform="translate(263.041 204.547)" fill="#ea3b43"/>
+      <path id="Path_123" data-name="Path 123" d="M.1.359.053,71.287,110.991,228.7,295.1,0Z" transform="translate(86.195 72.595)" fill="#3f4281"/>
+      <path id="Path_125" data-name="Path 125" d="M0,312.218,111.169,174.111.226,16.693Z" transform="translate(86.021 127.188)" fill="#1692c5"/>
+    </g>
+  </g>
+</svg>

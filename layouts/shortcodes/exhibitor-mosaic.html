@@ -1,4 +1,19 @@
 {{- $exhibitors := .Site.Data.exhibitors -}}
+{{- $sponsorSlugs := slice -}}
+{{- with .Get "sponsors" -}}
+  {{- $sponsorSlugs = split . "," -}}
+{{- end -}}
+{{- with .Get "slugs" -}}
+  {{- $exhibitors = slice -}}
+  {{- range (split . ",") -}}
+    {{- $slug := . -}}
+    {{- $matches := where $.Site.Data.exhibitors "slug" $slug -}}
+    {{- if not $matches -}}
+      {{- errorf "exhibitor-mosaic shortcode references unknown exhibitor slug %q" $slug -}}
+    {{- end -}}
+    {{- $exhibitors = $exhibitors | append (index $matches 0) -}}
+  {{- end -}}
+{{- end -}}
 {{- if not $exhibitors -}}
   {{- errorf "exhibitor-mosaic shortcode requires a non-empty data/exhibitors.json file" -}}
 {{- end -}}
@@ -14,8 +29,16 @@
       {{- errorf "exhibitor %q references missing image %q" .title .image -}}
     {{- end -}}
     {{- $processedImage := $image.Resize "480x q80 webp" | fingerprint -}}
-    <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $exhibitor.title }}">
+    {{- $isSponsor := in $sponsorSlugs $exhibitor.slug -}}
+    {{- $ariaLabel := $exhibitor.title -}}
+    {{- if $isSponsor -}}
+      {{- $ariaLabel = printf "%s, Sponsor" $exhibitor.title -}}
+    {{- end -}}
+    <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $ariaLabel }}">
       <img src="{{ $processedImage.RelPermalink }}" alt="" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
+      {{- if $isSponsor }}
+      <span class="ttgx-exhibitor-sponsor-badge">Sponsor</span>
+      {{- end }}
     </a>
   {{- end -}}
 </div>
