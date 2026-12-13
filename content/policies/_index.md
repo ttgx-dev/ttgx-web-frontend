@@ -8,8 +8,4 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 The latest policies and rules for the Twin Cities Tabletop Games Expo.

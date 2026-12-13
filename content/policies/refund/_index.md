@@ -8,10 +8,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 Badge refunds are available up to one (1) day prior to the first day of TTGX, subject to a six percent (6%) processing fee. Refunds are issued to the original payment method.
 
 For TTGX 2027 (April 16-18, 2027), the refund deadline is April 15, 2027.

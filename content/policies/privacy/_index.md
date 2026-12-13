@@ -8,10 +8,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 ## What This Policy Covers
 
 Twin Cities Tabletop Games Expo (TTGX) is operated by Trove Expo Group, LLC. This Privacy Policy describes how we collect, use, retain, and disclose personal information in connection with our website, convention, registrations, applications, communications, and related activities.

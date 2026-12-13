@@ -5,10 +5,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 Alongside the open game library and exhibit hall, TTGX will host scheduled events throughout the convention. Expect scheduled board game sessions, tournaments, card games, big-game events, giveaways, and creative community-led activities. Events are hosted by attendees, exhibitors, and other members of the tabletop community.
 
 ## Join an Event

@@ -5,10 +5,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 Email us at <a href="mailto:contact@ttgexpo.com" target="_blank">contact@ttgexpo.com</a> or reach out through one of the links below.
 
 {{< cards >}}

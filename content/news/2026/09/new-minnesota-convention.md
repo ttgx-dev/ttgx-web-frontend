@@ -7,10 +7,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 The Twin Cities Tabletop Games Expo (TTGX for short) is a new expo-style event coming to Brooklyn Center, Minnesota, April 16-18, 2027. The event is a three-day paid event featuring:
 - An exhibit hall primarily filled with Minnesota and Midwest board game publishers
 - A free-play game library with more than 2,000 board games

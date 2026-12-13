@@ -6,8 +6,4 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 The latest news and blog posts about the Twin Cities Tabletop Games Expo.

@@ -7,8 +7,4 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 The monthly giveaway has stuff!

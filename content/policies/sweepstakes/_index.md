@@ -8,10 +8,6 @@ toc: false
 type: blog
 ---
 
-<head>
-    <link rel="stylesheet" href="/styles.css">
-</head>
-
 # Twin Cities Tabletop Games Expo
 
 **2026-2027 Sweepstakes Official Rules**

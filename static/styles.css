@@ -7,6 +7,10 @@ article {
     box-shadow: 5px 0px 10px rgba(0, 0, 0, 0.1); /* h-offset, v-offset, blur, color */
 }
 
+.hextra-max-content-width > h1 + .content {
+    margin-top: 1rem;
+}
+
 .hextra-card {
     background-color: #FFFFFF7F;
 }
