@@ -11,11 +11,14 @@ type: blog
 
 Alongside the open game library and exhibit hall, TTGX will host scheduled events throughout the convention. Expect scheduled board game sessions, tournaments, card games, big-game events, giveaways, and creative community-led activities. Events are hosted by attendees, exhibitors, and other members of the tabletop community.
 
-Events are scheduled time slots for a specific activity. Most are included with convention admission; an event may charge an additional fee when it includes materials or take-home items.
-
 ## Join an Event
 
-All-In event registration opens February 19th, 2027, for attendees with a 3 Day All-In badge. Event registration opens to all attendees February 26th, 2027, through [Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo). Browse the schedule and register for events that interest you. Some events have limited seats, and some may have an additional fee.
+All-In event registration opens **February 19th, 2027**, for attendees with a 3 Day All-In badge. Event registration opens to all attendees **February 26th, 2027**, through Tabletop.Events. Some events have limited seats, and some may have an additional fee.
+
+{{< callout >}}
+  The event schedule is still pending... Stay tuned!
+{{< /callout >}}
+
 
 ## Host an Event
 

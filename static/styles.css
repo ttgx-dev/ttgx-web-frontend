@@ -233,7 +233,7 @@ article {
     border: 1px solid #c5dbe3;
     border-radius: 0.9rem;
     display: grid;
-    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.16rem;
     margin: 1rem auto 1.25rem;
     max-width: 52rem;

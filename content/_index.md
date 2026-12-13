@@ -18,8 +18,6 @@ description: An annual tabletop gaming convention featuring a large exhibit hall
   April 16th - 18th, 2027 | Brooklyn Center, MN
 {{< /hextra/hero-subtitle >}}
 
-An annual tabletop gaming convention featuring a large exhibit hall with local game publishers, a huge open play game library, organized gaming events, and more!
-
 {{< asset-image image="images/banner-wide.webp" alt="Wide image of boardgame boxes" fetchpriority="high" >}}
 
 <br/>
@@ -33,6 +31,8 @@ An annual tabletop gaming convention featuring a large exhibit hall with local g
   <div><strong>Huge</strong><span>Free-Play Library with thousands of games</span></div>
   <div><strong>Scheduled</strong><span>Learn-to-Plays, Tournaments &amp; RPGs</span></div>
 </section>
+
+An annual tabletop gaming convention featuring a large exhibit hall with local game publishers, a huge open play game library, organized gaming events, and more!
 
 Come join TTGX in connecting with the culture behind the scenes: publishers and designers of your favorite games, local indies in your city, and the board gaming communities that tie it all together.
 
@@ -59,24 +59,6 @@ Join us for scheduled and free play board games, card games, big-game events, gi
 </section>
 
 <iframe width="540" height="225" title="Subscribe to TTGX news" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen style="overflow:hidden;display: block;margin-left: auto;margin-right: auto;padding: 0;max-width: 100%;"></iframe>
-
-## Important Dates
-
-**✅ Exhibitor Applications Open** - [View](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply)\
-**✅ Volunteer Applications Open** - [View](https://forms.gle/AZonfhGZXNVSALNs7)\
-**✅ Badge Sales Open** - [View](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes)\
-**✅ Event Submissions Open** - [View](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events)\
-🕒 Early Event Submissions Close - January 22nd, 2027\
-🕒 All-In Event Registrations Open - February 19th, 2027\
-🕒 Event Registrations Open - February 26th, 2027\
-🕒 Late Event Submissions Close - March 19th, 2027\
-🥳 First Day of Expo - April 16th, 2027
-
-## Exhibitors
-
-{{< exhibitor-mosaic >}}
-
-[View All Exhibitors →](/exhibitors#attending-exhibitors)
 
 ## Sponsors
 
