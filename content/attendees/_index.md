@@ -46,6 +46,7 @@ The exhibit hall is open during these hours:
   {{< badge-card id="three_day_deluxe" >}}
   {{< badge-card id="three_day_all_in" >}}
 </div>
+<p class="ttgx-checkout-note">* Tentative designs shown</p>
 <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
 
 Badges are refundable and transferable until April 15, 2027, one day before the first day of TTGX. Refunds are subject to a 6% processing fee and are issued to the original payment method. Transfer requests must come from the original purchaser and include the new attendee's full name and email address. No-shows are not eligible for refunds. 

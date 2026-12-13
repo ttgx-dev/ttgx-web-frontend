@@ -19,8 +19,14 @@
       "4 sweepstakes entries",
       "Exhibit hall access",
       "Game library access",
-      "Scheduled event access",
-      "Collectible meeple set"
+      "Scheduled event access"
+    ],
+    "merchImages": [
+      {
+        "image": "/images/merch/meeples.png",
+        "alt": "Collectible meeple set mockup",
+        "label": "Collectible meeple set *"
+      }
     ],
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base"
   },
@@ -31,11 +37,29 @@
     "priceLabel": "Early Bird Ends 12/31",
     "benefits": [
       "**Everything in 3-Day Base**",
-      "1 sweepstakes entry (5 total)",
-      "Premium tote bag",
-      "Custom dice bag",
-      "Metal 1st player coin",
-      "Themed enamel pin"
+      "1 sweepstakes entry (5 total)"
+    ],
+    "merchImages": [
+      {
+        "image": "/images/merch/tote-bag.png",
+        "alt": "Premium tote bag mockup",
+        "label": "Premium tote bag *"
+      },
+      {
+        "image": "/images/merch/dice-bag.png",
+        "alt": "Custom dice bag mockup",
+        "label": "Custom dice bag *"
+      },
+      {
+        "image": "/images/merch/first-player-coin.png",
+        "alt": "Metal first player coin mockup",
+        "label": "Metal 1st player coin *"
+      },
+      {
+        "image": "/images/merch/enamel-pin.png",
+        "alt": "Themed enamel pin mockup",
+        "label": "Enamel pin *"
+      }
     ],
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe"
   },

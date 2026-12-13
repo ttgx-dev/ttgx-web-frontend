@@ -29,6 +29,18 @@
     {{- end }}
   </div>
   {{- end }}
+  {{- with $badge.merchImages }}
+  <div class="ttgx-badge-merch">
+    <div class="ttgx-badge-merch__items">
+      {{- range . }}
+      <figure>
+        <img src="{{ .image }}" alt="{{ .alt }}" loading="lazy" decoding="async">
+        <figcaption>{{ .label }}</figcaption>
+      </figure>
+      {{- end }}
+    </div>
+  </div>
+  {{- end }}
   <div class="ttgx-price-card__action">
     {{- with $badge.reason }}
     <p class="ttgx-badge-reason">{{ . }}</p>

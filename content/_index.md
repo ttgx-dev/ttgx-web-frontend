@@ -58,19 +58,8 @@ Whether you want to browse a one-of-a-kind show floor or spend the entire weeken
     {{< badge-card id="three_day_deluxe" >}}
     {{< badge-card id="three_day_all_in" >}}
   </div>
+  <p class="ttgx-checkout-note">* Tentative designs shown</p>
   <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Tabletop.Events is used by major tabletop conventions, so you can easily build your schedule and sign up for events later. Taxes and Tabletop.Events fees are added at checkout.</p>
-</section>
-
-<section class="ttgx-badge-section" id="badges">
-  <h2>Merchandise</h2>
-  <div class="ttgx-merch-grid">
-    <figure><img src="/images/merch/meeples.png" alt="Collectible meeple set mockup" loading="lazy" decoding="async"><figcaption>Collectible meeple set</figcaption></figure>
-    <figure><img src="/images/merch/tote-bag.png" alt="Premium tote bag mockup" loading="lazy" decoding="async"><figcaption>Premium tote bag</figcaption></figure>
-    <figure><img src="/images/merch/dice-bag.png" alt="Custom dice bag mockup" loading="lazy" decoding="async"><figcaption>Custom dice bag</figcaption></figure>
-    <figure><img src="/images/merch/first-player-coin.png" alt="Metal first player coin mockup" loading="lazy" decoding="async"><figcaption>Metal 1st player coin</figcaption></figure>
-    <figure><img src="/images/merch/enamel-pin.png" alt="Themed enamel pin mockup" loading="lazy" decoding="async"><figcaption>Themed enamel pin</figcaption></figure>
-  </div>
-  <p class="ttgx-merch-preview__caption">Tentative designs shown.</p>
 </section>
 
 <section class="ttgx-perks" aria-label="Know before you go">
