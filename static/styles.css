@@ -1,10 +1,21 @@
 body {
     background-color: #ececec;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.dark body {
+    background-color: #111;
 }
 
 article {
-    background-color: rgba(255,255,255,0.95);
+    background-color: #fff;
     box-shadow: 5px 0px 10px rgba(0, 0, 0, 0.1); /* h-offset, v-offset, blur, color */
+}
+
+.dark article {
+    background-color: #111;
 }
 
 .hextra-max-content-width > h1 + .content {
@@ -12,11 +23,20 @@ article {
 }
 
 .hextra-card {
-    background-color: #FFFFFF7F;
+    background-color: #fff;
+}
+
+.dark .hextra-card {
+    background-color: #111;
 }
 
 .hextra-footer {
-    background-color: rgba(255,255,255,0.90);
+    background-color: #fff;
+    margin-top: auto;
+}
+
+.dark .hextra-footer {
+    background-color: #111;
 }
 
 .hextra-banner {

@@ -12,7 +12,7 @@ Alongside the open game library and exhibit hall, TTGX will host scheduled event
 All-In event registration opens **February 19th, 2027**, for attendees with a 3 Day All-In badge. Event registration opens to all attendees **February 26th, 2027**, through Tabletop.Events. Some events have limited seats, and some may have an additional fee.
 
 {{< callout >}}
-  The event schedule is still pending... Stay tuned!
+  The event schedule will be published **February 17th**... Stay tuned!
 {{< /callout >}}
 
 

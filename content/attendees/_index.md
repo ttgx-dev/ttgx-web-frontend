@@ -35,7 +35,7 @@ The exhibit hall is open during these hours:
   <ul>
     <li>Lock in Early Bird Deluxe and All-In rates before December 31.</li>
     <li>Get automatic entry into every remaining monthly game giveaway.</li>
-    <li>All-In badge holders get early event registration starting February 19, before the schedule and general registration open February 26, 2027.</li>
+    <li>All-In badge holders get early event registration starting February 19, before the general registration open February 26, 2027.</li>
   </ul>
 </aside>
 
