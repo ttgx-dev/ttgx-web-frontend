@@ -1,0 +1,10 @@
+{{- with .Page.Params.faqs -}}
+<div class="ttgx-faq">
+  {{- range . }}
+  <details class="ttgx-faq__item">
+    <summary class="ttgx-faq__question">{{ .q }}</summary>
+    <p class="ttgx-faq__answer">{{ .a }}</p>
+  </details>
+  {{- end }}
+</div>
+{{- end -}}

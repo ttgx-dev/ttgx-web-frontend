@@ -1,3 +1,7 @@
+{{- if .IsHome -}}
+<link rel="preconnect" href="https://assets.brevo.com" crossorigin="">
+<link rel="preconnect" href="https://bd3f8dd0.sibforms.com" crossorigin="">
+{{- end -}}
 {{- with resources.Get "images/background.webp" | fingerprint -}}
 <style>
   body { background-image: url("{{ .RelPermalink }}"); }

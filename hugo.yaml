@@ -1,6 +1,6 @@
 baseURL: https://ttgexpo.com/
 languageCode: en-us
-title: Twin Cities Tabletop Games Expo | Minnesota Board Game Convention
+title: Twin Cities Tabletop Games Expo | Minnesota Board Game Event
 theme: hextra
 enableGitInfo: true
 enableRobotsTXT: true
@@ -78,7 +78,7 @@ params:
   images:
     - /images/social-card.webp
   banner:
-    message: '[Early Bird Deluxe & All-In Pricing Ends Dec 31 — Plus Automatic Entry into Monthly Game Giveaways!](/#badges)'
+    message: '[Early Bird Deluxe & All-In Pricing Ends Dec 31 - Plus Automatic Entry into Monthly Game Giveaways!](/#badges)'
   externalLinkDecoration: true
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"

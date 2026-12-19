@@ -1,3 +1,5 @@
+{{- $graph := slice -}}
+
 {{- if .IsHome -}}
   {{- $eventImage := "" -}}
   {{- with resources.Get "images/banner-wide.webp" | fingerprint -}}
@@ -5,37 +7,58 @@
   {{- end -}}
   {{- $organizer := dict
     "@type" "Organization"
+    "@id" "https://ttgexpo.com/#organizer"
     "name" "Trove Expo Group, LLC"
     "url" "https://ttgexpo.com/about-us/"
     "sameAs" (slice
       "https://www.facebook.com/ttgexpo/"
       "https://www.instagram.com/ttgexpo/"
       "https://bsky.app/profile/ttgexpo.bsky.social"
+      "https://x.com/ttgexpo"
+      "https://discord.gg/uEZ8jdZC5v"
     )
   -}}
-  {{- $badgeURL := "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes" -}}
-  {{- $offers := slice
-    (dict "@type" "Offer" "name" "3 Day Base" "url" $badgeURL "price" 50 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
-    (dict "@type" "Offer" "name" "3 Day Deluxe" "url" $badgeURL "price" 100 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
-    (dict "@type" "Offer" "name" "3 Day All-In" "url" $badgeURL "price" 150 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
-    (dict "@type" "Offer" "name" "Friday Only" "url" $badgeURL "price" 20 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
-    (dict "@type" "Offer" "name" "Saturday Only" "url" $badgeURL "price" 30 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
-    (dict "@type" "Offer" "name" "Sunday Only" "url" $badgeURL "price" 20 "priceCurrency" "USD" "availability" "https://schema.org/InStock")
+  {{- $offers := slice -}}
+  {{- range (slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in") -}}
+    {{- with index $.Site.Data.badges . -}}
+      {{- range .schemaOffers -}}
+        {{- $offer := dict
+          "@type" "Offer"
+          "name" .name
+          "url" .url
+          "price" .price
+          "priceCurrency" "USD"
+          "availability" "https://schema.org/InStock"
+        -}}
+        {{- with .validThrough -}}
+          {{- $offer = merge $offer (dict "validThrough" .) -}}
+        {{- end -}}
+        {{- $offers = $offers | append $offer -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $sponsors := slice
+    (dict "@type" "Organization" "name" "Office Dog Games" "url" "https://ttgexpo.com/exhibitors/details/office-dog-games/")
+    (dict "@type" "Organization" "name" "Speedrobo Games" "url" "https://ttgexpo.com/exhibitors/details/speedrobo-games/")
   -}}
   {{- $event := dict
     "@type" "Event"
+    "@id" "https://ttgexpo.com/#event"
     "name" "Twin Cities Tabletop Games Expo"
-    "description" "A three-day Minnesota tabletop gaming convention featuring local and Midwest game publishers, a large open-play game library, organized events, and an exhibitor hall."
+    "alternateName" "TTGX"
+    "description" "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring 27+ exhibitors, publishers, and creators, a 2,000+ free-play board game library, scheduled board game events, tournaments, and learn-to-play sessions."
+    "keywords" "board game events, Minnesota board game events, Twin Cities board game convention, Minneapolis tabletop gaming event, board game expo"
     "url" .Permalink
     "image" (slice $eventImage)
-    "startDate" "2027-04-16"
-    "endDate" "2027-04-18"
+    "startDate" "2027-04-16T12:00:00-05:00"
+    "endDate" "2027-04-18T16:00:00-05:00"
     "eventStatus" "https://schema.org/EventScheduled"
     "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+    "isAccessibleForFree" false
     "location" (dict
       "@type" "Place"
       "name" "Heritage Center of Brooklyn Center"
-      "url" "https://maps.app.goo.gl/MMPdb53cTw2jywzT9"
+      "url" "https://heritagecenter.mn/"
       "address" (dict
         "@type" "PostalAddress"
         "streetAddress" "6155 Earle Brown Dr"
@@ -46,8 +69,54 @@
       )
     )
     "offers" $offers
+    "sponsor" $sponsors
     "organizer" $organizer
   -}}
-  {{- $graph := dict "@context" "https://schema.org" "@graph" (slice $event $organizer) -}}
-  <script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+  {{- $graph = $graph | append $event $organizer -}}
+{{- end -}}
+
+{{- if and (not .IsHome) (not .Params.noindex) -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (site.Home.Permalink)) -}}
+  {{- $pos := 2 -}}
+  {{- if strings.HasPrefix .RelPermalink "/exhibitors/details/" -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Exhibitors" "item" ("/exhibitors/" | absURL)) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- else if and (strings.HasPrefix .RelPermalink "/news/") (ne .RelPermalink "/news/") -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "News" "item" ("/news/" | absURL)) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- end -}}
+  {{- if .Title -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" .Permalink) -}}
+  {{- end -}}
+  {{- $breadcrumb := dict
+    "@type" "BreadcrumbList"
+    "itemListElement" $crumbs
+  -}}
+  {{- $graph = $graph | append $breadcrumb -}}
+{{- end -}}
+
+{{- with .Params.faqs -}}
+  {{- $questions := slice -}}
+  {{- range . -}}
+    {{- $questions = $questions | append (dict
+      "@type" "Question"
+      "name" .q
+      "acceptedAnswer" (dict
+        "@type" "Answer"
+        "text" .a
+      )
+    ) -}}
+  {{- end -}}
+  {{- if gt (len $questions) 0 -}}
+    {{- $faqSchema := dict
+      "@type" "FAQPage"
+      "mainEntity" $questions
+    -}}
+    {{- $graph = $graph | append $faqSchema -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if gt (len $graph) 0 -}}
+  {{- $schema := dict "@context" "https://schema.org" "@graph" $graph -}}
+  <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 {{- end -}}

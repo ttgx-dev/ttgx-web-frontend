@@ -56,3 +56,5 @@ Minnesota is a hotspot for board game design, and TTGX aims to put a spotlight o
 ## Closing Remarks
 
 We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/uEZ8jdZC5v) what you thought of the post and what you'd like to see next!
+
+{{< badge-cta heading="Join Us at TTGX" body="Visit 27+ Minnesota and Midwest exhibitors, play from our 2,000+ free board game library, and enjoy three days of scheduled board game events starting at $20." ctaText="See Badges (From $20)" ctaLink="/#badges" secondaryText="View All Exhibitors" secondaryLink="/exhibitors/" >}}

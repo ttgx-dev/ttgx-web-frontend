@@ -222,8 +222,7 @@
   }
 
   document.addEventListener("click", (event) => {
-    if (!hasAnalyticsConsent() || event.defaultPrevented || event.button !== 0
-      || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+    if (!hasAnalyticsConsent() || event.defaultPrevented || event.button !== 0) {
       return;
     }
 
@@ -231,8 +230,17 @@
     if (!(target instanceof Element)) return;
     const anchor = target.closest("a[href]");
     if (!(anchor instanceof HTMLAnchorElement) || !isTabletopLink(anchor)
-      || (anchor.target && anchor.target !== "_self")
       || anchor.hasAttribute("download")) {
+      return;
+    }
+
+    const opensInNewContext = (anchor.target && anchor.target !== "_self")
+      || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;
+
+    if (opensInNewContext) {
+      void saveCheckoutContext(journeyLandingUrl).catch((error) => {
+        console.warn("Could not save checkout conversion context", error);
+      });
       return;
     }
 

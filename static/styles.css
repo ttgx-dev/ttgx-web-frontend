@@ -346,8 +346,34 @@ article {
     outline-offset: 3px;
 }
 
+.ttgx-price-card__header {
+    align-items: center;
+    display: flex;
+    gap: 0.5rem;
+    justify-content: space-between;
+}
+
 .ttgx-price-card h3 {
     margin: 0;
+}
+
+.ttgx-featured-tag {
+    background: #238600;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    padding: 0.25rem 0.65rem;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.ttgx-price-subtext {
+    color: #374151;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin: -0.25rem 0 0.65rem;
 }
 
 .ttgx-badge-benefits {
@@ -394,12 +420,185 @@ article {
 
 .ttgx-price-card--featured {
     border: 2px solid #016183;
-    box-shadow: 0 0.35rem 1.25rem rgba(1, 97, 131, 0.12);
+    box-shadow: 0 0.35rem 1.25rem rgba(1, 97, 131, 0.16);
 }
 
 .ttgx-price-card__action {
     margin-top: auto;
     padding-top: 1.25rem;
+}
+
+.ttgx-price-card__button {
+    background: #016183;
+    border-radius: 0.45rem;
+    color: #fff;
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.7rem 1rem;
+    text-align: center;
+    transition: background-color 150ms ease;
+}
+
+.ttgx-price-card-link:hover .ttgx-price-card__button {
+    background: #014c67;
+}
+
+.ttgx-guarantee {
+    background: #eef8f1;
+    border: 1px solid #b9dfc4;
+    border-left: 5px solid #238600;
+    border-radius: 0.6rem;
+    color: #1f2937;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    margin: 1rem 0 0.75rem;
+    padding: 0.85rem 1.1rem;
+}
+
+.ttgx-badge-cta {
+    align-items: center;
+    background: #e4f2f6;
+    border: 1px solid #c5dbe3;
+    border-radius: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    justify-content: space-between;
+    margin: 2.25rem 0 1rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.ttgx-badge-cta__content {
+    flex: 1 1 20rem;
+}
+
+.ttgx-badge-cta__content h2 {
+    color: #075b77;
+    font-size: 1.35rem;
+    margin: 0 0 0.35rem;
+}
+
+.ttgx-badge-cta__content p {
+    color: #374151;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.ttgx-badge-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.ttgx-button-primary,
+.ttgx-button-secondary {
+    border-radius: 0.45rem;
+    display: inline-block;
+    font-weight: 700;
+    padding: 0.7rem 1.15rem;
+    text-decoration: none;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.ttgx-button-primary {
+    background: #016183;
+    border: 2px solid #016183;
+    color: #fff !important;
+}
+
+.ttgx-button-primary:hover {
+    background: #014c67;
+    border-color: #014c67;
+}
+
+.ttgx-button-secondary {
+    background: #fff;
+    border: 2px solid #016183;
+    color: #016183 !important;
+}
+
+.ttgx-button-secondary:hover {
+    background: #f0f8fa;
+}
+
+.ttgx-faq {
+    display: grid;
+    gap: 0.65rem;
+    margin: 1rem 0 2rem;
+}
+
+.ttgx-faq__item {
+    background: #fff;
+    border: 1px solid #d5e0e5;
+    border-radius: 0.6rem;
+    padding: 0.85rem 1.1rem;
+}
+
+.ttgx-faq__question {
+    align-items: center;
+    color: #075b77;
+    cursor: pointer;
+    display: flex;
+    font-weight: 700;
+    gap: 0.45rem;
+    list-style: none;
+    user-select: none;
+}
+
+.ttgx-faq__question::-webkit-details-marker {
+    display: none;
+}
+
+.ttgx-faq__question::before {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.15em 1.15em;
+    content: "";
+    display: inline-block;
+    flex-shrink: 0;
+    height: 1.15em;
+    padding: 0;
+    transition: transform 150ms ease;
+    vertical-align: middle;
+    width: 1.15em;
+}
+
+.ttgx-faq__item[open] > .ttgx-faq__question::before {
+    transform: rotate(90deg);
+}
+
+.ttgx-faq__answer {
+    color: #374151;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin: 0.6rem 0 0;
+}
+
+.ttgx-event-types {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.25rem 0 1.75rem;
+}
+
+.ttgx-event-types > div {
+    background: #f8fcfd;
+    border: 1px solid #d5e0e5;
+    border-radius: 0.65rem;
+    padding: 1rem 1.15rem;
+}
+
+.ttgx-event-types h3 {
+    color: #075b77;
+    font-size: 1.05rem;
+    margin: 0 0 0.35rem;
+}
+
+.ttgx-event-types p {
+    color: #374151;
+    font-size: 0.92rem;
+    margin: 0;
 }
 
 .ttgx-badge-reason {
@@ -534,7 +733,8 @@ article {
     .ttgx-highlights,
     .ttgx-perks,
     .ttgx-pricing-grid,
-    .ttgx-attendee-pricing {
+    .ttgx-attendee-pricing,
+    .ttgx-event-types {
         grid-template-columns: 1fr;
     }
 

@@ -35,7 +35,7 @@
       {{- $ariaLabel = printf "%s, Sponsor" $exhibitor.title -}}
     {{- end -}}
     <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $ariaLabel }}">
-      <img src="{{ $processedImage.RelPermalink }}" alt="" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
+      <img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }} logo" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
       {{- if $isSponsor }}
       <span class="ttgx-exhibitor-sponsor-badge">Sponsor</span>
       {{- end }}

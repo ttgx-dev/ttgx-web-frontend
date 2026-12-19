@@ -81,3 +81,14 @@
 </div>
   {{- end }}
 {{- end }}
+
+<section class="ttgx-badge-cta" aria-label="Get your TTGX badge">
+  <div class="ttgx-badge-cta__content">
+    <h2>Meet {{ $exhibitor.title }} at TTGX</h2>
+    <p>Visit {{ $exhibitor.title }} and {{ sub (len .Site.Data.exhibitors) 1 }} other exhibitors April 16-18, 2027 in Brooklyn Center, MN. Badges start at $20, include 2,000+ free library games and scheduled board game events by default, and are refundable through April 15, 2027.</p>
+  </div>
+  <div class="ttgx-badge-cta__actions">
+    <a class="ttgx-button-primary" href="/#badges">See Badges (From $20)</a>
+    <a class="ttgx-button-secondary" href="/exhibitors/">All Exhibitors</a>
+  </div>
+</section>
