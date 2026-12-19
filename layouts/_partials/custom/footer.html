@@ -1,14 +1,15 @@
+{{- $event := site.Data.event -}}
 <div class="ttgx-footer">
   <div class="ttgx-footer__grid">
     <div class="ttgx-footer__col">
-      <p class="ttgx-footer__heading">Twin Cities Tabletop Games Expo</p>
-      <p class="ttgx-footer__meta">April 16–18, 2027 · Heritage Center of Brooklyn Center, MN (Minneapolis Area)</p>
-      <p class="ttgx-footer__meta"><a href="mailto:contact@ttgexpo.com">contact@ttgexpo.com</a></p>
+      <p class="ttgx-footer__heading">{{ $event.name }}</p>
+      <p class="ttgx-footer__meta">{{ $event.dates }} | {{ $event.venue.name }}, {{ $event.venue.area }}</p>
+      <p class="ttgx-footer__meta"><a href="mailto:{{ $event.email }}">{{ $event.email }}</a></p>
     </div>
     <div class="ttgx-footer__col">
       <p class="ttgx-footer__heading">Explore TTGX</p>
       <ul class="ttgx-footer__links">
-        <li><a href="/#badges">Buy Badges (From $20)</a></li>
+        <li><a href="/#badges">Buy Badges</a></li>
         <li><a href="/events/">Board Game Events</a></li>
         <li><a href="/exhibitors/">Confirmed Exhibitors</a></li>
         <li><a href="/attendees/">Attendee Guide &amp; Hotel</a></li>
@@ -19,7 +20,7 @@
       <p class="ttgx-footer__heading">Resources &amp; News</p>
       <ul class="ttgx-footer__links">
         <li><a href="/minnesota-board-game-events/">2027 MN Board Game Events Guide</a></li>
-        <li><a href="/news/2026/09/monthly-giveaway/">$1,500 Board Game Giveaways</a></li>
+        <li><a href="/news/2026/09/monthly-giveaway/">{{ $event.stats.giveawayValue }} Board Game Giveaways</a></li>
         <li><a href="/news/">Expo News &amp; Updates</a></li>
         <li><a href="/about-us/">About the Organizers</a></li>
       </ul>
@@ -27,13 +28,13 @@
     <div class="ttgx-footer__col">
       <p class="ttgx-footer__heading">Community &amp; Policies</p>
       <ul class="ttgx-footer__links">
-        <li><a href="https://discord.gg/uEZ8jdZC5v" target="_blank" rel="noopener noreferrer">Discord Community</a></li>
-        <li><a href="https://www.instagram.com/ttgexpo/" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://www.facebook.com/ttgexpo/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-        <li><a href="https://bsky.app/profile/ttgexpo.bsky.social" target="_blank" rel="noopener noreferrer">Bluesky</a> · <a href="https://x.com/ttgexpo" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
-        <li><a href="/policies/refund/">Refund Policy</a> · <a id="ttgx-privacy-policy" href="/policies/privacy/">Privacy Policy</a></li>
+        <li><a href="{{ $event.links.discord }}" target="_blank" rel="noopener noreferrer">Discord Community</a></li>
+        <li><a href="{{ $event.links.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a> | <a href="{{ $event.links.facebook }}" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="{{ $event.links.bluesky }}" target="_blank" rel="noopener noreferrer">Bluesky</a> | <a href="{{ $event.links.twitter }}" target="_blank" rel="noopener noreferrer">X / Twitter</a></li>
+        <li><a href="/policies/refund/">Refund Policy</a> | <a id="ttgx-privacy-policy" href="/policies/privacy/">Privacy Policy</a></li>
         <li><a class="ttgx-cookie-settings" id="ttgx-cookie-settings" href="#privacy-choices" aria-controls="privacy-choices" aria-expanded="false">Your Privacy Choices</a></li>
       </ul>
     </div>
   </div>
-  <p class="ttgx-footer-copyright">© {{ now.Year }} Trove Expo Group LLC. All rights reserved.</p>
+  <p class="ttgx-footer-copyright">&copy; {{ now.Year }} {{ $event.organizerName }}</p>
 </div>

@@ -33,7 +33,7 @@ These events are all fantastic and have been staples of the board game scene for
 In my opinion there are a few compelling reasons why someone should come to TTGX when these larger events are an option:
 - Access to small and mid-sized publishers with amazing games that typically aren't at the larger events
 - It's a less crowded experience, making it easier to avoid massive groups of people
-- Significantly less expensive to attend for those in the Midwest United States. Just [$20 for a day, or $50 a weekend](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes) with no additional event fees
+- Significantly less expensive to attend for those in the Midwest United States, starting at [$20 for a day or $50 for the weekend](/#badges), with scheduled events included by default
 
 Even if you go to the larger events, if you live in the Midwest TTGX is going to be a good bang for your buck.
 
@@ -57,4 +57,4 @@ Minnesota is a hotspot for board game design, and TTGX aims to put a spotlight o
 
 We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/uEZ8jdZC5v) what you thought of the post and what you'd like to see next!
 
-{{< badge-cta heading="Join Us at TTGX" body="Visit 27+ Minnesota and Midwest exhibitors, play from our 2,000+ free board game library, and enjoy three days of scheduled board game events starting at $20." ctaText="See Badges (From $20)" ctaLink="/#badges" secondaryText="View All Exhibitors" secondaryLink="/exhibitors/" >}}
+{{< badge-cta heading="Join Us at TTGX" secondaryText="View All Exhibitors" secondaryLink="/exhibitors/" >}}

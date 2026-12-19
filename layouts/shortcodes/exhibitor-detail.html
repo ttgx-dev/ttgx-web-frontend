@@ -15,10 +15,11 @@
   {{- errorf "exhibitor %q references missing image %q" $exhibitor.title $exhibitor.image -}}
 {{- end -}}
 {{- $processedImage := $image.Resize "600x q80 webp" | fingerprint -}}
+{{- $event := site.Data.event -}}
 
 <img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }}" width="240" height="160" style="width: 240px; height: 160px; object-fit: contain;">
 
-<p class="ttgx-exhibitor-meta">Exhibiting at Twin Cities Tabletop Games Expo · April 16–18, 2027 · Minneapolis / Brooklyn Center, MN</p>
+<p class="ttgx-exhibitor-meta">Exhibiting at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}</p>
 
 <p><a href="{{ $exhibitor.website }}" target="_blank" rel="noopener noreferrer">{{ $exhibitor.websiteLabel }}</a></p>
 <div class="ttgx-exhibitor-description">{{- $exhibitor.descriptionHtml | safeHTML -}}</div>
@@ -47,7 +48,7 @@
   {{- with $exhibitor.socialNote }}
 <p>{{ . }}</p>
   {{- end }}
-{{- end }}
+{{- end -}}
 
 {{- with $exhibitor.gamesTitle }}
   {{- $heading := . -}}
@@ -82,15 +83,15 @@
     {{- end }}
 </div>
   {{- end }}
-{{- end }}
+{{- end -}}
 
-<section class="ttgx-badge-cta" aria-label="Get your TTGX badge">
-  <div class="ttgx-badge-cta__content">
-    <h2>Meet {{ $exhibitor.title }} at TTGX</h2>
-    <p>Visit {{ $exhibitor.title }} and {{ sub (len .Site.Data.exhibitors) 1 }} other exhibitors April 16-18, 2027 in Brooklyn Center, MN. Badges start at $20, include 2,000+ free library games and scheduled board game events by default, and are refundable through April 15, 2027.</p>
-  </div>
-  <div class="ttgx-badge-cta__actions">
-    <a class="ttgx-button-primary" href="/#badges">See Badges (From $20)</a>
-    <a class="ttgx-button-secondary" href="/exhibitors/">All Exhibitors</a>
-  </div>
-</section>
+{{- $ctaBody := printf "Visit %s and %d other exhibitors %s in %s, %s. Badges start at $20, include our %s game library and scheduled board game events, and are refundable through %s." $exhibitor.title (sub (len .Site.Data.exhibitors) 1) $event.dates $event.venue.city $event.venue.state $event.stats.libraryGames $event.refund.deadline -}}
+{{- partial "badge-cta.html" (dict
+  "heading" (printf "Meet %s at %s" $exhibitor.title $event.shortName)
+  "body" $ctaBody
+  "ctaText" "Buy Badges"
+  "ctaLink" "/#badges"
+  "secondaryText" "All Exhibitors"
+  "secondaryLink" "/exhibitors/"
+  "ariaLabel" "Get your TTGX badge"
+) -}}

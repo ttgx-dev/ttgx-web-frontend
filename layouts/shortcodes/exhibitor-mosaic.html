@@ -1,12 +1,21 @@
+{{- $event := site.Data.event -}}
 {{- $exhibitors := .Site.Data.exhibitors -}}
-{{- $sponsorSlugs := slice -}}
+{{- $sponsorSlugs := $event.sponsors | default (slice) -}}
 {{- with .Get "sponsors" -}}
   {{- $sponsorSlugs = split . "," -}}
 {{- end -}}
 {{- $showCaptions := eq (.Get "captions") "true" -}}
-{{- with .Get "slugs" -}}
+{{- $slugs := slice -}}
+{{- if eq (.Get "featured") "true" -}}
+  {{- $slugs = $event.featuredExhibitors | default (slice) -}}
+{{- else -}}
+  {{- with .Get "slugs" -}}
+    {{- $slugs = split . "," -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $slugs) 0 -}}
   {{- $exhibitors = slice -}}
-  {{- range (split . ",") -}}
+  {{- range $slugs -}}
     {{- $slug := . -}}
     {{- $matches := where $.Site.Data.exhibitors "slug" $slug -}}
     {{- if not $matches -}}
@@ -55,3 +64,6 @@
     </a>
   {{- end -}}
 </div>
+{{- if eq (.Get "showAllButton") "true" }}
+<p class="ttgx-center-action"><a class="ttgx-button-primary" href="/exhibitors/">View All {{ len .Site.Data.exhibitors }} Confirmed Exhibitors</a></p>
+{{- end -}}

@@ -3,8 +3,8 @@
     const diffMs = deadline.getTime() - Date.now();
     if (diffMs <= 0) return null;
     const days = Math.ceil(diffMs / 86400000);
-    if (days <= 1) return "Last day · Ends tonight";
-    return `${days} days left · Ends Dec 31`;
+    if (days <= 1) return "Last day - Ends tonight";
+    return `${days} days left - Ends Dec 31`;
   }
 
   function initCountdown() {

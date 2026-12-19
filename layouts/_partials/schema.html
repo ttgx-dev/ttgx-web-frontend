@@ -1,3 +1,5 @@
+{{- $eventData := site.Data.event -}}
+{{- $exhibitorCount := len site.Data.exhibitors -}}
 {{- $graph := slice -}}
 {{- $organizerId := "https://ttgexpo.com/#organizer" -}}
 {{- $eventId := "https://ttgexpo.com/#event" -}}
@@ -8,10 +10,10 @@
 {{- $organizer := dict
   "@type" "Organization"
   "@id" $organizerId
-  "name" "Trove Expo Group, LLC"
-  "alternateName" "Twin Cities Tabletop Games Expo"
+  "name" $eventData.organizerName
+  "alternateName" $eventData.name
   "url" "https://ttgexpo.com/about-us/"
-  "email" "contact@ttgexpo.com"
+  "email" $eventData.email
   "logo" (dict
     "@type" "ImageObject"
     "url" $logoUrl
@@ -19,11 +21,11 @@
     "height" 512
   )
   "sameAs" (slice
-    "https://www.facebook.com/ttgexpo/"
-    "https://www.instagram.com/ttgexpo/"
-    "https://bsky.app/profile/ttgexpo.bsky.social"
-    "https://x.com/ttgexpo"
-    "https://discord.gg/uEZ8jdZC5v"
+    $eventData.links.facebook
+    $eventData.links.instagram
+    $eventData.links.bluesky
+    $eventData.links.twitter
+    $eventData.links.discord
   )
 -}}
 
@@ -34,7 +36,7 @@
   {{- end -}}
   {{- $offers := slice -}}
   {{- range (slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in") -}}
-    {{- with index $.Site.Data.badges . -}}
+    {{- with index site.Data.badges . -}}
       {{- range .schemaOffers -}}
         {{- $offer := dict
           "@type" "Offer"
@@ -54,43 +56,46 @@
       {{- end -}}
     {{- end -}}
   {{- end -}}
-  {{- $sponsors := slice
-    (dict "@type" "Organization" "name" "Office Dog Games" "url" "https://ttgexpo.com/exhibitors/details/office-dog-games/")
-    (dict "@type" "Organization" "name" "Speedrobo Games" "url" "https://ttgexpo.com/exhibitors/details/speedrobo-games/")
-  -}}
+  {{- $sponsors := slice -}}
+  {{- range $slug := $eventData.sponsors -}}
+    {{- range (where site.Data.exhibitors "slug" $slug) -}}
+      {{- $sponsors = $sponsors | append (dict "@type" "Organization" "name" .title "url" (.link | absURL)) -}}
+    {{- end -}}
+  {{- end -}}
   {{- $website := dict
     "@type" "WebSite"
     "@id" $websiteId
-    "name" "Twin Cities Tabletop Games Expo"
-    "alternateName" "TTGX"
+    "name" $eventData.name
+    "alternateName" $eventData.shortName
     "url" .Permalink
     "publisher" (dict "@id" $organizerId)
   -}}
+  {{- $eventDesc := printf "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring %d confirmed exhibitors, a %s board game library, scheduled board game events, tournaments, and learn-to-play sessions." $exhibitorCount $eventData.stats.libraryGames -}}
   {{- $event := dict
     "@type" "Event"
     "@id" $eventId
-    "name" "Twin Cities Tabletop Games Expo"
-    "alternateName" "TTGX"
-    "description" "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring 27+ exhibitors, publishers, and creators, a 2,000+ free-play board game library, scheduled board game events, tournaments, and learn-to-play sessions."
+    "name" $eventData.name
+    "alternateName" $eventData.shortName
+    "description" $eventDesc
     "keywords" "board game events, Minnesota board game events, Twin Cities board game convention, Minneapolis tabletop gaming event, board game expo"
     "url" .Permalink
     "image" (slice $eventImage)
-    "startDate" "2027-04-16T12:00:00-05:00"
-    "endDate" "2027-04-18T16:00:00-05:00"
+    "startDate" $eventData.startDate
+    "endDate" $eventData.endDate
     "eventStatus" "https://schema.org/EventScheduled"
     "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
     "isAccessibleForFree" false
     "location" (dict
       "@type" "Place"
-      "name" "Heritage Center of Brooklyn Center"
-      "url" "https://heritagecenter.mn/"
+      "name" $eventData.venue.name
+      "url" $eventData.venue.url
       "address" (dict
         "@type" "PostalAddress"
-        "streetAddress" "6155 Earle Brown Dr"
-        "addressLocality" "Brooklyn Center"
-        "addressRegion" "MN"
-        "postalCode" "55430"
-        "addressCountry" "US"
+        "streetAddress" $eventData.venue.street
+        "addressLocality" $eventData.venue.city
+        "addressRegion" $eventData.venue.state
+        "postalCode" $eventData.venue.zip
+        "addressCountry" $eventData.venue.country
       )
     )
     "offers" $offers

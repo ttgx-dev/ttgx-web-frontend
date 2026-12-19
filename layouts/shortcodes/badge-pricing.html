@@ -1,0 +1,80 @@
+{{- $event := site.Data.event -}}
+{{- $showPoliciesLink := ne (.Get "showPoliciesLink") "false" -}}
+{{- $tierIds := slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in" -}}
+
+{{- if $event.earlyBird.active }}
+<aside class="ttgx-early-callout">
+  <div class="ttgx-early-callout__header">
+    <h3>Why Buy Early?</h3>
+    <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
+  </div>
+  <ul>
+    <li>Save {{ $event.earlyBird.savings }} through {{ $event.earlyBird.deadlineLabel }} on 3-Day Deluxe ($90) and 3-Day All-In ($140).</li>
+    <li>Get automatic entry into every remaining monthly board game drawing, starting with December's <em>{{ $event.earlyBird.currentGiveaway }}</em> giveaway. <a href="/news/2026/09/monthly-giveaway/">See the prizes</a>.</li>
+    <li>All-In badgeholders get early event signup on {{ $event.schedule.earlyRegistration }}, one week before general registration opens {{ $event.schedule.generalRegistration }}.</li>
+  </ul>
+</aside>
+{{- end }}
+
+<div class="ttgx-pricing-grid">
+  {{- range $id := $tierIds -}}
+    {{- $badge := index site.Data.badges $id -}}
+    {{- if not $badge -}}
+      {{- errorf "badge-pricing shortcode references unknown badge id %q" $id -}}
+    {{- end -}}
+    {{- $class := cond $badge.featured "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
+    {{- $tagClass := cond (eq $badge.featuredTagStyle "subtle") "ttgx-featured-tag ttgx-featured-tag--subtle" "ttgx-featured-tag" -}}
+  <a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}" target="_blank" rel="noopener noreferrer" data-badge-tier="{{ $id }}" data-badge-name="{{ $badge.name }}"{{ with $badge.priceNumeric }} data-badge-price="{{ . }}"{{ end }}>
+    <article class="{{ $class }}">
+      <div class="ttgx-price-card__header">
+        <h3>{{ $badge.name }}</h3>
+        {{- with $badge.featuredTag }}
+        <span class="{{ $tagClass }}">{{ . }}</span>
+        {{- end }}
+      </div>
+      <p class="ttgx-price">{{- with $badge.originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $badge.price }}</p>
+      {{- with $badge.priceSubtext }}
+      <p class="ttgx-price-subtext">{{ . }}</p>
+      {{- end }}
+      {{- with $badge.priceLabel }}
+      <p class="ttgx-price-label">{{ . }}</p>
+      {{- end }}
+      <ul class="ttgx-badge-benefits">
+        {{- range $badge.benefits }}
+        <li>{{ . | $.Page.RenderString (dict "display" "inline") }}</li>
+        {{- end }}
+      </ul>
+      {{- with $badge.merchImages }}
+      <div class="ttgx-badge-merch">
+        <div class="ttgx-badge-merch__items">
+          {{- range . }}
+          {{- $imgSrc := .image -}}
+          {{- $imgW := "" -}}
+          {{- $imgH := "" -}}
+          {{- with resources.Get (strings.TrimPrefix "/" .image) -}}
+            {{- $processed := .Resize "320x q80 webp" | fingerprint -}}
+            {{- $imgSrc = $processed.RelPermalink -}}
+            {{- $imgW = $processed.Width -}}
+            {{- $imgH = $processed.Height -}}
+          {{- end -}}
+          <figure>
+            <img src="{{ $imgSrc }}" alt="{{ .alt }}"{{ with $imgW }} width="{{ . }}"{{ end }}{{ with $imgH }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
+            <figcaption>{{ .label }}</figcaption>
+          </figure>
+          {{- end }}
+        </div>
+      </div>
+      {{- end }}
+      <div class="ttgx-price-card__action">
+        <span class="ttgx-price-card__button">{{ $badge.ctaText | default (printf "Buy %s" $badge.name) }}</span>
+      </div>
+    </article>
+  </a>
+  {{- end -}}
+</div>
+
+<div class="ttgx-guarantee">
+  <strong>Refunds and transfers:</strong> Badges are refundable (minus a {{ $event.refund.fee }} processing fee) or transferable to another attendee through <strong>{{ $event.refund.deadline }}</strong>, the day before the expo.{{ if $showPoliciesLink }} <a href="/attendees/#badge-options-and-policies">Badge policies</a>.{{ end }}
+</div>
+
+<p class="ttgx-checkout-note">* Tentative merch designs shown. Checkout is hosted securely via Tabletop.Events (used by major tabletop conventions), where your free account also lets you build your schedule and sign up for events starting {{ $event.schedule.generalRegistration }}. Taxes and Tabletop.Events fees are added at checkout.</p>

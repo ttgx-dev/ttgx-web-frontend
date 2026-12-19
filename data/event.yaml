@@ -1,0 +1,87 @@
+name: Twin Cities Tabletop Games Expo
+shortName: TTGX
+organizerName: Trove Expo Group, LLC
+email: contact@ttgexpo.com
+
+dates: April 16-18, 2027
+startDate: "2027-04-16T12:00:00-05:00"
+endDate: "2027-04-18T16:00:00-05:00"
+
+venue:
+  name: Heritage Center of Brooklyn Center
+  url: https://heritagecenter.mn/
+  street: 6155 Earle Brown Dr
+  city: Brooklyn Center
+  state: MN
+  zip: "55430"
+  country: US
+  area: Brooklyn Center, MN (Minneapolis Area)
+
+refund:
+  deadline: April 15, 2027
+  fee: 6%
+
+earlyBird:
+  active: true
+  deadline: "2026-12-31T23:59:59-06:00"
+  deadlineLabel: December 31
+  savings: "$10"
+  currentGiveaway: Sprocketforge
+
+schedule:
+  published: February 17, 2027
+  earlyRegistration: February 19, 2027
+  generalRegistration: February 26, 2027
+
+stats:
+  exhibitHallSqFt: "13,000"
+  libraryGames: "2,000+"
+  giveawayValue: "$1,500"
+  giveawayPrizes: 27
+  newsletterSubscribers: "700+"
+
+sponsors:
+  - office-dog-games
+  - speedrobo-games
+
+featuredExhibitors:
+  - office-dog-games
+  - speedrobo-games
+  - chip-theory-games
+  - earthborne-games
+  - adams-apple-games
+  - spy-alley-partners
+  - sophisticated-cerberus-games
+  - dead-alive-games
+
+credentials:
+  - name: Sophisticated Cerberus Games
+    image: images/organizers/sophisticated-cerberus.png
+    alt: Sophisticated Cerberus Games logo
+    url: https://www.sophisticatedcerberus.com
+  - name: Minnebar
+    image: /images/organizers/minnestar.svg
+    alt: Minnestar logo
+    url: https://minnestar.org/category/minnebar/
+  - name: Protospiel MN
+    image: images/organizers/protospiel-mn.png
+    alt: Protospiel MN artwork
+    url: https://tabletop.events/conventions/protospiel-mn-2027
+  - name: 2D Con Indie Island
+    image: images/organizers/2dcon-indie-island.jpg
+    alt: 2D Con Indie Island event
+    url: https://www.2dcon.net/indie-games/indie-island/
+
+links:
+  badges: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes
+  exhibitorApply: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply
+  submitEvents: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events
+  library: https://boardgamegeek.com/collection/user/Tabletop2DCon
+  hotel: https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT
+  directions: https://maps.app.goo.gl/MMPdb53cTw2jywzT9
+  newsletterEmbed: https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==
+  discord: https://discord.gg/uEZ8jdZC5v
+  instagram: https://www.instagram.com/ttgexpo/
+  facebook: https://www.facebook.com/ttgexpo/
+  bluesky: https://bsky.app/profile/ttgexpo.bsky.social
+  twitter: https://x.com/ttgexpo

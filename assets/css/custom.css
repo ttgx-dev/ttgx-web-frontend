@@ -26,6 +26,10 @@ article {
     background-color: #fff;
 }
 
+.hextra-card:not(:has(.hextra-card-image)) > div {
+    margin-top: 0;
+}
+
 .dark .hextra-card {
     background-color: #111;
 }
@@ -85,26 +89,8 @@ article {
     padding: 0.45rem 0.75rem;
 }
 
-.ttgx-hero {
-    margin-bottom: 1rem;
-}
-
-.ttgx-hero h1 {
-    margin: 0 0 0.35rem;
-}
-
-.ttgx-hero__meta {
-    color: #075b77;
-    font-size: 1.15rem;
-    font-weight: 700;
-    margin: 0 0 0.4rem;
-}
-
-.ttgx-hero__lead {
-    color: #374151;
-    font-size: 1.05rem;
-    line-height: 1.5;
-    margin: 0;
+#badges {
+    scroll-margin-top: 6rem;
 }
 
 .ttgx-hero-actions {
@@ -135,24 +121,11 @@ article {
     margin: 0.75rem 0 0;
 }
 
-.ttgx-highlights,
-.ttgx-perks {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-    margin: 1.75rem 0;
-}
-
-.ttgx-newsletter,
-.ttgx-featured-exhibitors,
-.ttgx-organizer-strip {
-    margin: 2.5rem 0;
-}
-
 .ttgx-newsletter {
     background: #e4f2f6;
     border: 1px solid #c5dbe3;
     border-radius: 0.75rem;
+    margin: 2.5rem 0;
     padding: 1.25rem;
     text-align: center;
 }
@@ -163,9 +136,7 @@ article {
     text-align: center;
 }
 
-.ttgx-newsletter h2,
-.ttgx-featured-exhibitors h2,
-.ttgx-organizer-strip h2 {
+.ttgx-newsletter h2 {
     margin-top: 0;
 }
 
@@ -180,29 +151,9 @@ article {
     width: 540px;
 }
 
-.ttgx-featured-exhibitors__action {
-    margin: 0;
+.ttgx-center-action {
+    margin: 0 0 1rem;
     text-align: center;
-}
-
-.ttgx-featured-exhibitors__action a {
-    background: #016183;
-    border-radius: 0.4rem;
-    color: #fff;
-    display: inline-block;
-    font-weight: 700;
-    padding: 0.7rem 1rem;
-    text-decoration: none;
-}
-
-.ttgx-featured-exhibitors__action a:hover {
-    background: #075b77;
-}
-
-.ttgx-featured-exhibitors__action a:focus-visible,
-.ttgx-organizer-strip a:focus-visible {
-    outline: 3px solid #016183;
-    outline-offset: 3px;
 }
 
 .ttgx-badge-merch {
@@ -244,75 +195,6 @@ article {
     margin-top: 0.35rem;
 }
 
-.ttgx-badge-merch__caption {
-    color: #4b5563;
-    font-size: 0.82rem;
-    font-style: italic;
-    margin: 0.75rem 0 0;
-}
-
-.ttgx-organizer-strip {
-    background: #e4f2f6;
-    border-radius: 0.75rem;
-    padding: 1.25rem;
-    text-align: center;
-}
-
-.ttgx-organizer-strip__logos {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.ttgx-organizer-strip__logos a {
-    align-items: center;
-    background: #fff;
-    border: 1px solid #d5e0e5;
-    border-radius: 0.65rem;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    justify-content: flex-start;
-    min-width: 0;
-    min-height: 10rem;
-    padding: 0.75rem;
-    text-decoration: none;
-}
-
-.ttgx-organizer-strip__logos img {
-    flex: 0 0 5rem;
-    height: 5rem;
-    max-width: 100%;
-    object-fit: contain;
-    width: auto;
-}
-
-.ttgx-organizer-strip__logos span {
-    color: #075b77;
-    display: block;
-    font-size: 0.9rem;
-    font-weight: 700;
-    margin-top: 0.5rem;
-}
-
-.ttgx-organizer-strip__logos a:hover {
-    border-color: #016183;
-}
-
-.ttgx-organizer-strip__logos a:focus-visible {
-    outline: 3px solid #016183;
-    outline-offset: 3px;
-}
-
-.ttgx-organizer-strip > a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.ttgx-organizer-strip > a:hover {
-    text-decoration: none;
-}
-
 .ttgx-exhibitor-sponsor-badge {
     background: #238600;
     border-radius: 999px;
@@ -328,43 +210,11 @@ article {
     top: 0.35rem;
 }
 
-.ttgx-highlights > div,
-.ttgx-perks > div {
-    align-items: center;
-    background: #fff;
-    border: 1px solid #d5e0e5;
-    border-radius: 0.7rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    min-height: 6rem;
-    padding: 1rem;
-    text-align: center;
-}
-
-.ttgx-highlights strong,
-.ttgx-perks strong {
-    color: #075b77;
-    font-size: 1.05rem;
-}
-
-.ttgx-highlights span,
-.ttgx-perks span {
-    color: #4b5563;
-    font-size: 0.9rem;
-}
-
-.ttgx-badge-section {
-    margin: 2.5rem 0;
-    scroll-margin-top: 6rem;
-}
-
-.ttgx-pricing-grid,
-.ttgx-attendee-pricing {
+.ttgx-pricing-grid {
     display: grid;
     gap: 1rem;
-    margin: 1.25rem 0;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.25rem 0;
 }
 
 .ttgx-price-card {
@@ -454,12 +304,6 @@ article {
     color: #4b5563;
 }
 
-.ttgx-price span {
-    color: #4b5563;
-    font-size: 0.95rem;
-    font-weight: 500;
-}
-
 .ttgx-price-label {
     align-self: flex-start;
     background: #fff0c2;
@@ -468,10 +312,6 @@ article {
     font-size: 0.78rem;
     font-weight: 700;
     margin: 0 0 0.5rem;
-    padding: 0.25rem 0.65rem;
-}
-
-.ttgx-price-text {
     padding: 0.25rem 0.65rem;
 }
 
@@ -632,60 +472,6 @@ article {
     margin: 0.6rem 0 0;
 }
 
-.ttgx-event-types {
-    display: grid;
-    gap: 1rem;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin: 1.25rem 0 1.75rem;
-}
-
-.ttgx-event-types > div {
-    background: #f8fcfd;
-    border: 1px solid #d5e0e5;
-    border-radius: 0.65rem;
-    padding: 1rem 1.15rem;
-}
-
-.ttgx-event-types h3 {
-    color: #075b77;
-    font-size: 1.05rem;
-    margin: 0 0 0.35rem;
-}
-
-.ttgx-event-types p {
-    color: #374151;
-    font-size: 0.92rem;
-    margin: 0;
-}
-
-.ttgx-badge-reason {
-    background: #eaf3f6;
-    border-left: 3px solid #016183;
-    border-radius: 0.25rem;
-    color: #374151;
-    margin: 0 0 0.75rem;
-    padding: 0.75rem;
-}
-
-.ttgx-badge-reason strong {
-    color: #075b77;
-    display: block;
-    margin-bottom: 0.2rem;
-}
-
-.ttgx-perks {
-    background: #e4f2f6;
-    border-radius: 0.75rem;
-    padding: 1rem;
-}
-
-.ttgx-perks > div {
-    background: transparent;
-    border: 0;
-    min-height: 4rem;
-    padding: 0.5rem;
-}
-
 .ttgx-exhibitor-mosaic {
     background: linear-gradient(135deg, #dceef3, #eff7f9);
     border: 1px solid #c5dbe3;
@@ -696,6 +482,11 @@ article {
     margin: 1rem auto 1.25rem;
     max-width: 52rem;
     padding: 0.45rem;
+}
+
+.ttgx-exhibitor-mosaic--2col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 34rem;
 }
 
 .ttgx-exhibitor-mosaic--captioned {
@@ -818,52 +609,6 @@ article {
 
 .ttgx-early-callout ul {
     margin-bottom: 0;
-}
-
-.ttgx-merch-visual {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem;
-    margin: 0.5rem 0;
-}
-
-.ttgx-merch-visual span {
-    align-items: center;
-    background: #eaf3f6;
-    border: 1px solid #c5dbe3;
-    border-radius: 0.45rem;
-    color: #075b77;
-    display: inline-flex;
-    font-size: 0.78rem;
-    font-weight: 700;
-    justify-content: center;
-    min-height: 2.4rem;
-    padding: 0.35rem 0.55rem;
-}
-
-.ttgx-library-picks {
-    background: #f8fcfd;
-    border: 1px solid #d5e0e5;
-    border-radius: 0.75rem;
-    margin: 1.25rem 0 1.75rem;
-    padding: 1.15rem 1.25rem;
-}
-
-.ttgx-library-picks__tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.45rem;
-    margin: 0.75rem 0 1rem;
-}
-
-.ttgx-library-picks__tags span {
-    background: #fff;
-    border: 1px solid #c5dbe3;
-    border-radius: 999px;
-    color: #075b77;
-    font-size: 0.84rem;
-    font-weight: 600;
-    padding: 0.3rem 0.7rem;
 }
 
 .ttgx-footer {
@@ -1055,19 +800,11 @@ article {
         position: static;
     }
 
-    .ttgx-highlights,
-    .ttgx-perks,
-    .ttgx-pricing-grid,
-    .ttgx-attendee-pricing,
-    .ttgx-event-types {
+    .ttgx-pricing-grid {
         grid-template-columns: 1fr;
     }
 
     .ttgx-footer__grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .ttgx-organizer-strip__logos {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -1081,10 +818,6 @@ article {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.5rem;
         padding: 0.5rem;
-    }
-
-    .ttgx-perks {
-        gap: 0.25rem;
     }
 }
 

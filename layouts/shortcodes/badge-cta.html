@@ -1,18 +1,8 @@
-{{- $heading := .Get "heading" | default "Get Your Badge" -}}
-{{- $body := .Get "body" | default "April 16-18, 2027 in Brooklyn Center, MN. 27+ exhibitors, 2,000+ free library games, scheduled board game events, and free parking. Badges start at $20 and are refundable or transferable through April 15, 2027." -}}
-{{- $ctaText := .Get "ctaText" | default "See Badges (From $20)" -}}
-{{- $ctaLink := .Get "ctaLink" | default "/#badges" -}}
-{{- $secondaryText := .Get "secondaryText" | default "" -}}
-{{- $secondaryLink := .Get "secondaryLink" | default "" -}}
-<section class="ttgx-badge-cta" aria-label="Attendee badge call to action">
-  <div class="ttgx-badge-cta__content">
-    <h2>{{ $heading }}</h2>
-    <p>{{ $body }}</p>
-  </div>
-  <div class="ttgx-badge-cta__actions">
-    <a class="ttgx-button-primary" href="{{ $ctaLink }}">{{ $ctaText }}</a>
-    {{- if and $secondaryText $secondaryLink }}
-    <a class="ttgx-button-secondary" href="{{ $secondaryLink }}">{{ $secondaryText }}</a>
-    {{- end }}
-  </div>
-</section>
+{{- partial "badge-cta.html" (dict
+  "heading" (.Get "heading")
+  "body" (.Get "body")
+  "ctaText" (.Get "ctaText")
+  "ctaLink" (.Get "ctaLink")
+  "secondaryText" (.Get "secondaryText")
+  "secondaryLink" (.Get "secondaryLink")
+) -}}

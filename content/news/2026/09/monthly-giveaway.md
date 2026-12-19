@@ -42,7 +42,7 @@ On **April 16, 2027**, we will draw **27 winners** for board games totaling \$1,
 | 3-Day Deluxe (\$90 Early Bird) | 5 entries | 1 per eligible month |
 | 3-Day All-In (\$140 Early Bird) | 6 entries | 1 per eligible month |
 
-{{< badge-cta heading="Get a Badge to Enter" body="Save $10 on Deluxe and All-In badges through December 31 and get automatically entered into December's Sprocketforge drawing, January-March drawings, and all 27 convention-wide prizes." ctaText="See Badges (From $20)" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
+{{< badge-cta heading="Get a Badge to Enter" body="Every badgeholder is automatically entered into the 27 convention-wide prizes and all remaining monthly drawings. Save $10 on Deluxe and All-In badges through December 31." ctaText="Buy Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
 ### Official Rules & Free Entry
 

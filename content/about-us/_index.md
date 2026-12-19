@@ -1,11 +1,11 @@
 ---
 title: About Us
-description: Meet the people behind the Twin Cities Tabletop Games Expo, and connect with our team through email, social media, and event updates.
+description: Meet the organizers behind Twin Cities Tabletop Games Expo, and connect with our team through email, social media, and event updates.
 toc: false
 type: blog
 ---
 
-Email us at <a href="mailto:contact@ttgexpo.com" target="_blank">contact@ttgexpo.com</a> or reach out through one of the links below.
+Email us at [contact@ttgexpo.com](mailto:contact@ttgexpo.com) or connect through the links below.
 
 {{< cards >}}
   {{< card link="https://discord.gg/uEZ8jdZC5v" title="Discord" icon="discord" >}}
@@ -17,7 +17,7 @@ Email us at <a href="mailto:contact@ttgexpo.com" target="_blank">contact@ttgexpo
 
 ## Organizers
 
-This event is organized by Trove Expo Group, LLC. Originally founded by Jeremy Geenen, Thomas Hagen, and Trevor Kirchner with the sole mission of bringing an exhibitor-focused tabletop and board game event to the Twin Cities.
+TTGX is organized by Trove Expo Group, LLC. Founded by Jeremy Geenen, Thomas Hagen, and Trevor Kirchner to bring an exhibitor-focused tabletop and board game event to the Twin Cities.
 
 {{< cards >}}
   {{< card title="Jeremy Geenen" image="images/jeremy.webp" subtitle="Strategic Retail Analytics by day. Part-owner of publisher Sophisticated Cerberus Games." >}}
@@ -25,4 +25,10 @@ This event is organized by Trove Expo Group, LLC. Originally founded by Jeremy G
   {{< card title="Trevor Kirchner" image="images/trevor.webp" subtitle="Software Engineer by day. Volunteer for 2D Con's Indie Island & Protospiel MN. Board game and video game designer." >}}
 {{< /cards >}}
 
-{{< badge-cta heading="Join Us April 16–18, 2027" body="Meet 27+ Minnesota and Midwest publishers, play from our 2,000+ free game library, and join three days of board game events in Brooklyn Center, MN. Badges start at $20." ctaText="See Badges (From $20)" ctaLink="/#badges" secondaryText="Explore Events" secondaryLink="/events/" >}}
+## Event Credentials
+
+Our team brings years of publishing and event-organizing experience from across Minnesota:
+
+{{< organizer-credentials >}}
+
+{{< badge-cta heading="Join Us April 16-18, 2027" secondaryText="Explore Events" secondaryLink="/events/" >}}

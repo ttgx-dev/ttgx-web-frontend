@@ -1,0 +1,9 @@
+{{- $event := site.Data.event -}}
+{{- $heading := .Get "heading" | default "Stay in the Loop" -}}
+{{- $body := .Get "body" | default (printf "Not ready to buy a badge yet? Join %s local gamers getting exhibitor announcements, event registration alerts, and giveaway updates." $event.stats.newsletterSubscribers) -}}
+{{- $id := printf "ttgx-newsletter-%s" (anchorize $heading) -}}
+<section class="ttgx-newsletter" aria-labelledby="{{ $id }}">
+  <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
+  <p>{{ $body }}</p>
+  <iframe title="{{ $heading }}" loading="lazy" src="{{ $event.links.newsletterEmbed }}" frameborder="0" scrolling="no" allowfullscreen></iframe>
+</section>
