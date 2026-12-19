@@ -24,6 +24,7 @@
   let settingsLink;
   let trackingEnabledByDefault = false;
   let userChoiceMade = false;
+  let openedFromSettings = false;
   let geoLookupController;
 
   function getSavedConsent() {
@@ -234,6 +235,13 @@
     if (settingsLink) settingsLink.setAttribute("aria-expanded", "false");
   }
 
+  function restoreFocusIfFromSettings() {
+    if (openedFromSettings && settingsLink) {
+      settingsLink.focus({ preventScroll: true });
+    }
+    openedFromSettings = false;
+  }
+
   function renderBanner(mode) {
     title.textContent = "Your privacy choices";
     message.replaceChildren();
@@ -309,7 +317,7 @@
     header.className = "ttgx-consent__header";
     const closeButton = createButton("×", "ttgx-consent__close", function () {
       hideBanner();
-      if (settingsLink) settingsLink.focus({ preventScroll: true });
+      restoreFocusIfFromSettings();
     });
     closeButton.setAttribute("aria-label", "Close privacy choices");
     header.append(title, closeButton);
@@ -344,7 +352,7 @@
       stopAnalytics();
     }
     hideBanner();
-    if (settingsLink) settingsLink.focus();
+    restoreFocusIfFromSettings();
   }
 
   function applyRegion(region) {
@@ -384,6 +392,7 @@
   }
 
   function openSettings() {
+    openedFromSettings = true;
     if (hasGlobalPrivacyControl()) {
       renderBanner("gpc");
     } else if (window.ttgxAnalyticsConsent === true) {

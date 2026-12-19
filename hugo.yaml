@@ -77,6 +77,7 @@ params:
   images:
     - /images/social-card.webp
   banner:
+    key: early-bird-dec-2026
     message: '[Early Bird Deluxe and All-In pricing ends Dec 31, plus automatic entry into monthly game giveaways.](/#badges)'
   externalLinkDecoration: true
   displayUpdatedDate: true

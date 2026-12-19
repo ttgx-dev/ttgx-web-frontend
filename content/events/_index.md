@@ -28,12 +28,12 @@ Events are hosted by attendees, exhibitors, and local tabletop groups, and are i
   {{< card title="Giveaways & Community Events" subtitle="Community-led tabletop activities and $1,500 in board game giveaway drawings." >}}
 {{< /cards >}}
 
-## Board Game Library {#game-library}
+## Game Library {#game-library}
 
 Every badge includes open-play tables and access to our 2,000+ game library at no extra cost during all convention hours (**Friday 12 PM - midnight**, **Saturday 8 AM - midnight**, **Sunday 8 AM - 4 PM**).
 
 {{< cards cols="1" >}}
-  {{< card title="Browse the 2,000+ Game Library" subtitle="View the full collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
+  {{< card title="Browse the Game Library" subtitle="View the full 2,000+ game collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
 {{< /cards >}}
 
 ## Join an Event

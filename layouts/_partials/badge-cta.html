@@ -1,6 +1,6 @@
 {{- $event := site.Data.event -}}
 {{- $exhibitorCount := len site.Data.exhibitors -}}
-{{- $defaultBody := printf "%s in %s, %s. %d confirmed exhibitors, a %s game library, scheduled board game events, and free parking. Badges start at $20 and are refundable or transferable through %s." $event.dates $event.venue.city $event.venue.state $exhibitorCount $event.stats.libraryGames $event.refund.deadline -}}
+{{- $defaultBody := printf "%s in %s, %s. %d+ exhibitors, a %s game library, scheduled board game events, and free parking. Badges start at $20 and are refundable or transferable through %s." $event.dates $event.venue.city $event.venue.state $exhibitorCount $event.stats.libraryGames $event.refund.deadline -}}
 {{- $heading := .heading | default "Get Your Badge" -}}
 {{- $body := .body | default $defaultBody -}}
 {{- $ctaText := .ctaText | default "Buy Badges" -}}

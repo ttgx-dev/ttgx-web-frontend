@@ -70,7 +70,7 @@
     "url" .Permalink
     "publisher" (dict "@id" $organizerId)
   -}}
-  {{- $eventDesc := printf "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring %d confirmed exhibitors, a %s board game library, scheduled board game events, tournaments, and learn-to-play sessions." $exhibitorCount $eventData.stats.libraryGames -}}
+  {{- $eventDesc := printf "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring %d+ exhibitors, a %s board game library, scheduled board game events, tournaments, and learn-to-play sessions." $exhibitorCount $eventData.stats.libraryGames -}}
   {{- $event := dict
     "@type" "Event"
     "@id" $eventId

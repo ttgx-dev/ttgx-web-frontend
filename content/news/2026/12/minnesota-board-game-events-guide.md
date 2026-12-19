@@ -13,7 +13,7 @@ faqs:
   - q: What are the major board game events in Minnesota in 2027?
     a: Major 2027 Minnesota board game events include Protospiel MN (January 22-24, Bloomington), Castle Con (January 29-31, Rochester), 2D Con Unplugged (February 5-7, Bloomington), Con of the North (February 12-14, Bloomington), Twin Cities Tabletop Games Expo / TTGX (April 16-18, Brooklyn Center), and 2D Con (August 20-22, Bloomington).
   - q: Which Twin Cities board game event focuses on publishers and buying new games?
-    a: Twin Cities Tabletop Games Expo (TTGX) on April 16-18, 2027 features a 13,000 sq ft exhibit hall with 27 confirmed Minnesota and Midwest publishers and creators, plus a 2,000+ game library and scheduled events.
+    a: Twin Cities Tabletop Games Expo (TTGX) on April 16-18, 2027 features a 13,000 sq ft exhibit hall with 27+ Minnesota and Midwest publishers and creators, plus a 2,000+ game library and scheduled events.
   - q: Are Minnesota board game conventions welcoming to beginners?
     a: Yes. Many Minnesota conventions include Learn-to-Play sessions where hosts teach rules from scratch, along with open-play libraries and demo booths for newcomers and solo players.
 ---
@@ -44,7 +44,7 @@ Presented by [Game Haven](https://www.mygamehaven.com/) at the Kahler Grand Hote
 [Con of the North](https://www.conofthenorth.org/) has been part of the Minnesota tabletop calendar for decades. Held each winter at the DoubleTree by Hilton Bloomington, it focuses on scheduled tabletop RPGs, board game sessions, and miniatures events.
 
 ## Twin Cities Tabletop Games Expo (April 16-18, 2027, Brooklyn Center, MN)
-[Twin Cities Tabletop Games Expo (TTGX)](/) runs **April 16-18, 2027** at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. TTGX features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} confirmed exhibitors](/exhibitors/), a **2,000+ game library** included with admission, and [scheduled board game events](/events/) including Learn-to-Plays, tournaments, and TTRPGs. Parking is free, kids 6 and under attend free, and badges start at \$20.
+[Twin Cities Tabletop Games Expo (TTGX)](/) runs **April 16-18, 2027** at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. TTGX features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} exhibitors](/exhibitors/), a **2,000+ game library** included with admission, and [scheduled board game events](/events/) including Learn-to-Plays, tournaments, and TTRPGs. Parking is free, kids 6 and under attend free, and badges start at \$20.
 
 ## 2D Con (August 20-22, 2027, Bloomington, MN)
 [2D Con](https://www.2dcon.net/) is Minnesota's largest all-around gaming convention, held at the DoubleTree by Hilton Bloomington (with a Day Zero preview night on August 19). Alongside video games, arcades, and its Indie Island showcase, 2D Con runs an active tabletop room and a large board game library.

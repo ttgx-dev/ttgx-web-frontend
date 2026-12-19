@@ -85,7 +85,7 @@
   {{- end }}
 {{- end -}}
 
-{{- $ctaBody := printf "Visit %s and %d other exhibitors %s in %s, %s. Badges start at $20, include our %s game library and scheduled board game events, and are refundable through %s." $exhibitor.title (sub (len .Site.Data.exhibitors) 1) $event.dates $event.venue.city $event.venue.state $event.stats.libraryGames $event.refund.deadline -}}
+{{- $ctaBody := printf "Visit %s and %d+ other exhibitors %s in %s, %s. Badges start at $20, include our %s game library and scheduled board game events, and are refundable through %s." $exhibitor.title (sub (len .Site.Data.exhibitors) 1) $event.dates $event.venue.city $event.venue.state $event.stats.libraryGames $event.refund.deadline -}}
 {{- partial "badge-cta.html" (dict
   "heading" (printf "Meet %s at %s" $exhibitor.title $event.shortName)
   "body" $ctaBody

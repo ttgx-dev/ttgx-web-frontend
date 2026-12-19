@@ -21,7 +21,7 @@ Twin Cities Tabletop Games Expo (TTGX) is a three-day Minnesota board game conve
 
 ## What to Expect
 
-Visit [{{< exhibitor-count >}} confirmed exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
+Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
 
 The event schedule publishes **February 17, 2027**. Scheduled events are included with admission by default, though some may charge a fee for materials or take-home items.
 
