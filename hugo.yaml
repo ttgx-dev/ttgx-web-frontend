@@ -1,6 +1,6 @@
 baseURL: https://ttgexpo.com/
 languageCode: en-us
-title: Twin Cities Tabletop Games Expo | Minnesota Board Game Event
+title: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 theme: hextra
 enableGitInfo: true
 enableRobotsTXT: true
@@ -33,17 +33,17 @@ menu:
         type: link
     - name: Attendees
       weight: 2
-      url: /attendees
+      url: /attendees/
       params:
         type: link
     - name: Events
       weight: 3
-      url: /events
+      url: /events/
       params:
         type: link
     - name: Exhibitors
       weight: 4
-      url: /exhibitors
+      url: /exhibitors/
       params:
         type: link
     - name: Info
@@ -51,27 +51,26 @@ menu:
     - name: Volunteers
       parent: Info
       weight: 1
-      url: /volunteers
+      url: /volunteers/
       params:
         type: link
     - name: About Us
       parent: Info
       weight: 2
-      url: /about-us
+      url: /about-us/
       params:
         type: link
     - name: News
       parent: Info
       weight: 3
-      url: /news
+      url: /news/
       params:
         type: link
     - name: Buy Badges
       weight: 6
-      url: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes
+      url: /#badges
       params:
         type: link
-        icon: external-link
 
 params:
   title: Twin Cities Tabletop Games Expo

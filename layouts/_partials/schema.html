@@ -1,23 +1,37 @@
 {{- $graph := slice -}}
+{{- $organizerId := "https://ttgexpo.com/#organizer" -}}
+{{- $eventId := "https://ttgexpo.com/#event" -}}
+{{- $websiteId := "https://ttgexpo.com/#website" -}}
+{{- $logoUrl := "https://ttgexpo.com/android-chrome-512x512.png" -}}
+{{- $socialImage := "https://ttgexpo.com/images/social-card.webp" -}}
+
+{{- $organizer := dict
+  "@type" "Organization"
+  "@id" $organizerId
+  "name" "Trove Expo Group, LLC"
+  "alternateName" "Twin Cities Tabletop Games Expo"
+  "url" "https://ttgexpo.com/about-us/"
+  "email" "contact@ttgexpo.com"
+  "logo" (dict
+    "@type" "ImageObject"
+    "url" $logoUrl
+    "width" 512
+    "height" 512
+  )
+  "sameAs" (slice
+    "https://www.facebook.com/ttgexpo/"
+    "https://www.instagram.com/ttgexpo/"
+    "https://bsky.app/profile/ttgexpo.bsky.social"
+    "https://x.com/ttgexpo"
+    "https://discord.gg/uEZ8jdZC5v"
+  )
+-}}
 
 {{- if .IsHome -}}
   {{- $eventImage := "" -}}
   {{- with resources.Get "images/banner-wide.webp" | fingerprint -}}
     {{- $eventImage = .Permalink -}}
   {{- end -}}
-  {{- $organizer := dict
-    "@type" "Organization"
-    "@id" "https://ttgexpo.com/#organizer"
-    "name" "Trove Expo Group, LLC"
-    "url" "https://ttgexpo.com/about-us/"
-    "sameAs" (slice
-      "https://www.facebook.com/ttgexpo/"
-      "https://www.instagram.com/ttgexpo/"
-      "https://bsky.app/profile/ttgexpo.bsky.social"
-      "https://x.com/ttgexpo"
-      "https://discord.gg/uEZ8jdZC5v"
-    )
-  -}}
   {{- $offers := slice -}}
   {{- range (slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in") -}}
     {{- with index $.Site.Data.badges . -}}
@@ -30,6 +44,9 @@
           "priceCurrency" "USD"
           "availability" "https://schema.org/InStock"
         -}}
+        {{- with .validFrom -}}
+          {{- $offer = merge $offer (dict "validFrom" .) -}}
+        {{- end -}}
         {{- with .validThrough -}}
           {{- $offer = merge $offer (dict "validThrough" .) -}}
         {{- end -}}
@@ -41,9 +58,17 @@
     (dict "@type" "Organization" "name" "Office Dog Games" "url" "https://ttgexpo.com/exhibitors/details/office-dog-games/")
     (dict "@type" "Organization" "name" "Speedrobo Games" "url" "https://ttgexpo.com/exhibitors/details/speedrobo-games/")
   -}}
+  {{- $website := dict
+    "@type" "WebSite"
+    "@id" $websiteId
+    "name" "Twin Cities Tabletop Games Expo"
+    "alternateName" "TTGX"
+    "url" .Permalink
+    "publisher" (dict "@id" $organizerId)
+  -}}
   {{- $event := dict
     "@type" "Event"
-    "@id" "https://ttgexpo.com/#event"
+    "@id" $eventId
     "name" "Twin Cities Tabletop Games Expo"
     "alternateName" "TTGX"
     "description" "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring 27+ exhibitors, publishers, and creators, a 2,000+ free-play board game library, scheduled board game events, tournaments, and learn-to-play sessions."
@@ -70,9 +95,44 @@
     )
     "offers" $offers
     "sponsor" $sponsors
-    "organizer" $organizer
+    "organizer" (dict "@id" $organizerId)
   -}}
-  {{- $graph = $graph | append $event $organizer -}}
+  {{- $graph = $graph | append $website $event $organizer -}}
+{{- end -}}
+
+{{- if eq .RelPermalink "/events/" -}}
+  {{- $eventsDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $eventsPage := dict
+    "@type" "WebPage"
+    "name" (.Params.seoTitle | default .Title)
+    "description" $eventsDesc
+    "url" .Permalink
+    "about" (dict "@id" $eventId)
+    "isPartOf" (dict "@id" $websiteId)
+  -}}
+  {{- $graph = $graph | append $eventsPage -}}
+{{- end -}}
+
+{{- if and .IsPage (eq .Section "news") (not .Params.noindex) -}}
+  {{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
+  {{- $articleDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $article := dict
+    "@type" "Article"
+    "headline" (.Params.seoTitle | default .Title)
+    "description" $articleDesc
+    "url" .Permalink
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+    "image" (slice $socialImage)
+    "author" (dict "@id" $organizerId)
+    "publisher" (dict "@id" $organizerId)
+  -}}
+  {{- if not .Date.IsZero -}}
+    {{- $article = merge $article (dict "datePublished" (.Date.Format $iso8601)) -}}
+  {{- end -}}
+  {{- if not .Lastmod.IsZero -}}
+    {{- $article = merge $article (dict "dateModified" (.Lastmod.Format $iso8601)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $article $organizer -}}
 {{- end -}}
 
 {{- if and (not .IsHome) (not .Params.noindex) -}}
@@ -81,7 +141,7 @@
   {{- if strings.HasPrefix .RelPermalink "/exhibitors/details/" -}}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Exhibitors" "item" ("/exhibitors/" | absURL)) -}}
     {{- $pos = add $pos 1 -}}
-  {{- else if and (strings.HasPrefix .RelPermalink "/news/") (ne .RelPermalink "/news/") -}}
+  {{- else if and (eq .Section "news") (ne .RelPermalink "/news/") -}}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "News" "item" ("/news/" | absURL)) -}}
     {{- $pos = add $pos 1 -}}
   {{- end -}}

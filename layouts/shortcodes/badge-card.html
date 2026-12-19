@@ -10,12 +10,13 @@
   {{- errorf "badge data for %q must include name, price, benefits, and url" $id -}}
 {{- end -}}
 {{- $class := cond $badge.featured "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
-<a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}" target="_blank" rel="noopener noreferrer">
+{{- $tagClass := cond (eq $badge.featuredTagStyle "subtle") "ttgx-featured-tag ttgx-featured-tag--subtle" "ttgx-featured-tag" -}}
+<a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}" target="_blank" rel="noopener noreferrer" data-badge-tier="{{ $id }}" data-badge-name="{{ $badge.name }}"{{ with $badge.priceNumeric }} data-badge-price="{{ . }}"{{ end }}>
 <article class="{{ $class }}">
   <div class="ttgx-price-card__header">
     <h3>{{ $badge.name }}</h3>
     {{- with $badge.featuredTag }}
-    <span class="ttgx-featured-tag">{{ . }}</span>
+    <span class="{{ $tagClass }}">{{ . }}</span>
     {{- end }}
   </div>
   <p class="ttgx-price">{{- with $badge.originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $badge.price }}</p>

@@ -1,30 +1,35 @@
 {
   "one_day": {
     "name": "1-Day Badges",
-    "price": "$20 - $30",
+    "price": "From $20",
+    "priceNumeric": 20,
+    "priceSubtext": "$20 Fri/Sun · $30 Sat",
     "benefits": [
       "One day admission",
       "Exhibit hall & 2,000+ game library",
       "Scheduled events (by default)",
       "1 giveaway entry + monthly draws"
     ],
-    "reason": "Good for visiting for a single day. Coming 2+ days? 3-Day Base saves you $20.",
+    "reason": "Great for a single-day visit. Coming Fri + Sat? 3-Day Base is the same $50 — with Sunday & meeples free. All 3 days saves $20.",
     "ctaText": "Choose 1-Day Badge",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes",
     "schemaOffers": [
       {
         "name": "Friday Only Badge",
         "price": 20,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes"
       },
       {
         "name": "Saturday Only Badge",
         "price": 30,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes"
       },
       {
         "name": "Sunday Only Badge",
         "price": 20,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes"
       }
     ]
@@ -32,7 +37,9 @@
   "three_day_base": {
     "name": "3-Day Base",
     "featuredTag": "Most Popular",
+    "featuredTagStyle": "subtle",
     "price": "$50",
+    "priceNumeric": 50,
     "priceLabel": "Save $20 vs. 3 Single Days",
     "benefits": [
       "Full 3-day weekend admission",
@@ -47,13 +54,14 @@
         "label": "Collectible meeple set *"
       }
     ],
-    "reason": "Our most popular badge - all three days of open play, demos, and events.",
+    "reason": "Our most popular badge — all three days of open play, demos, and events.",
     "ctaText": "Buy 3-Day Base",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base",
     "schemaOffers": [
       {
         "name": "3-Day Base Badge",
         "price": 50,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-base"
       }
     ]
@@ -63,12 +71,13 @@
     "featured": true,
     "featuredTag": "Best Value",
     "price": "$90",
+    "priceNumeric": 90,
     "originalPrice": "$100",
     "priceLabel": "Early Bird - Save $10 Through Dec 31",
     "benefits": [
       "**Everything in 3-Day Base**",
       "5 giveaway entries + monthly draws",
-      "4 additional TTGX merch items"
+      "4 exclusive TTGX merch items below"
     ],
     "merchImages": [
       {
@@ -92,13 +101,14 @@
         "label": "Enamel pin *"
       }
     ],
-    "reason": "Best value - everything in 3-Day Base plus the full merch bundle at Early Bird pricing.",
+    "reason": "Best value — everything in 3-Day Base plus the full 4-piece TTGX merch bundle at Early Bird pricing.",
     "ctaText": "Buy 3-Day Deluxe",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe",
     "schemaOffers": [
       {
         "name": "3-Day Deluxe Badge (Early Bird)",
         "price": 90,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "validThrough": "2026-12-31T23:59:59-06:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-deluxe"
       }
@@ -107,22 +117,24 @@
   "three_day_all_in": {
     "name": "3-Day All-In",
     "price": "$140",
+    "priceNumeric": 140,
     "originalPrice": "$150",
     "priceLabel": "Early Bird - Save $10 Through Dec 31",
     "benefits": [
       "**Everything in 3-Day Deluxe**",
-      "Early event signup (Feb 19)",
-      "Priority badge pickup",
-      "Supporter appreciation event",
+      "Early event signup (Feb 19 — 1 week early)",
+      "Priority badge pickup (skip the main line)",
+      "Exclusive supporter appreciation event",
       "6 giveaway entries + monthly draws"
     ],
-    "reason": "For dedicated fans who want the full weekend experience and to help support the expo.",
+    "reason": "For dedicated fans who want first pick of limited-seat events, faster check-in, and to help grow the expo.",
     "ctaText": "Buy 3-Day All-In",
     "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in",
     "schemaOffers": [
       {
         "name": "3-Day All-In Badge (Early Bird)",
         "price": 140,
+        "validFrom": "2026-09-01T00:00:00-05:00",
         "validThrough": "2026-12-31T23:59:59-06:00",
         "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes/3-day-all-in"
       }

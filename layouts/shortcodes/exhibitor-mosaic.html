@@ -3,6 +3,7 @@
 {{- with .Get "sponsors" -}}
   {{- $sponsorSlugs = split . "," -}}
 {{- end -}}
+{{- $showCaptions := eq (.Get "captions") "true" -}}
 {{- with .Get "slugs" -}}
   {{- $exhibitors = slice -}}
   {{- range (split . ",") -}}
@@ -18,7 +19,7 @@
   {{- errorf "exhibitor-mosaic shortcode requires a non-empty data/exhibitors.json file" -}}
 {{- end -}}
 
-<div class="ttgx-exhibitor-mosaic" aria-label="Exhibitor logos">
+<div class="ttgx-exhibitor-mosaic{{ if $showCaptions }} ttgx-exhibitor-mosaic--captioned{{ end }}" aria-label="Exhibitor logos">
   {{- range $exhibitors -}}
     {{- $exhibitor := . -}}
     {{- if or (not .title) (not .image) (not .link) -}}
@@ -34,10 +35,22 @@
     {{- if $isSponsor -}}
       {{- $ariaLabel = printf "%s, Sponsor" $exhibitor.title -}}
     {{- end -}}
+    {{- $topGame := "" -}}
+    {{- if and $exhibitor.games (gt (len $exhibitor.games) 0) -}}
+      {{- $topGame = (index $exhibitor.games 0).title -}}
+    {{- end -}}
     <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $ariaLabel }}">
       <img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }} logo" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
       {{- if $isSponsor }}
       <span class="ttgx-exhibitor-sponsor-badge">Sponsor</span>
+      {{- end }}
+      {{- if $showCaptions }}
+      <span class="ttgx-exhibitor-mosaic__caption">
+        <span class="ttgx-exhibitor-mosaic__name">{{ $exhibitor.title }}</span>
+        {{- with $topGame }}
+        <span class="ttgx-exhibitor-mosaic__game">{{ . }}</span>
+        {{- end }}
+      </span>
       {{- end }}
     </a>
   {{- end -}}

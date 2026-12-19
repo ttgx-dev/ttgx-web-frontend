@@ -2,7 +2,7 @@
   {
     "title": "Adam's Apple Games",
     "image": "images/exhibitors/adams apple games.png",
-    "link": "/exhibitors/details/adams-apple-games",
+    "link": "/exhibitors/details/adams-apple-games/",
     "slug": "adams-apple-games",
     "description": "Adam's Apple Games makes Planet Unknown, Thrive, and Swordcrafters, strategic tabletop games for a range of players.",
     "websiteLabel": "Visit the Adam's Apple Games website",
@@ -58,7 +58,7 @@
   {
     "title": "Athenium Games",
     "image": "images/exhibitors/athenium games.jpg",
-    "link": "/exhibitors/details/athenium-games",
+    "link": "/exhibitors/details/athenium-games/",
     "slug": "athenium-games",
     "description": "Athenium Games creates entertaining, enlightening tabletop games for curious minds, classrooms, and family game nights.",
     "websiteLabel": "Visit the Athenium Games website",
@@ -108,7 +108,7 @@
   {
     "title": "The Bird Hive",
     "image": "images/exhibitors/the bird hive.png",
-    "link": "/exhibitors/details/the-bird-hive",
+    "link": "/exhibitors/details/the-bird-hive/",
     "slug": "the-bird-hive",
     "description": "The Bird Hive makes sensory-friendly graphic tees and original fantasy and tabletop RPG illustrations.",
     "websiteLabel": "Visit The Bird Hive website",
@@ -155,7 +155,7 @@
   {
     "title": "BrightBard",
     "image": "images/exhibitors/brightbard.png",
-    "link": "/exhibitors/details/brightbard",
+    "link": "/exhibitors/details/brightbard/",
     "slug": "brightbard",
     "description": "BrightBard Games makes solo and duet journaling RPGs, whimsical tabletop role-playing games for creative play.",
     "websiteLabel": "Visit the BrightBard website",
@@ -205,7 +205,7 @@
   {
     "title": "Chip Theory Games",
     "image": "images/exhibitors/chip theory games.png",
-    "link": "/exhibitors/details/chip-theory-games",
+    "link": "/exhibitors/details/chip-theory-games/",
     "slug": "chip-theory-games",
     "description": "Innovative, premium-quality games that combine deep strategy, immersive storytelling, and exceptional craftsmanship.",
     "websiteLabel": "Visit the Chip Theory Games website",
@@ -266,7 +266,7 @@
   {
     "title": "Combinatorial Games Company",
     "image": "images/exhibitors/combinatorial games company.png",
-    "link": "/exhibitors/details/combinatorial-games-company",
+    "link": "/exhibitors/details/combinatorial-games-company/",
     "slug": "combinatorial-games-company",
     "description": "Combinatorial Games Company makes Chess Cubes, a chess-variant game played with cube-shaped pieces.",
     "websiteLabel": "Visit the Combinatorial Games Company website",
@@ -282,7 +282,7 @@
   {
     "title": "Dead Alive Games",
     "image": "images/exhibitors/dead alive games.png",
-    "link": "/exhibitors/details/dead-alive-games",
+    "link": "/exhibitors/details/dead-alive-games/",
     "slug": "dead-alive-games",
     "description": "Dead Alive Games makes Omicron Protocol, Cyber Pet Quest, and Kittens in Space, accessible and imaginative tabletop games.",
     "websiteLabel": "Visit the Dead Alive Games website",
@@ -332,7 +332,7 @@
   {
     "title": "Earthborne Games",
     "image": "images/exhibitors/earthborne.png",
-    "link": "/exhibitors/details/earthborne-games",
+    "link": "/exhibitors/details/earthborne-games/",
     "slug": "earthborne-games",
     "description": "Earthborne Games makes Earthborne Rangers and its expansions, sustainable cooperative adventure games.",
     "websiteLabel": "Visit the Earthborne Games website",
@@ -398,7 +398,7 @@
   {
     "title": "Ephyrean Games",
     "image": "images/exhibitors/ephyrean games.png",
-    "link": "/exhibitors/details/ephyrean-games",
+    "link": "/exhibitors/details/ephyrean-games/",
     "slug": "ephyrean-games",
     "description": "Ephyrean Games focuses on fast paced, simultaneous play styles with a touch of inspiration from video games.",
     "websiteLabel": "Visit the Ephyrean Games website",
@@ -448,7 +448,7 @@
   {
     "title": "Factions: Battlegrounds",
     "image": "images/exhibitors/factions battlegrounds.png",
-    "link": "/exhibitors/details/factions-battlegrounds",
+    "link": "/exhibitors/details/factions-battlegrounds/",
     "slug": "factions-battlegrounds",
     "description": "2-4 player skirmish fantasy combat board game that features culture and mythology from all over the world.",
     "websiteLabel": "Visit the Factions: Battlegrounds website",
@@ -497,7 +497,7 @@
   {
     "title": "Featherstone Games",
     "image": "images/exhibitors/featherstone games.jpeg",
-    "link": "/exhibitors/details/featherstone-games",
+    "link": "/exhibitors/details/featherstone-games/",
     "slug": "featherstone-games",
     "description": "Small box casual games that have outstanding art, scalable rules, and take less than an hour to play.",
     "websiteLabel": "Visit the Featherstone Games website",
@@ -537,7 +537,7 @@
   {
     "title": "Flying Unicorns",
     "image": "images/exhibitors/flying unicorns.png",
-    "link": "/exhibitors/details/flying-unicorns",
+    "link": "/exhibitors/details/flying-unicorns/",
     "slug": "flying-unicorns",
     "description": "Flying Unicorns LLC supports the nerdly lifestyle one print at a time.",
     "websiteLabel": "Visit the Flying Unicorns website",
@@ -564,7 +564,7 @@
   {
     "title": "Hall of Heroes Gaming",
     "image": "images/exhibitors/hall of heroes gaming.png",
-    "link": "/exhibitors/details/hall-of-heroes-gaming",
+    "link": "/exhibitors/details/hall-of-heroes-gaming/",
     "slug": "hall-of-heroes-gaming",
     "description": "Hall of Heroes Gaming, LLC is a board game design studio based in Minneapolis, Minnesota.",
     "websiteLabel": "Visit the Hall of Heroes Gaming website",
@@ -613,7 +613,7 @@
   {
     "title": "Looking For Greatness LLC",
     "image": "images/exhibitors/final strike.png",
-    "link": "/exhibitors/details/looking-for-greatness-llc",
+    "link": "/exhibitors/details/looking-for-greatness-llc/",
     "slug": "looking-for-greatness-llc",
     "description": "Looking For Greatness LLC publishes Final Strike, a strategy game by Minnesota designers.",
     "websiteLabel": "Visit the Looking For Greatness website",
@@ -662,7 +662,7 @@
   {
     "title": "Little Panda Art Studio",
     "image": "images/exhibitors/little panda art studio.jpg",
-    "link": "/exhibitors/details/little-panda-art-studio",
+    "link": "/exhibitors/details/little-panda-art-studio/",
     "slug": "little-panda-art-studio",
     "description": "Little Panda Art Studio creates handcrafted trading card art, prints, and stickers for tabletop and fandom enthusiasts.",
     "websiteLabel": "Visit the Little Panda Art Studio website",
@@ -689,7 +689,7 @@
   {
     "title": "Mayhem and Delight Games",
     "image": "images/exhibitors/mayhem and delight.jpg",
-    "link": "/exhibitors/details/mayhem-and-delight-games",
+    "link": "/exhibitors/details/mayhem-and-delight-games/",
     "slug": "mayhem-and-delight-games",
     "description": "Mayhem and Delight Games makes Cryptid Creek: Build a Legend, indie card games, and micro tabletop games.",
     "websiteLabel": "Visit the Mayhem and Delight Games website",
@@ -735,7 +735,7 @@
   {
     "title": "Melody Hollow",
     "image": "images/exhibitors/melody hollow.png",
-    "link": "/exhibitors/details/melody-hollow",
+    "link": "/exhibitors/details/melody-hollow/",
     "slug": "melody-hollow",
     "description": "Melody Hollow creates hand-drawn dragon art and cozy fantasy gifts, including original illustrations and handcrafted treasures.",
     "websiteLabel": "Visit the Melody Hollow website",
@@ -757,7 +757,7 @@
   {
     "title": "Merlin Pool Creative",
     "image": "images/exhibitors/merlin pool creative.png",
-    "link": "/exhibitors/details/merlin-pool-creative",
+    "link": "/exhibitors/details/merlin-pool-creative/",
     "slug": "merlin-pool-creative",
     "description": "Creator of Caps & Stems: Mushrooms of the World, the ultimate mushroom hunting board game.",
     "websiteLabel": "Visit the Merlin Pool Creative website",
@@ -779,7 +779,7 @@
   {
     "title": "Mindwatts",
     "image": "images/exhibitors/mindwatts.png",
-    "link": "/exhibitors/details/mindwatts",
+    "link": "/exhibitors/details/mindwatts/",
     "slug": "mindwatts",
     "description": "Mindwatts is a family-founded Minnesota studio making screen-free tabletop games and hands-on STEM adventures including Reef Rumble, Trigmate, and LOJKLY.",
     "websiteLabel": "Visit the Reef Rumble website",
@@ -829,7 +829,7 @@
   {
     "title": "Office Dog Games",
     "image": "images/exhibitors/office dog.png",
-    "link": "/exhibitors/details/office-dog-games",
+    "link": "/exhibitors/details/office-dog-games/",
     "slug": "office-dog-games",
     "description": "Office Dog Games makes River of Gold and Crafting the Cosmos, story-driven strategy board games.",
     "websiteLabel": "Visit the Office Dog Games website",
@@ -885,7 +885,7 @@
   {
     "title": "Orca Island Games",
     "image": "images/exhibitors/orca island games.jpg",
-    "link": "/exhibitors/details/orca-island-games",
+    "link": "/exhibitors/details/orca-island-games/",
     "slug": "orca-island-games",
     "description": "Orca Island Games makes Symptomatic, a playful tabletop strategy game for families and friends.",
     "websiteLabel": "Visit the Orca Island Games website",
@@ -919,7 +919,7 @@
   {
     "title": "Rakshasa Games",
     "image": "images/exhibitors/rakshasa games.jpg",
-    "link": "/exhibitors/details/rakshasa-games",
+    "link": "/exhibitors/details/rakshasa-games/",
     "slug": "rakshasa-games",
     "description": "Rakshasa Games makes Witches' Quarrel, a two-player legacy deck-building game about learning magic.",
     "websiteLabel": "Visit the Rakshasa Games website",
@@ -958,7 +958,7 @@
   {
     "title": "Sophisticated Cerberus Games",
     "image": "images/exhibitors/sophisticated cerberus games.png",
-    "link": "/exhibitors/details/sophisticated-cerberus-games",
+    "link": "/exhibitors/details/sophisticated-cerberus-games/",
     "slug": "sophisticated-cerberus-games",
     "description": "Sophisticated Cerberus Games makes The Stifling Dark, Sprocketforge, and Lemonade Wars, thematic tabletop games.",
     "websiteLabel": "Visit the Sophisticated Cerberus Games website",
@@ -1019,7 +1019,7 @@
   {
     "title": "Speedrobo Games",
     "image": "images/exhibitors/speedrobo games.jpg",
-    "link": "/exhibitors/details/speedrobo-games",
+    "link": "/exhibitors/details/speedrobo-games/",
     "slug": "speedrobo-games",
     "description": "Speedrobo Games makes accessible, affordable indie tabletop games for players and collectors.",
     "websiteLabel": "Visit the Speedrobo Games website",
@@ -1073,7 +1073,7 @@
   {
     "title": "Spy Alley Partners L.L.P.",
     "image": "images/exhibitors/spy alley partners.jpg",
-    "link": "/exhibitors/details/spy-alley-partners",
+    "link": "/exhibitors/details/spy-alley-partners/",
     "slug": "spy-alley-partners",
     "description": "Spy Alley Partners makes Spy Alley, Spy Alley: Dice Game, and Spy Alley Junior, family-friendly deduction games.",
     "websiteLabel": "Visit the Spy Alley Partners website",
@@ -1124,7 +1124,7 @@
   {
     "title": "Tabletop Foundry",
     "image": "images/exhibitors/tabletop foundry.png",
-    "link": "/exhibitors/details/tabletop-foundry",
+    "link": "/exhibitors/details/tabletop-foundry/",
     "slug": "tabletop-foundry",
     "description": "Tabletop Foundry makes resin miniatures, custom terrain, and campaign modules for tabletop role-playing games.",
     "websiteLabel": "Visit the Tabletop Foundry website",
@@ -1140,7 +1140,7 @@
   {
     "title": "Test Your Connection",
     "image": "images/exhibitors/test your connection.png",
-    "link": "/exhibitors/details/test-your-connection",
+    "link": "/exhibitors/details/test-your-connection/",
     "slug": "test-your-connection",
     "description": "Test Your Connection is a fast, unpredictable party board game where teams guess each other's answers to see how well they really know one another.",
     "websiteLabel": "Visit the Test Your Connection website",

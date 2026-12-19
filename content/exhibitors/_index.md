@@ -1,6 +1,6 @@
 ---
 title: Exhibitors
-seoTitle: Board Game Exhibitors - Twin Cities Tabletop Games Expo
+seoTitle: Board Game Exhibitors & Publishers (2027) | Twin Cities Tabletop Games Expo
 description: Explore 27+ exhibitors, board game publishers, indie designers, and tabletop creators at the Twin Cities Tabletop Games Expo in Minneapolis / Brooklyn Center, MN.
 toc: false
 type: blog

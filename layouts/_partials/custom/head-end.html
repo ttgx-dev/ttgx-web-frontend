@@ -1,6 +1,12 @@
 {{- if .IsHome -}}
 <link rel="preconnect" href="https://assets.brevo.com" crossorigin="">
 <link rel="preconnect" href="https://bd3f8dd0.sibforms.com" crossorigin="">
+{{- with resources.Get "images/banner-wide.webp" -}}
+  {{- $hero640 := .Resize "640x q80 webp" | fingerprint -}}
+  {{- $hero960 := .Resize "960x q80 webp" | fingerprint -}}
+  {{- $heroFull := . | fingerprint -}}
+<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" imagesrcset="{{ $hero640.RelPermalink }} 640w, {{ $hero960.RelPermalink }} 960w, {{ $heroFull.RelPermalink }} {{ $heroFull.Width }}w" imagesizes="(max-width: 767px) 100vw, 840px" fetchpriority="high">
+{{- end -}}
 {{- end -}}
 {{- with resources.Get "images/background.webp" | fingerprint -}}
 <style>
@@ -10,7 +16,11 @@
 
 <meta name="facebook-domain-verification" content="bxmqbu5pndme8h7aghfzyz5y1onjo4" />
 
-<link rel="stylesheet" href="/styles.css" />
-<link rel="stylesheet" href="/css/consent.css" />
+{{- with resources.Get "js/early-bird.js" -}}
+  {{- $eb := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $eb = $eb | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $eb.RelPermalink }}"{{ with $eb.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
 <script src="/js/consent.js" defer></script>
- 

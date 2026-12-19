@@ -221,6 +221,47 @@
     }
   }
 
+  function isBadgeCheckoutLink(anchor) {
+    try {
+      const url = new URL(anchor.href);
+      return url.pathname.includes("/badgetypes");
+    } catch {
+      return false;
+    }
+  }
+
+  function trackCheckoutIntent(anchor) {
+    if (!hasAnalyticsConsent() || !isBadgeCheckoutLink(anchor)) return;
+
+    const tier = anchor.dataset.badgeTier || "badges";
+    const name = anchor.dataset.badgeName || anchor.getAttribute("aria-label") || "TTGX Badge";
+    const parsedPrice = Number(anchor.dataset.badgePrice);
+    const value = Number.isFinite(parsedPrice) && parsedPrice > 0 ? parsedPrice : undefined;
+
+    if (typeof window.fbq === "function") {
+      const fbPayload = {
+        content_name: name,
+        content_category: "Badge",
+        content_ids: [tier],
+        currency: "USD",
+      };
+      if (value !== undefined) fbPayload.value = value;
+      window.fbq("track", "InitiateCheckout", fbPayload);
+    }
+
+    if (Array.isArray(window.dataLayer)) {
+      const gaPayload = {
+        event: "begin_checkout",
+        badge_tier: tier,
+        badge_name: name,
+        currency: "USD",
+        link_url: anchor.href,
+      };
+      if (value !== undefined) gaPayload.value = value;
+      window.dataLayer.push(gaPayload);
+    }
+  }
+
   document.addEventListener("click", (event) => {
     if (!hasAnalyticsConsent() || event.defaultPrevented || event.button !== 0) {
       return;
@@ -233,6 +274,8 @@
       || anchor.hasAttribute("download")) {
       return;
     }
+
+    trackCheckoutIntent(anchor);
 
     const opensInNewContext = (anchor.target && anchor.target !== "_self")
       || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey;

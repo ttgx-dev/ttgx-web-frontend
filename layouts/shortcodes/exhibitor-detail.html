@@ -18,7 +18,9 @@
 
 <img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }}" width="240" height="160" style="width: 240px; height: 160px; object-fit: contain;">
 
-<p><a href="{{ $exhibitor.website }}">{{ $exhibitor.websiteLabel }}</a></p>
+<p class="ttgx-exhibitor-meta">Exhibiting at Twin Cities Tabletop Games Expo · April 16–18, 2027 · Minneapolis / Brooklyn Center, MN</p>
+
+<p><a href="{{ $exhibitor.website }}" target="_blank" rel="noopener noreferrer">{{ $exhibitor.websiteLabel }}</a></p>
 <div class="ttgx-exhibitor-description">{{- $exhibitor.descriptionHtml | safeHTML -}}</div>
 {{- "\n" -}}
 {{- with $exhibitor.youtube -}}

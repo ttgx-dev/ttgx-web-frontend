@@ -1,10 +1,10 @@
 ---
 title: Twin Cities Tabletop Games Expo
-seoTitle: Twin Cities Tabletop Games Expo | Minnesota Board Game Event
+seoTitle: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 date: 2025-12-10T20:21:52-06:00
 draft: false
 toc: false
-description: Join us April 16-18, 2027 in Minneapolis / Brooklyn Center, MN for board game events, 27+ exhibitors, a 2,000+ game library, and open play. Badges start at $20.
+description: Join us April 16-18, 2027 in Minneapolis / Brooklyn Center, MN for board game events, 27+ exhibitors, a 2,000+ free game library, and open play. Badges from $20.
 faqs:
   - q: Where and when is Twin Cities Tabletop Games Expo (TTGX)?
     a: TTGX takes place April 16-18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis.
@@ -16,24 +16,23 @@ faqs:
     a: Yes. Free uncovered parking is available around the Heritage Center, kids age 6 and under attend free with a registered adult, and scheduled learn-to-play board game events make it welcoming for both newcomers and experienced gamers.
 ---
 
-{{< hextra/hero-headline >}}
-  Twin Cities Tabletop Games Expo
-{{< /hextra/hero-headline >}}
-{{< hextra/hero-subtitle >}}
-  April 16-18, 2027 | Brooklyn Center, MN (Minneapolis Area)
-{{< /hextra/hero-subtitle >}}
+<header class="ttgx-hero">
+  <h1 class="not-prose hx:text-4xl hx:font-bold hx:leading-none hx:tracking-tighter hx:md:text-5xl hx:py-2 hx:bg-clip-text hx:text-transparent hx:bg-gradient-to-r hx:from-gray-900 hx:to-gray-600">Twin Cities Tabletop Games Expo</h1>
+  <p class="ttgx-hero__meta">April 16–18, 2027 · Brooklyn Center, MN (Minneapolis Area)</p>
+  <p class="ttgx-hero__lead">Three days of Minnesota board game events, 2,000+ free library games, and a 13,000 sq ft exhibit hall with 27+ Midwest publishers and creators.</p>
+</header>
 
 {{< asset-image image="images/banner-wide.webp" alt="Board game boxes featured at Twin Cities Tabletop Games Expo in Minnesota" fetchpriority="high" >}}
 
-<br/>
-
-{{< hextra/feature-grid cols="1" >}}
-  {{< hextra/hero-button style="background-color: #016183; border-color: #016183;" text="See Badges (From $20)" link="/#badges" >}}
-{{< /hextra/feature-grid >}}
+<div class="ttgx-hero-actions">
+  <a class="ttgx-button-primary ttgx-button-lg" href="/#badges">See Badges (From $20)</a>
+  <a class="ttgx-button-secondary ttgx-button-lg" href="/events/">Explore Board Game Events</a>
+</div>
+<p class="ttgx-hero-trust">Refundable through April 15 · Free parking · Kids 6 &amp; under free · 700+ local gamers on our list</p>
 
 <section class="ttgx-highlights" aria-label="Attendee highlights">
   <div><a href="/exhibitors/"><strong>Exhibit Hall</strong></a><span>13,000 sq ft with 27+ exhibitors &amp; creators</span></div>
-  <div><a href="https://boardgamegeek.com/collection/user/Tabletop2DCon" target="_blank" rel="noopener noreferrer"><strong>2,000+ Game Library</strong></a><span>Free board &amp; card games to play all weekend</span></div>
+  <div><a href="/events/#game-library"><strong>2,000+ Game Library</strong></a><span>Free board &amp; card games to play all weekend</span></div>
   <div><a href="/events/"><strong>Board Game Events</strong></a><span>Learn-to-Plays, tournaments, RPGs &amp; meetups</span></div>
 </section>
 
@@ -42,13 +41,15 @@ faqs:
 Minnesota has a deep history of tabletop gaming, with more board game publishers and designers than almost anywhere else in the country. TTGX puts that local scene front and center, bringing together publishers, indie designers, and neighborhood gaming groups for the weekend:
 
 - **[Explore the Exhibit Hall](/exhibitors/):** Browse 30+ booths from local and Midwest publishers and creators, demo new games, and buy directly from the people who made them.
-- **[Play From the Game Library](https://boardgamegeek.com/collection/user/Tabletop2DCon):** Grab a table in open play with friends or join a pickup group to try over 2,000 board and card games for free.
+- **[Play From the Game Library](/events/#game-library):** Grab a table in open play with friends or join a pickup group to try over 2,000 board and card games for free.
 - **[Join Scheduled Events](/events/):** Sign up for Learn-to-Play sessions, organized tournaments, TTRPGs, big-game sessions, and community-run board game events.
 - **[Enter the $1,500 Game Giveaway](/news/2026/09/monthly-giveaway/):** Meet local Twin Cities gaming clubs and get automatic entries into monthly and convention-wide board game drawings (including *Planet Unknown*, *Luthier*, *Lunar Rush*, and *Root*).
 
+Planning your full year of tabletop gaming? Check out our [2027 Minnesota & Twin Cities Board Game Events Guide](/minnesota-board-game-events/).
+
 <section class="ttgx-featured-exhibitors" aria-labelledby="ttgx-featured-exhibitors-title">
   <h2 id="ttgx-featured-exhibitors-title">Featured Exhibitors &amp; Sponsors</h2>
-  {{< exhibitor-mosaic slugs="office-dog-games,speedrobo-games,chip-theory-games,earthborne-games,adams-apple-games,spy-alley-partners,sophisticated-cerberus-games,dead-alive-games" sponsors="office-dog-games,speedrobo-games" >}}
+  {{< exhibitor-mosaic slugs="office-dog-games,speedrobo-games,chip-theory-games,earthborne-games,adams-apple-games,spy-alley-partners,sophisticated-cerberus-games,dead-alive-games" sponsors="office-dog-games,speedrobo-games" captions="true" >}}
   <p class="ttgx-featured-exhibitors__action"><a href="/exhibitors/">View All 27+ Confirmed Exhibitors</a></p>
 </section>
 
@@ -57,7 +58,10 @@ Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](h
 <section class="ttgx-badge-section" id="badges">
   <h2>Choose Your Badge</h2>
   <aside class="ttgx-early-callout">
-    <h3>Why Buy Early?</h3>
+    <div class="ttgx-early-callout__header">
+      <h3>Why Buy Early?</h3>
+      <span class="ttgx-countdown-pill" data-early-bird-deadline="2026-12-31T23:59:59-06:00">Early Bird ends Dec 31</span>
+    </div>
     <ul>
       <li>Save $10 through December 31 on 3-Day Deluxe ($90) and 3-Day All-In ($140).</li>
       <li>Get automatic entry into $1,500 in board game giveaways, including December's <em>Sprocketforge</em> drawing and 27 convention-wide prizes. <a href="/news/2026/09/monthly-giveaway/">See the prizes</a>.</li>
@@ -71,9 +75,9 @@ Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](h
     {{< badge-card id="three_day_all_in" >}}
   </div>
   <div class="ttgx-guarantee">
-    <strong>Refunds and transfers:</strong> Plans change. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through <strong>April 15, 2027</strong>, the day before the expo. <a href="/attendees/#badge-options-and-policies">Badge policies</a>.
+    <strong>Risk-free booking:</strong> Plans change. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through <strong>April 15, 2027</strong>, the day before the expo. <a href="/attendees/#badge-options-and-policies">Badge policies</a>.
   </div>
-  <p class="ttgx-checkout-note">* Tentative merch designs shown. Checkout is hosted securely via Tabletop.Events (used by major tabletop conventions), so you can easily build your schedule and sign up for events later. Taxes and Tabletop.Events fees are added at checkout.</p>
+  <p class="ttgx-checkout-note"><strong>Quick 2-minute checkout via Tabletop.Events:</strong> You'll create a free TTE account (used by major tabletop conventions) so you can easily build your schedule and claim event seats starting Feb 26. * Tentative merch designs shown. Taxes and Tabletop.Events fees are added at checkout.</p>
 </section>
 
 <section class="ttgx-perks" aria-label="Know before you go">
@@ -86,19 +90,19 @@ Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](h
   <a href="/about-us/"><h2 class="ttgx-box-title" id="ttgx-organizer-strip-title">Organized by Local Gaming &amp; Event Veterans</h2></a>
   <div class="ttgx-organizer-strip__logos">
     <a href="https://www.sophisticatedcerberus.com" aria-label="Sophisticated Cerberus Games" target="_blank" rel="noopener noreferrer">
-      <img src="/images/organizers/sophisticated-cerberus.png" alt="Sophisticated Cerberus Games logo" loading="lazy" decoding="async">
+      {{< organizer-image image="images/organizers/sophisticated-cerberus.png" alt="Sophisticated Cerberus Games logo" >}}
       <span>Sophisticated Cerberus Games</span>
     </a>
     <a href="https://minnestar.org/category/minnebar/" aria-label="Minnestar and Minnebar" target="_blank" rel="noopener noreferrer">
-      <img src="/images/organizers/minnestar.svg" alt="Minnestar logo" loading="lazy" decoding="async">
+      {{< organizer-image image="images/organizers/minnestar.svg" alt="Minnestar logo" >}}
       <span>Minnebar</span>
     </a>
     <a href="https://tabletop.events/conventions/protospiel-mn-2027" aria-label="Protospiel MN" target="_blank" rel="noopener noreferrer">
-      <img src="/images/organizers/protospiel-mn.png" alt="Protospiel MN artwork" loading="lazy" decoding="async">
+      {{< organizer-image image="images/organizers/protospiel-mn.png" alt="Protospiel MN artwork" >}}
       <span>Protospiel MN</span>
     </a>
     <a href="https://www.2dcon.net/indie-games/indie-island/" aria-label="2D Con Indie Island" target="_blank" rel="noopener noreferrer">
-      <img src="/images/organizers/2dcon-indie-island.jpg" alt="2D Con Indie Island event" loading="lazy" decoding="async">
+      {{< organizer-image image="images/organizers/2dcon-indie-island.jpg" alt="2D Con Indie Island event" >}}
       <span>2D Con Indie Island</span>
     </a>
   </div>
@@ -111,5 +115,5 @@ Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](h
 <section class="ttgx-newsletter" aria-labelledby="ttgx-newsletter-title">
   <h2 class="ttgx-box-title" id="ttgx-newsletter-title">Stay in the Loop</h2>
   <p>Not ready to grab a badge yet? Join 700+ local gamers getting exhibitor announcements, event registration alerts, and giveaway updates.</p>
-  <iframe title="Subscribe to TTGX news" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen></iframe>
+  <iframe title="Subscribe to TTGX news" loading="lazy" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen></iframe>
 </section>

@@ -1,3 +1,14 @@
-{{- with resources.Get (.Get "image") | fingerprint -}}
-<img src="{{ .RelPermalink }}" alt="{{ $.Get "alt" }}" width="{{ .Width }}" height="{{ .Height }}" fetchpriority="{{ $.Get "fetchpriority" | default "auto" }}" decoding="async" style="{{ $.Get "style" | default "width: 100%; height: auto;" | safeCSS }}">
+{{- with resources.Get (.Get "image") -}}
+  {{- $full := . | fingerprint -}}
+  {{- $srcset := slice -}}
+  {{- if gt .Width 640 -}}
+    {{- $w640 := .Resize "640x q80 webp" | fingerprint -}}
+    {{- $srcset = $srcset | append (printf "%s 640w" $w640.RelPermalink) -}}
+  {{- end -}}
+  {{- if gt .Width 960 -}}
+    {{- $w960 := .Resize "960x q80 webp" | fingerprint -}}
+    {{- $srcset = $srcset | append (printf "%s 960w" $w960.RelPermalink) -}}
+  {{- end -}}
+  {{- $srcset = $srcset | append (printf "%s %dw" $full.RelPermalink $full.Width) -}}
+<img src="{{ $full.RelPermalink }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " }}" sizes="{{ $.Get "sizes" | default "(max-width: 767px) 100vw, 840px" }}"{{ end }} alt="{{ $.Get "alt" }}" width="{{ $full.Width }}" height="{{ $full.Height }}" fetchpriority="{{ $.Get "fetchpriority" | default "auto" }}" decoding="async" style="{{ $.Get "style" | default "width: 100%; height: auto;" | safeCSS }}">
 {{- end -}}

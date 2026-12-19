@@ -19,7 +19,7 @@ faqs:
 
 Twin Cities Tabletop Games Expo (TTGX) is a three-day Minnesota board game event and tabletop gaming convention taking place **April 16-18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
 
-### What to Expect
+## What to Expect
 
 Attendees can shop from **30+ booths** featuring [27+ confirmed exhibitors](/exhibitors/) including local and internationally recognized board game publishers and creators, play from our **2,000+ free game library**, and take part in [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
 
@@ -30,7 +30,7 @@ The event schedule publishes **February 17, 2027**. Early event registration for
   {{< card title="Volunteer" subtitle="Earn a free badge, help shape the event, and bring it to life by volunteering your time." icon="user-group" link="/volunteers/" >}}
 {{< /cards >}}
 
-### Convention Hours
+## Convention Hours
 
 - Friday: 12 PM - midnight
 - Saturday: 8 AM - midnight
@@ -42,10 +42,13 @@ The exhibit hall is open during these hours:
 - Saturday: 10 AM - 6 PM
 - Sunday: 10 AM - 4 PM
 
-### Badge Options and Policies
+## Badge Options and Policies
 
 <aside class="ttgx-early-callout">
-  <h3>Why Buy Early?</h3>
+  <div class="ttgx-early-callout__header">
+    <h3>Why Buy Early?</h3>
+    <span class="ttgx-countdown-pill" data-early-bird-deadline="2026-12-31T23:59:59-06:00">Early Bird ends Dec 31</span>
+  </div>
   <ul>
     <li>Save $10 before December 31 on 3-Day Deluxe ($90) and 3-Day All-In ($140).</li>
     <li>Get automatic entry into $1,500 in board game giveaways, including remaining monthly drawings and 27 convention-wide prizes. <a href="/news/2026/09/monthly-giveaway/">See the prizes</a>.</li>
@@ -61,16 +64,16 @@ The exhibit hall is open during these hours:
 </div>
 
 <div class="ttgx-guarantee">
-  <strong>Refunds and transfers:</strong> Badges are refundable (minus a 6% processing fee) or transferable to another attendee until <strong>April 15, 2027</strong>, one day before TTGX begins.
+  <strong>Risk-free booking:</strong> Badges are refundable (minus a 6% processing fee) or transferable to another attendee until <strong>April 15, 2027</strong>, one day before TTGX begins.
 </div>
 
-<p class="ttgx-checkout-note">* Tentative merch designs shown. Giveaway entries cover $1,500 in monthly and convention board game prizes (<a href="/news/2026/09/monthly-giveaway/">see prize list</a>). Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Taxes and Tabletop.Events fees are added at checkout.</p>
+<p class="ttgx-checkout-note"><strong>Quick 2-minute checkout via Tabletop.Events:</strong> You'll create a free TTE account to manage your badge and sign up for scheduled events starting Feb 26. * Tentative merch designs shown. Giveaway entries cover $1,500 in monthly and convention board game prizes (<a href="/news/2026/09/monthly-giveaway/">see prize list</a>). Taxes and Tabletop.Events fees are added at checkout.</p>
 
 Refunds are issued to the original payment method. Transfer requests must come from the original purchaser and include the new attendee's full name and email address. No-shows are not eligible for refunds.
 
 Badges are for the registered attendee and must be worn visibly in convention areas. A photo ID or purchase confirmation is required for badge pickup. Re-entry is permitted with a valid badge, subject to venue capacity and safety requirements. Lost or stolen badges can be replaced once for a fee of \$25 or 50% of the original purchase price, whichever is lower.
 
-### Getting There and Staying Nearby
+## Getting There and Staying Nearby
 
 There is a large amount of free uncovered parking in lots around the Heritage Center. The venue is near the intersection of I-94 and I-694, a short drive north of downtown Minneapolis.
 
@@ -82,25 +85,25 @@ The [Embassy Suites by Hilton Minneapolis North](https://www.hilton.com/en/book/
 
 {{< hextra/hero-button text="Get Driving Directions" style="background-color: #016183; border-color: #016183;" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
 
-### Food and Concessions
+## Food and Concessions
 
 Concessions will be available at the venue from 11 AM - 2 PM and 4 PM - 6 PM each day, including vegan and vegetarian options. Refillable water bottles are allowed. Italian, Mexican, African, Honduran, and Chinese restaurants are also within walking distance. Outside food is not allowed in the venue.
 
-### Accessibility and Family Information
+## Accessibility and Family Information
 
 The Heritage Center has wheelchair-accessible entrances, restrooms, and parking spaces. Children are welcome, but children and minors must be accompanied by an adult.
 
 Children age 6 and under may attend for free when accompanied by a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
 
-### Frequently Asked Questions
+## Frequently Asked Questions
 
 {{< faq-list >}}
 
-### Photography
+## Photography
 
 Photography, video recording, and audio recording may take place during the convention. Preemptive opt-out registration is not available, but you can ask photographers to keep you out of a photo. If your likeness appears in a photo that you would like removed, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with a link to the image. Do not photograph, record, livestream, or capture another person in a way that is unwanted, harassing, or disruptive, and comply if someone asks you not to record them.
 
-### Policies and Code of Conduct
+## Policies and Code of Conduct
 
 TTGX is an all-ages event. Please treat other participants with courtesy, respect personal boundaries and property, and follow staff, volunteer, venue, and security instructions. Weapons, illegal substances, and indoor smoking or vaping are prohibited. Service animals are permitted in accordance with applicable law and venue rules.
 
