@@ -24,7 +24,7 @@
     {{- end -}}
     {{- $class := cond $badge.featured "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
     {{- $tagClass := cond (eq $badge.featuredTagStyle "subtle") "ttgx-featured-tag ttgx-featured-tag--subtle" "ttgx-featured-tag" -}}
-  <a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }}" href="{{ $badge.url }}" target="_blank" rel="noopener noreferrer" data-badge-tier="{{ $id }}" data-badge-name="{{ $badge.name }}"{{ with $badge.priceNumeric }} data-badge-price="{{ . }}"{{ end }}>
+  <a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }} (opens in a new tab)" href="{{ $badge.url }}" target="_blank" rel="noopener" data-badge-tier="{{ $id }}" data-badge-name="{{ $badge.name }}"{{ with $badge.priceNumeric }} data-badge-price="{{ . }}"{{ end }}>
     <article class="{{ $class }}">
       <div class="ttgx-price-card__header">
         <h3>{{ $badge.name }}</h3>

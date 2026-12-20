@@ -1,5 +1,5 @@
 ---
-title: Board Game Events
+title: Events
 seoTitle: Twin Cities & Minneapolis Board Game Events (2027) | TTGX
 description: Scheduled board game events, Learn-to-Play sessions, tournaments, TTRPGs, and a 2,000+ game library at Twin Cities Tabletop Games Expo in Minneapolis / Brooklyn Center, MN.
 toc: false
@@ -56,7 +56,7 @@ Some events have limited seats, and some charge a fee to cover materials or take
 
 Anyone can propose a board game session or tabletop activity for TTGX. All events require TTGX approval before being added to the schedule.
 
-{{< hextra/hero-button text="Submit an Event on Tabletop.Events" style="background-color: #016183; border-color: #016183; margin-top: 0.75rem;" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events" >}}
+{{< hextra/hero-button text="Submit an Event on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events" >}}
 
 - **Submissions Open:** July 24, 2026
 - **Early Submissions Close:** January 22, 2027

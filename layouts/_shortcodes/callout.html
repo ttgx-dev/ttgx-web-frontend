@@ -1,0 +1,26 @@
+{{- $type := .Get "type" | default "default" -}}
+{{- $emoji := .Get "emoji" -}}
+{{- $icon := .Get "icon" -}}
+
+{{- $icons := dict
+  "default" "information-circle"
+  "info" "information-circle"
+  "warning" "exclamation"
+  "error" "ban"
+  "important" "exclamation-circle"
+-}}
+{{- $resolvedIcon := $icon | default (index $icons $type) | default "information-circle" -}}
+{{- $content := .InnerDeindent | markdownify -}}
+
+<div class="ttgx-callout ttgx-callout--{{ $type }}">
+  <div class="ttgx-callout__icon" aria-hidden="true">
+    {{- with $emoji -}}
+      <span>{{- . -}}</span>
+    {{- else -}}
+      {{- partial "utils/icon.html" (dict "name" $resolvedIcon "attributes" `height="1.25em" width="1.25em" aria-hidden="true" focusable="false"`) -}}
+    {{- end -}}
+  </div>
+  <div class="ttgx-callout__body">
+    {{- $content -}}
+  </div>
+</div>

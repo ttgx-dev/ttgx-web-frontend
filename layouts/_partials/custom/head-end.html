@@ -1,17 +1,16 @@
 {{- if .IsHome -}}
-<link rel="preconnect" href="https://assets.brevo.com" crossorigin="">
-<link rel="preconnect" href="https://bd3f8dd0.sibforms.com" crossorigin="">
 {{- with resources.Get "images/banner-wide.webp" -}}
   {{- $hero640 := .Resize "640x q80 webp" | fingerprint -}}
   {{- $hero960 := .Resize "960x q80 webp" | fingerprint -}}
   {{- $heroFull := . | fingerprint -}}
-<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" imagesrcset="{{ $hero640.RelPermalink }} 640w, {{ $hero960.RelPermalink }} 960w, {{ $heroFull.RelPermalink }} {{ $heroFull.Width }}w" imagesizes="(max-width: 767px) 100vw, 840px" fetchpriority="high">
+  {{- $srcset := printf "%s 640w, %s 960w" $hero640.RelPermalink $hero960.RelPermalink -}}
+  {{- if gt .Width 1200 -}}
+    {{- $hero1200 := .Resize "1200x q80 webp" | fingerprint -}}
+    {{- $srcset = printf "%s, %s 1200w" $srcset $hero1200.RelPermalink -}}
+  {{- end -}}
+  {{- $srcset = printf "%s, %s %dw" $srcset $heroFull.RelPermalink $heroFull.Width -}}
+<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" imagesrcset="{{ $srcset }}" imagesizes="(max-width: 767px) 100vw, 1080px" fetchpriority="high">
 {{- end -}}
-{{- end -}}
-{{- with resources.Get "images/background.webp" | fingerprint -}}
-<style>
-  body { background-image: url("{{ .RelPermalink }}"); }
-</style>
 {{- end -}}
 
 <meta name="facebook-domain-verification" content="bxmqbu5pndme8h7aghfzyz5y1onjo4" />
@@ -23,4 +22,33 @@
   {{- end -}}
 <script src="{{ $eb.RelPermalink }}"{{ with $eb.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
 {{- end -}}
-<script src="/js/consent.js" defer></script>
+
+{{- with resources.Get "js/youtube-facade.js" -}}
+  {{- $yt := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $yt = $yt | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $yt.RelPermalink }}"{{ with $yt.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+
+{{- if hugo.IsProduction -}}
+  {{- $analytics := site.Data.event.analytics -}}
+  {{- $conv := resources.Get "js/conversion-context.js" | minify | fingerprint -}}
+  {{- $consent := resources.Get "js/consent.js" | minify | fingerprint -}}
+<script
+  src="{{ $consent.RelPermalink }}"
+  integrity="{{ $consent.Data.Integrity }}"
+  data-allowed-hosts="{{ $analytics.allowedHosts | default "ttgexpo.com,www.ttgexpo.com" }}"
+  data-gtm-id="{{ $analytics.gtmId | default "GTM-NXPDNVJ9" }}"
+  data-meta-pixel-id="{{ $analytics.metaPixelId | default "1646341093493858" }}"
+  data-metricool-enabled="{{ if $analytics.enableMetricool }}true{{ else }}false{{ end }}"
+  data-metricool-hash="{{ $analytics.metricoolHash }}"
+  data-region-url="{{ $analytics.regionLookupUrl | default "https://api.country.is/" }}"
+  data-correlator-url="{{ $analytics.correlatorUrl }}"
+  data-correlator-optout-url="{{ $analytics.correlatorOptOutUrl }}"
+  data-tte-prefix="{{ $analytics.ttePrefix | default "/conventions/twin-cities-tabletop-games-expo/" }}"
+  data-conversion-context-src="{{ $conv.RelPermalink }}"
+  data-conversion-context-integrity="{{ $conv.Data.Integrity }}"
+  defer
+></script>
+{{- end -}}

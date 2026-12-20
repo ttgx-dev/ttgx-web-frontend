@@ -1,0 +1,12 @@
+{{- $logoPath := .Site.Params.navbar.logo.path | default "images/logo.svg" -}}
+{{- $logoLink := .Site.Params.navbar.logo.link | default .Site.Home.RelPermalink -}}
+{{- $logoWidth := .Site.Params.navbar.logo.width | default "40" -}}
+{{- $logoHeight := .Site.Params.navbar.logo.height | default "40" -}}
+
+<a class="ttgx-nav-brand hx:flex hx:items-center hx:hover:opacity-85 hx:ltr:mr-auto hx:rtl:ml-auto" href="{{ $logoLink }}">
+  {{- if (.Site.Params.navbar.displayLogo | default true) }}
+    <img class="ttgx-nav-logo hx:block" src="{{ $logoPath | relURL }}" alt="" height="{{ $logoHeight }}" width="{{ $logoWidth }}" />
+  {{- end }}
+  <span class="ttgx-nav-wordmark">TTGX <span class="ttgx-nav-year">2027</span></span>
+  <span class="hx:sr-only"> — Twin Cities Tabletop Games Expo Home</span>
+</a>

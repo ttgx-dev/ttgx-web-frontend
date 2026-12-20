@@ -1,13 +1,11 @@
 {{ define "main" }}
-  <div class='hx:mx-auto hx:flex hextra-max-page-width'>
-    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" true) }}
-    {{ partial "toc.html" . }}
-    <article class="hx:w-full hx:break-words hx:flex hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:justify-center hx:pb-8 hx:pr-[calc(env(safe-area-inset-right)-1.5rem)]">
-      <main id="content" class="hx:w-full hx:min-w-0 hextra-max-content-width hx:px-6 hx:pt-4 hx:md:px-12">
-        <div class="content">
-          {{ .Content }}
-        </div>
-      </main>
-    </article>
+  <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+    {{ if .Params.toc }}{{ partial "toc.html" . }}{{ end }}
+    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--home hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+      <div class="content">
+        {{ .Content }}
+      </div>
+    </main>
   </div>
 {{ end }}

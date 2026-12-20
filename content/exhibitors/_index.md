@@ -8,7 +8,13 @@ type: blog
 
 Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors**, including board game publishers, designers, artists, and creators from Minnesota and the Midwest. Select an exhibitor to see what they are bringing.
 
-{{< exhibitor-mosaic >}}
+## Official Sponsors
+
+{{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="2" >}}
+
+## All Exhibitors & Publishers
+
+{{< exhibitor-mosaic captions="true" excludeSponsors="true" eagerCount="4" >}}
 
 {{< callout >}}
   More exhibitors coming soon!
@@ -20,6 +26,4 @@ Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors*
 
 To learn more about exhibiting, [download our Exhibitor Packet](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing).
 
-{{< cards >}}
-  {{< card title="Apply To Exhibit" subtitle="Request a booth in our exhibit hall." icon="document-report" image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
-{{< /cards >}}
+{{< feature-cta-card title="Apply To Exhibit" subtitle="Request a booth in our 13,000 sq ft exhibit hall through Tabletop.Events." image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" cta="Apply on Tabletop.Events" >}}

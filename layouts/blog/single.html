@@ -1,0 +1,58 @@
+{{ define "main" }}
+  {{- $isExhibitor := hasPrefix .RelPermalink "/exhibitors/details/" -}}
+  <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+    {{ if .Params.toc }}{{ partial "toc.html" . }}{{ end }}
+    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--article{{ if $isExhibitor }} ttgx-page-sheet--exhibitor{{ end }} hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+      <article class="ttgx-article">
+        {{ partial "breadcrumb.html" (dict "page" . "enable" true) }}
+        {{ if .Title }}
+        <div class="{{ if $isExhibitor }}ttgx-exhibitor-title-row{{ else }}hx:flex hx:flex-col hx:sm:flex-row hx:items-start hx:sm:items-center hx:sm:justify-between hx:gap-4 hx:mt-2{{ end }}">
+          <h1 class="ttgx-page-title hx:mb-0">{{ .Title }}</h1>
+          {{ partial "components/page-context-menu" . }}
+        </div>
+        {{ end }}
+        {{- if or .Date .Params.authors -}}
+        <div class="ttgx-article-meta">
+          {{- with $date := .Date }}<span class="hx:mr-1">{{ partial "utils/format-date" $date }}</span>{{ end -}}
+          {{- $lazyLoading := site.Params.enableImageLazyLoading | default true -}}
+          {{ if and .Date .Params.authors }}<span class="hx:mx-1">·</span>{{ end -}}
+          {{- with $.Params.authors -}}
+            {{- range $i, $author := . -}}
+              {{- if reflect.IsMap $author -}}
+                {{- if and $i (not $author.image) }}<span class="hx:mr-1">,</span>{{ end -}}
+                <a
+                  {{ with $author.link }}href="{{ . }}" target="_blank" rel="noopener"{{ end }}
+                  class="hx:group hx:inline-flex hx:items-center hx:text-current hx:gap-x-1.5 hx:mx-1"
+                  {{ with $author.name }}title="{{ . }}"{{ end }}
+                >
+                  {{- with $image := $author.image }}
+                    {{- $isLocal := not (urls.Parse $image).Scheme -}}
+                    {{- $startsWithSlash := hasPrefix $image "/" -}}
+                    {{- if and $isLocal $startsWithSlash }}
+                      {{- $image = (relURL (strings.TrimPrefix "/" $image)) -}}
+                    {{ end -}}
+                    <img src="{{ $image | safeURL }}" alt="{{ $author.name }}" class="hx:inline-block hx:h-4 hx:w-4 hx:rounded-full" {{ if $lazyLoading }}loading="lazy"{{ end }} />
+                  {{ end -}}
+                  <div class="hx:group-hover:underline">{{ $author.name }}</div>
+                </a>
+              {{- else -}}
+                {{- if $i }}<span class="hx:mr-1">,</span>{{ end -}}<span class="hx:mx-1">{{ $author }}</span>
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+        </div>
+        {{- end -}}
+        <div class="content ttgx-prose-body">
+          {{ .Content }}
+        </div>
+        {{- partial "components/last-updated.html" . -}}
+        {{- if (site.Params.blog.article.displayPagination | default true) -}}
+          {{- .Store.Set "reversePagination" (.Params.reversePagination | default true) -}}
+          {{- partial "components/pager.html" . -}}
+        {{ end }}
+        {{- partial "components/comments.html" . -}}
+      </article>
+    </main>
+  </div>
+{{ end }}

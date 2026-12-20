@@ -1,0 +1,27 @@
+{{/* Render raw svg icon from site data with decorative accessibility defaults */}}
+{{- $siteData := partial "utils/hugo-compat/site-data.html" . -}}
+{{- $icon := index $siteData.icons .name -}}
+
+{{- if not $icon -}}
+  {{ errorf "icon %q not found" .name }}
+{{- end -}}
+
+{{- $icon = strings.TrimSpace $icon -}}
+{{- $attrs := .attributes | default "" -}}
+{{- if not (strings.Contains $icon "aria-hidden=") -}}
+  {{- if not (strings.Contains $attrs "aria-hidden=") -}}
+    {{- $attrs = printf `%s aria-hidden="true"` $attrs -}}
+  {{- end -}}
+{{- end -}}
+{{- if not (strings.Contains $icon "focusable=") -}}
+  {{- if not (strings.Contains $attrs "focusable=") -}}
+    {{- $attrs = printf `%s focusable="false"` $attrs -}}
+  {{- end -}}
+{{- end -}}
+{{- $attrs = strings.TrimSpace $attrs -}}
+
+{{- if $attrs -}}
+  {{- $icon = replaceRE "<svg" (printf "<svg %s" $attrs) $icon -}}
+{{- end -}}
+
+{{- return ($icon | safeHTML) -}}

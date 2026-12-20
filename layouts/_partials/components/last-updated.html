@@ -1,0 +1,17 @@
+{{- $lastUpdated := (T "lastUpdated") | default "Last updated on" -}}
+{{- $page := . -}}
+{{- $showUpdated := and (in (slice "news" "policies") .Section) (not (in (slice "/news/" "/policies/") .RelPermalink)) -}}
+
+{{- if and site.Params.displayUpdatedDate $showUpdated -}}
+  {{- with .Lastmod -}}
+    {{- $datetime := (time.Format "2006-01-02T15:04:05.000Z" .) -}}
+    <div class="ttgx-last-updated">
+      {{ $lastUpdated }} <time datetime="{{ $datetime }}">{{ partial "utils/format-date" . }}</time>
+      {{- if site.Params.displayUpdatedAuthor -}}
+        {{- with $page.GitInfo -}}
+          {{ print " • " .AuthorName | safeHTML }}
+        {{- end -}}
+      {{- end -}}
+    </div>
+  {{- end -}}
+{{- end -}}

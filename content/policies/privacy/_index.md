@@ -65,5 +65,3 @@ To submit a privacy request or ask a question about this policy, please contact 
 ## Changes to This Policy
 
 We may update this Privacy Policy periodically to reflect changes in our practices, services, or legal obligations. The most recent version will be published on our website with an updated revision date.
-
-**Last updated:** 11/23/2026

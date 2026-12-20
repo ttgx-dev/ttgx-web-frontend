@@ -22,14 +22,14 @@ Minnesota and the Twin Cities host **board game events** throughout the year, fr
 
 ## 2027 Calendar Overview
 
-| Event | 2027 Dates | Location | Focus |
-| --- | --- | --- | --- |
-| **Protospiel MN** | Jan 22-24, 2027 | Bloomington, MN | Playtesting unpublished board game prototypes |
-| **Castle Con** | Jan 29-31, 2027 | Rochester, MN | Open library, RPGs, tournaments, and charity auction |
-| **2D Con Unplugged** | Feb 5-7, 2027 | Bloomington, MN | Tabletop-only open play, RPGs, TCGs, and miniatures |
-| **Con of the North** | Feb 12-14, 2027 | Bloomington, MN | Scheduled TTRPGs, board games, and miniatures |
-| **[Twin Cities Tabletop Games Expo (TTGX)](/)** | **Apr 16-18, 2027** | **Brooklyn Center, MN** | **{{< exhibitor-count >}} exhibitors, 2,000+ game library, and scheduled events** |
-| **2D Con** | Aug 20-22, 2027 | Bloomington, MN | Video games, arcades, Indie Island, and tabletop room |
+| Event, Dates & Location | Focus |
+| --- | --- |
+| **Protospiel MN** — Jan 22–24, 2027 · Bloomington, MN | Playtesting unpublished board game prototypes |
+| **Castle Con** — Jan 29–31, 2027 · Rochester, MN | Open library, RPGs, tournaments, and charity auction |
+| **2D Con Unplugged** — Feb 5–7, 2027 · Bloomington, MN | Tabletop-only open play, RPGs, TCGs, and miniatures |
+| **Con of the North** — Feb 12–14, 2027 · Bloomington, MN | Scheduled TTRPGs, board games, and miniatures |
+| **[Twin Cities Tabletop Games Expo (TTGX)](/)** — **Apr 16–18, 2027 · Brooklyn Center, MN** | **{{< exhibitor-count >}} exhibitors, 2,000+ game library, and scheduled events** |
+| **2D Con** — Aug 20–22, 2027 · Bloomington, MN | Video games, arcades, Indie Island, and tabletop room |
 
 ## Protospiel MN (January 22-24, 2027, Bloomington, MN)
 [Protospiel MN](https://tabletop.events/conventions/protospiel-mn-2027) is a winter playtesting weekend at the DoubleTree by Hilton Minneapolis Airport where players sit down directly with local and visiting designers to test unpublished board game prototypes. Playtester badges start at \$20 for the whole weekend. Keep in mind there are no published games to play, only prototypes and giving feedback on them. Casual gamers are welcome as long as you know what you are getting into.
@@ -52,14 +52,15 @@ Presented by [Game Haven](https://www.mygamehaven.com/) at the Kahler Grand Hote
 ## Year-Round Meetups & Store Nights
 Between conventions, local groups and shops run recurring board game events around Minneapolis, St. Paul, and greater Minnesota:
 
-- **Playtesting groups:** [Break My Game](https://www.eventbrite.com/e/break-my-game-playtesting-twin-cities-mn-2dhq-registration-1016794528807), Design Days, and IGDATC host regular playtest nights in the Twin Cities.
+- **[Design Days (Twin Cities Boardgame Design)](https://boardgame.design/):** Twice-monthly open tabletop playtest sessions in Roseville where local designers bring prototypes and players help test upcoming games.
+- **Playtesting groups:** [Break My Game](https://www.eventbrite.com/e/break-my-game-playtesting-twin-cities-mn-2dhq-registration-1016794528807) and IGDATC host regular playtest nights in the Twin Cities.
 - **Local game stores:** Friendly local game stores across the metro and state host weekly open board game nights, learn-to-play demos, and tournaments.
 
 ## First-Time Tips
 - **Try a Learn-to-Play or demo booth:** You do not need to know the rules ahead of time. Hosts and publishers are glad to teach.
 - **Leave open time in your schedule:** Keep a few unscheduled blocks to browse booths or grab a game from the library.
 - **Pack for a long day:** Comfortable shoes and a refillable water bottle help.
-- **Connect ahead of time:** Join the [TTGX Discord](https://discord.gg/uEZ8jdZC5v) to meet local gamers and find tables.
+- **Connect ahead of time:** Join the [TTGX Discord](https://discord.gg/TGdS4Sff) to meet local gamers and find tables.
 
 ## Frequently Asked Questions
 

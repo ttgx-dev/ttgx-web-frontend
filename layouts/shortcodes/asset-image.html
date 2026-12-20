@@ -9,6 +9,10 @@
     {{- $w960 := .Resize "960x q80 webp" | fingerprint -}}
     {{- $srcset = $srcset | append (printf "%s 960w" $w960.RelPermalink) -}}
   {{- end -}}
+  {{- if gt .Width 1200 -}}
+    {{- $w1200 := .Resize "1200x q80 webp" | fingerprint -}}
+    {{- $srcset = $srcset | append (printf "%s 1200w" $w1200.RelPermalink) -}}
+  {{- end -}}
   {{- $srcset = $srcset | append (printf "%s %dw" $full.RelPermalink $full.Width) -}}
-<img src="{{ $full.RelPermalink }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " }}" sizes="{{ $.Get "sizes" | default "(max-width: 767px) 100vw, 840px" }}"{{ end }} alt="{{ $.Get "alt" }}" width="{{ $full.Width }}" height="{{ $full.Height }}" fetchpriority="{{ $.Get "fetchpriority" | default "auto" }}" decoding="async" style="{{ $.Get "style" | default "width: 100%; height: auto;" | safeCSS }}">
+<img src="{{ $full.RelPermalink }}"{{ if gt (len $srcset) 1 }} srcset="{{ delimit $srcset ", " }}" sizes="{{ $.Get "sizes" | default "(max-width: 767px) 100vw, 1080px" }}"{{ end }} alt="{{ $.Get "alt" }}" width="{{ $full.Width }}" height="{{ $full.Height }}" fetchpriority="{{ $.Get "fetchpriority" | default "auto" }}" decoding="async" class="ttgx-asset-image">
 {{- end -}}

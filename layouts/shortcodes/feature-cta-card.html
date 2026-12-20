@@ -1,0 +1,33 @@
+{{- $title := .Get "title" -}}
+{{- $subtitle := .Get "subtitle" -}}
+{{- $link := .Get "link" -}}
+{{- $image := .Get "image" -}}
+{{- $cta := .Get "cta" | default $title -}}
+{{- $external := or (hasPrefix $link "https://") (hasPrefix $link "http://") -}}
+{{- $imgSrc := "" -}}
+{{- $imgW := 0 -}}
+{{- $imgH := 0 -}}
+{{- with $image -}}
+  {{- with resources.Get . -}}
+    {{- $processed := .Fill "560x360 Center webp q85" | fingerprint -}}
+    {{- $imgSrc = $processed.RelPermalink -}}
+    {{- $imgW = $processed.Width -}}
+    {{- $imgH = $processed.Height -}}
+  {{- end -}}
+{{- end -}}
+
+<a class="ttgx-feature-cta-card not-prose" href="{{ $link }}"{{ if $external }} target="_blank" rel="noopener"{{ end }}>
+  {{- if $imgSrc }}
+  <div class="ttgx-feature-cta-card__media">
+    <img src="{{ $imgSrc }}" alt="" width="{{ $imgW }}" height="{{ $imgH }}" loading="lazy" decoding="async">
+  </div>
+  {{- end }}
+  <div class="ttgx-feature-cta-card__body">
+    <span class="ttgx-feature-cta-card__title">{{ $title }}</span>
+    {{- with $subtitle }}
+    <p class="ttgx-feature-cta-card__subtitle">{{ . }}</p>
+    {{- end }}
+    <span class="ttgx-feature-cta-card__action">{{ $cta }} →</span>
+  </div>
+  {{- if $external }}<span class="hx:sr-only"> (opens in a new tab)</span>{{ end }}
+</a>

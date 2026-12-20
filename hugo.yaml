@@ -20,7 +20,7 @@ caches:
 markup:
   goldmark:
     renderer:
-      unsafe: true
+      unsafe: false
   highlight:
     noClasses: false
 
@@ -78,10 +78,14 @@ params:
     - /images/social-card.webp
   banner:
     key: early-bird-dec-2026
-    message: '[Early Bird Deluxe and All-In pricing ends Dec 31, plus automatic entry into monthly game giveaways.](/#badges)'
+    message: '[Early Bird saves $10 through Dec 31 + monthly giveaways →](/#badges)'
   externalLinkDecoration: true
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"
+  blog:
+    list:
+      sortBy: date
+      sortOrder: desc
   navbar:
     displayTitle: false
     displayLogo: true

@@ -1,0 +1,8 @@
+{{- $style := .Get "style" -}}
+
+<h1
+  class="ttgx-hero-headline not-prose"
+  {{ with $style }}style="{{ . | safeCSS }}"{{ end }}
+>
+  {{- .Inner | markdownify -}}
+</h1>

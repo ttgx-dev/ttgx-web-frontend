@@ -26,7 +26,7 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 The event schedule publishes **February 17, 2027**. Scheduled events are included with admission by default, though some may charge a fee for materials or take-home items.
 
 {{< cards cols="2" >}}
-  {{< card title="Join Our Community" subtitle="Chat on our Discord server about the expo and board games." icon="discord" link="https://discord.gg/uEZ8jdZC5v" >}}
+  {{< card title="Join Our Community" subtitle="Chat on our Discord server about the expo and board games." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
   {{< card title="Volunteer" subtitle="Earn a free badge by volunteering your time at TTGX." icon="user-group" link="/volunteers/" >}}
 {{< /cards >}}
 
@@ -58,7 +58,7 @@ For transit, Brooklyn Ctr Transit Ctr Gate I is a few blocks away. The Shingle C
 
 The [Embassy Suites by Hilton Minneapolis North](https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT) is connected to the venue with a TTGX room block at \$145 per night plus tax. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is across the street.
 
-{{< hextra/hero-button text="Get Driving Directions" style="background-color: #016183; border-color: #016183; margin-top: 0.75rem;" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
+{{< hextra/hero-button text="Get Driving Directions" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
 
 ## Food and Concessions
 

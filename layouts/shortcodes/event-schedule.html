@@ -1,0 +1,114 @@
+{{- /*
+  Read-only static event schedule fallback backed by data/schedule.json.
+  Provides a resilient, accessible, filterable table if Tabletop.Events degrades during
+  Feb 19 / Feb 26 registration surges or on-site convention traffic.
+*/ -}}
+{{- $schedule := site.Data.schedule -}}
+{{- $event := site.Data.event -}}
+{{- $events := slice -}}
+{{- if reflect.IsSlice $schedule -}}
+  {{- $events = $schedule -}}
+{{- else if and $schedule $schedule.events -}}
+  {{- $events = $schedule.events -}}
+{{- end -}}
+
+{{- if gt (len $events) 0 -}}
+  {{- $days := slice -}}
+  {{- $types := slice -}}
+  {{- range $events -}}
+    {{- if and .day (not (in $days .day)) }}{{ $days = $days | append .day }}{{ end -}}
+    {{- if and .type (not (in $types .type)) }}{{ $types = $types | append .type }}{{ end -}}
+  {{- end -}}
+<section class="ttgx-schedule not-prose" aria-labelledby="ttgx-schedule-heading">
+  <div class="ttgx-schedule__header">
+    <h2 id="ttgx-schedule-heading">2027 Event Schedule Mirror</h2>
+    {{- with $schedule.exportedAt }}
+    <p class="ttgx-schedule__meta">Read-only snapshot last synced: <time>{{ . }}</time>. Sign up for seats on <a href="{{ $event.links.badges | replaceRE `/badgetypes$` `/schedule` }}" target="_blank" rel="noopener">Tabletop.Events<span class="hx:sr-only"> (opens in a new tab)</span></a>.</p>
+    {{- end }}
+  </div>
+
+  <div class="ttgx-schedule__controls" role="region" aria-label="Filter scheduled events">
+    <label class="ttgx-schedule__field">
+      <span>Search</span>
+      <input type="search" class="ttgx-schedule__search" placeholder="Game, host, or keyword..." autocomplete="off">
+    </label>
+    {{- if gt (len $days) 0 }}
+    <label class="ttgx-schedule__field">
+      <span>Day</span>
+      <select class="ttgx-schedule__day">
+        <option value="">All days</option>
+        {{- range $days }}
+        <option value="{{ . | lower }}">{{ . }}</option>
+        {{- end }}
+      </select>
+    </label>
+    {{- end }}
+    {{- if gt (len $types) 0 }}
+    <label class="ttgx-schedule__field">
+      <span>Type</span>
+      <select class="ttgx-schedule__type">
+        <option value="">All types</option>
+        {{- range $types }}
+        <option value="{{ . | lower }}">{{ . }}</option>
+        {{- end }}
+      </select>
+    </label>
+    {{- end }}
+  </div>
+
+  <p class="ttgx-schedule__count" aria-live="polite">Showing {{ len $events }} events.</p>
+
+  <div class="ttgx-table-wrap" tabindex="0" role="region" aria-label="TTGX 2027 scheduled events table">
+    <table class="ttgx-table ttgx-schedule__table">
+      <thead>
+        <tr>
+          <th scope="col">Day &amp; Time</th>
+          <th scope="col">Event</th>
+          <th scope="col">Type</th>
+          <th scope="col">Host</th>
+          <th scope="col">Duration</th>
+          <th scope="col">Seats</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{- range $events }}
+        <tr
+          data-day="{{ (.day | default "") | lower }}"
+          data-type="{{ (.type | default "") | lower }}"
+          data-search="{{ printf "%s %s %s %s" (.title | default "") (.host | default "") (.type | default "") (.description | default "") | lower }}"
+        >
+          <td>{{ .day }}{{ with .startTime }} · {{ . }}{{ end }}</td>
+          <td>
+            {{- if .url -}}
+            <a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}<span class="hx:sr-only"> (opens in a new tab)</span></a>
+            {{- else -}}
+            <strong>{{ .title }}</strong>
+            {{- end -}}
+          </td>
+          <td>{{ .type | default "Event" }}</td>
+          <td>{{ .host | default "Community Host" }}</td>
+          <td>{{ .duration | default "—" }}</td>
+          <td>{{ .seats | default "—" }}</td>
+        </tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+</section>
+  {{- with resources.Get "js/schedule-filter.js" -}}
+    {{- $sf := . -}}
+    {{- if hugo.IsProduction -}}
+      {{- $sf = $sf | minify | fingerprint -}}
+    {{- end -}}
+<script src="{{ $sf.RelPermalink }}"{{ with $sf.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+  {{- end -}}
+{{- else -}}
+<div class="ttgx-callout ttgx-callout--info">
+  <div class="ttgx-callout__icon" aria-hidden="true">
+    {{- partial "utils/icon.html" (dict "name" "calendar" "attributes" `height="1.25em" width="1.25em" aria-hidden="true" focusable="false"`) -}}
+  </div>
+  <div class="ttgx-callout__body">
+    The 2027 event schedule mirror will appear here once the schedule publishes on <strong>{{ $event.schedule.published }}</strong>.
+  </div>
+</div>
+{{- end -}}

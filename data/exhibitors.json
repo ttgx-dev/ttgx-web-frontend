@@ -32,24 +32,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Planet Unknown",
         "image": "adams-apple-planet-unknown.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/258779/planet-unknown"
       },
       {
         "title": "Thrive",
         "image": "adams-apple-thrive.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/250725/thrive"
       },
       {
         "title": "Swordcrafters",
         "image": "adams-apple-swordcrafters.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/243994/swordcrafters"
       }
     ],
@@ -62,7 +59,7 @@
     "slug": "athenium-games",
     "description": "Athenium Games creates entertaining, enlightening tabletop games for curious minds, classrooms, and family game nights.",
     "websiteLabel": "Visit the Athenium Games website",
-    "website": "http://athenium.games",
+    "website": "https://athenium.games",
     "youtube": "",
     "socials": [
       {
@@ -88,18 +85,16 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Insight: The Elements",
         "image": "athenium-insight-the-elements.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/349729/insight-the-elements"
       },
       {
         "title": "Isomer: Chemical Connections",
         "image": "athenium-isomer.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/469298/isomer-chemical-connections"
       }
     ],
@@ -110,9 +105,10 @@
     "image": "images/exhibitors/the bird hive.png",
     "link": "/exhibitors/details/the-bird-hive/",
     "slug": "the-bird-hive",
+    "subtitle": "Apparel & RPG Art",
     "description": "The Bird Hive makes sensory-friendly graphic tees and original fantasy and tabletop RPG illustrations.",
     "websiteLabel": "Visit The Bird Hive website",
-    "website": "http://birdhivedesigns.com",
+    "website": "https://birdhivedesigns.com",
     "youtube": "",
     "socials": [
       {
@@ -185,18 +181,16 @@
     ],
     "socialNote": "",
     "gamesTitle": "Featured Games",
-    "gamesIntro": "Click a game to visit BrightBard on itch.io.",
+    "gamesIntro": "Select a game to visit BrightBard on itch.io.",
     "games": [
       {
         "title": "Trash to Treasure",
         "image": "brightbard-trash-to-treasure.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://brightbardgames.itch.io/"
       },
       {
         "title": "Axolotl with a Gun",
         "image": "brightbard-axolotl.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://brightbardgames.itch.io/"
       }
     ],
@@ -209,7 +203,7 @@
     "slug": "chip-theory-games",
     "description": "Innovative, premium-quality games that combine deep strategy, immersive storytelling, and exceptional craftsmanship.",
     "websiteLabel": "Visit the Chip Theory Games website",
-    "website": "http://chiptheorygames.com",
+    "website": "https://chiptheorygames.com",
     "youtube": "",
     "socials": [
       {
@@ -240,24 +234,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Too Many Bones",
         "image": "ctg-too-many-bones.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/192135/too-many-bones"
       },
       {
         "title": "Cloudspire",
         "image": "ctg-cloudspire.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/262211/cloudspire"
       },
       {
         "title": "The Elder Scrolls: Betrayal of the Second Era",
         "image": "ctg-elder-scrolls.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/356080/the-elder-scrolls-betrayal-of-the-second-era"
       }
     ],
@@ -268,9 +259,10 @@
     "image": "images/exhibitors/combinatorial games company.png",
     "link": "/exhibitors/details/combinatorial-games-company/",
     "slug": "combinatorial-games-company",
+    "subtitle": "Chess Cubes",
     "description": "Combinatorial Games Company makes Chess Cubes, a chess-variant game played with cube-shaped pieces.",
     "websiteLabel": "Visit the Combinatorial Games Company website",
-    "website": "http://chesscubes.com",
+    "website": "https://chesscubes.com",
     "youtube": "X3hpEt487mk",
     "socials": [],
     "socialNote": "Combinatorial Games Company is not currently active on social media.",
@@ -306,24 +298,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Omicron Protocol",
         "image": "dead-alive-omicron-protocol.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/249748/omicron-protocol"
       },
       {
         "title": "Cyber Pet Quest",
         "image": "dead-alive-cyber-pet-quest.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/389220/cyber-pet-quest"
       },
       {
         "title": "Kittens in Space",
         "image": "dead-alive-kittens-in-space.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/446480/kittens-in-space"
       }
     ],
@@ -372,24 +361,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Earthborne Rangers",
         "image": "earthborne-rangers.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/342900/earthborne-rangers"
       },
       {
         "title": "Earthborne Rangers: Legacy of the Ancestors",
         "image": "earthborne-legacy.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgameexpansion/354291/earthborne-rangers-legacy-of-the-ancestors"
       },
       {
         "title": "Earthborne Rangers: Stewards of the Valley",
         "image": "earthborne-stewards.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgameexpansion/400328/earthborne-rangers-stewards-of-the-valley"
       }
     ],
@@ -402,7 +388,7 @@
     "slug": "ephyrean-games",
     "description": "Ephyrean Games focuses on fast paced, simultaneous play styles with a touch of inspiration from video games.",
     "websiteLabel": "Visit the Ephyrean Games website",
-    "website": "http://www.ephyreangames.com",
+    "website": "https://www.ephyreangames.com",
     "youtube": "",
     "socials": [
       {
@@ -428,18 +414,16 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Aerodome: Rising Horizons",
         "image": "ephyrean-aerodome.jpeg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/345194/aerodome-rising-horizons"
       },
       {
         "title": "Super Dice Battle",
         "image": "ephyrean-super-dice-battle.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:contain; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/395411/super-dice-battle"
       }
     ],
@@ -452,12 +436,12 @@
     "slug": "factions-battlegrounds",
     "description": "2-4 player skirmish fantasy combat board game that features culture and mythology from all over the world.",
     "websiteLabel": "Visit the Factions: Battlegrounds website",
-    "website": "http://factionsbattlegrounds.com",
+    "website": "https://factionsbattlegrounds.com",
     "youtube": "CRwR6qrVGbM",
     "socials": [
       {
         "title": "LinkTree",
-        "link": "https://linktr.ee/Factionsbattlegrounds?utm_source=linktree_profile_share&ltsid=4c9e1471-dc7e-4bd0-a395-6c5bf9e791b9",
+        "link": "https://linktr.ee/Factionsbattlegrounds",
         "icon": "link"
       },
       {
@@ -483,12 +467,11 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Factions: Battlegrounds",
         "image": "images/exhibitors/factions battlegrounds.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:contain; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/314337/factions-battlegrounds"
       }
     ],
@@ -517,18 +500,16 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Winterhaven Woods",
         "image": "featherstone-winterhaven-woods.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:contain; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/339302/winterhaven-woods"
       },
       {
         "title": "Open Ocean",
         "image": "featherstone-open-ocean.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/308354/open-ocean"
       }
     ],
@@ -539,6 +520,7 @@
     "image": "images/exhibitors/flying unicorns.png",
     "link": "/exhibitors/details/flying-unicorns/",
     "slug": "flying-unicorns",
+    "subtitle": "3D Terrain & Accessories",
     "description": "Flying Unicorns LLC supports the nerdly lifestyle one print at a time.",
     "websiteLabel": "Visit the Flying Unicorns website",
     "website": "https://flying-unicorns.com",
@@ -599,12 +581,11 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Dueling Horns",
         "image": "dueling horns.webp",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/438627/dueling-horns"
       }
     ],
@@ -648,12 +629,11 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Final Strike",
         "image": "looking-for-greatness-final-strike.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/365503/final-strike"
       }
     ],
@@ -664,6 +644,7 @@
     "image": "images/exhibitors/little panda art studio.jpg",
     "link": "/exhibitors/details/little-panda-art-studio/",
     "slug": "little-panda-art-studio",
+    "subtitle": "Card Art, Prints & Stickers",
     "description": "Little Panda Art Studio creates handcrafted trading card art, prints, and stickers for tabletop and fandom enthusiasts.",
     "websiteLabel": "Visit the Little Panda Art Studio website",
     "website": "https://littlepandaartstudio.square.site/",
@@ -709,24 +690,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Cryptid Creek: Build a Legend",
         "image": "mayhem-delight-cryptid-creek.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/469559/cryptid-creek-build-a-legend"
       },
       {
         "title": "Body Be Gone",
         "image": "mayhem-delight-body-be-gone.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/436956/body-be-gone"
       },
       {
         "title": "Cupcake Craving",
         "image": "mayhem-delight-cupcake-craving.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/455338/cupcake-craving"
       }
     ],
@@ -737,6 +715,7 @@
     "image": "images/exhibitors/melody hollow.png",
     "link": "/exhibitors/details/melody-hollow/",
     "slug": "melody-hollow",
+    "subtitle": "Dragon Art & Fantasy Gifts",
     "description": "Melody Hollow creates hand-drawn dragon art and cozy fantasy gifts, including original illustrations and handcrafted treasures.",
     "websiteLabel": "Visit the Melody Hollow website",
     "website": "https://www.instagram.com/colorskyeblueart",
@@ -759,6 +738,7 @@
     "image": "images/exhibitors/merlin pool creative.png",
     "link": "/exhibitors/details/merlin-pool-creative/",
     "slug": "merlin-pool-creative",
+    "subtitle": "Caps & Stems",
     "description": "Creator of Caps & Stems: Mushrooms of the World, the ultimate mushroom hunting board game.",
     "websiteLabel": "Visit the Merlin Pool Creative website",
     "website": "https://www.kickstarter.com/projects/merlinpoolcreative/caps-and-stems",
@@ -809,18 +789,16 @@
     ],
     "socialNote": "",
     "gamesTitle": "Featured Games",
-    "gamesIntro": "Click a game to visit its official website.",
+    "gamesIntro": "Select a game to visit its official website.",
     "games": [
       {
         "title": "Reef Rumble",
         "image": "mindwatts-reef-rumble.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://reefrumble.com/"
       },
       {
         "title": "Trigmate",
         "image": "mindwatts-trigmate.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://trigmate.com/"
       }
     ],
@@ -859,24 +837,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "River of Gold",
         "image": "office-dog-river-of-gold.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/399941/river-of-gold"
       },
       {
         "title": "Crafting the Cosmos",
         "image": "office-dog-crafting-the-cosmos.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/424785/crafting-the-cosmos"
       },
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring Trick-Taking Game",
         "image": "office-dog-fellowship.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/429293/the-lord-of-the-rings-the-fellowship-of-the-ring-t"
       }
     ],
@@ -905,12 +880,11 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Symptomatic",
         "image": "orca-island-symptomatic.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/417230/symptomatic"
       }
     ],
@@ -923,7 +897,7 @@
     "slug": "rakshasa-games",
     "description": "Rakshasa Games makes Witches' Quarrel, a two-player legacy deck-building game about learning magic.",
     "websiteLabel": "Visit the Rakshasa Games website",
-    "website": "http://witchesquarrel.com",
+    "website": "https://witchesquarrel.com",
     "youtube": "",
     "socials": [
       {
@@ -944,16 +918,15 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Witches' Quarrel: Small Beginnings",
         "image": "images/exhibitors/rakshasa games.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/334709/witches-quarrel-small-beginnings"
       }
     ],
-    "descriptionHtml": "<h3>Witches&rsquo; Quarrel<span class=\"hx:absolute hx:-mt-20\" id=\"witches-quarrel\"></span>\n    <a href=\"#witches-quarrel\" class=\"subheading-anchor\" aria-label=\"Permalink for this section\"></a></h3><p>A fast two-player legacy game about best friends learning magic by hurling spells at each other. Witches&rsquo; Quarrel is a quick legacy game for two players, where Yi-Feng and Nitya learn magic in 20-minute deck-building duels.</p>\n<p>Witches&rsquo; Quarrel comes in 36 sealed envelopes. The first game starts with just three envelopes and enough spells and instructions to begin playing. As players complete rituals, they open more envelopes, gently adding spells, complexity, and more of Yi-Feng and Nitya&rsquo;s tender story.</p>"
+    "descriptionHtml": "<h2>Witches&rsquo; Quarrel<span class=\"hx:absolute hx:-mt-20\" id=\"witches-quarrel\"></span>\n    <a href=\"#witches-quarrel\" class=\"subheading-anchor\" aria-label=\"Permalink to Witches&rsquo; Quarrel\"></a></h2><p>A fast two-player legacy game about best friends learning magic by hurling spells at each other. Witches&rsquo; Quarrel is a quick legacy game for two players, where Yi-Feng and Nitya learn magic in 20-minute deck-building duels.</p>\n<p>Witches&rsquo; Quarrel comes in 36 sealed envelopes. The first game starts with just three envelopes and enough spells and instructions to begin playing. As players complete rituals, they open more envelopes, gently adding spells, complexity, and more of Yi-Feng and Nitya&rsquo;s tender story.</p>"
   },
   {
     "title": "Sophisticated Cerberus Games",
@@ -993,24 +966,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "The Stifling Dark",
         "image": "sophisticated-cerberus-stifling-dark.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/346773/the-stifling-dark"
       },
       {
         "title": "The Stifling Dark: Nightfall",
         "image": "sophisticated-cerberus-nightfall.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgameexpansion/375222/the-stifling-dark-nightfall"
       },
       {
         "title": "Lemonade Wars",
         "image": "sophisticated-cerberus-lemonade-wars.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/463075/lemonade-wars"
       }
     ],
@@ -1059,12 +1029,11 @@
     ],
     "socialNote": "",
     "gamesTitle": "Featured Games",
-    "gamesIntro": "Click a game to visit Speedrobo Games.",
+    "gamesIntro": "Select a game to visit Speedrobo Games.",
     "games": [
       {
         "title": "NecroMansters",
         "image": "speedrobo-necromansters.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:contain; object-position:center;",
         "link": "https://speedrobogames.com/"
       }
     ],
@@ -1077,7 +1046,7 @@
     "slug": "spy-alley-partners",
     "description": "Spy Alley Partners makes Spy Alley, Spy Alley: Dice Game, and Spy Alley Junior, family-friendly deduction games.",
     "websiteLabel": "Visit the Spy Alley Partners website",
-    "website": "http://www.spyalley.com",
+    "website": "https://www.spyalley.com",
     "youtube": "",
     "socials": [
       {
@@ -1098,24 +1067,21 @@
     ],
     "socialNote": "",
     "gamesTitle": "Top Games",
-    "gamesIntro": "Click a game to visit its BoardGameGeek page.",
+    "gamesIntro": "Select a game to visit its BoardGameGeek page.",
     "games": [
       {
         "title": "Spy Alley",
         "image": "spy-alley.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/1986/spy-alley"
       },
       {
         "title": "Spy Alley: Dice Game",
         "image": "spy-alley-dice-game.png",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/146926/spy-alley-dice-game"
       },
       {
         "title": "Spy Alley Junior",
         "image": "spy-alley-junior.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://boardgamegeek.com/boardgame/93823/spy-alley-junior"
       }
     ],
@@ -1126,6 +1092,7 @@
     "image": "images/exhibitors/tabletop foundry.png",
     "link": "/exhibitors/details/tabletop-foundry/",
     "slug": "tabletop-foundry",
+    "subtitle": "Miniatures & Terrain",
     "description": "Tabletop Foundry makes resin miniatures, custom terrain, and campaign modules for tabletop role-playing games.",
     "websiteLabel": "Visit the Tabletop Foundry website",
     "website": "https://tabletopfoundrystore.etsy.com",
@@ -1170,7 +1137,6 @@
       {
         "title": "Test Your Connection",
         "image": "test-your-connection-game.jpg",
-        "imageStyle": "width:100%; aspect-ratio:1/1; object-fit:cover; object-position:center;",
         "link": "https://testyourconnection.com/"
       }
     ],

@@ -1,0 +1,67 @@
+name: New Exhibitor Submission
+description: Submit a confirmed TTGX exhibitor to be added to ttgexpo.com
+title: "[Exhibitor] "
+labels: ["exhibitor", "content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to add a confirmed exhibitor to the TTGX website. All URLs must use `https://`.
+  - type: input
+    id: title
+    attributes:
+      label: Exhibitor / Publisher Name
+      placeholder: "e.g., Office Dog Games"
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official Website (https://)
+      placeholder: "https://example.com"
+    validations:
+      required: true
+  - type: dropdown
+    id: sponsor
+    attributes:
+      label: Official Sponsor?
+      options:
+        - "No"
+        - "Yes"
+    validations:
+      required: true
+  - type: textarea
+    id: bio
+    attributes:
+      label: Exhibitor Description / Bio
+      description: 1–3 paragraphs describing the studio and what they are bringing to TTGX.
+    validations:
+      required: true
+  - type: input
+    id: youtube
+    attributes:
+      label: Featured YouTube Video ID (Optional)
+      description: 11-character YouTube video ID only (e.g., dQw4w9WgXcQ). Confirm closed captions are enabled.
+      placeholder: "11-character ID"
+  - type: textarea
+    id: socials
+    attributes:
+      label: Social Links (Optional)
+      description: One per line as `Platform: https://...` (no UTM tracking parameters).
+      placeholder: |
+        Instagram: https://www.instagram.com/...
+        Bluesky: https://bsky.app/profile/...
+  - type: textarea
+    id: games
+    attributes:
+      label: Featured Games (Up to 3, Optional)
+      description: List up to 3 game titles + BoardGameGeek or official HTTPS URLs.
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Asset & Permission Confirmation
+      options:
+        - label: Exhibitor is confirmed in Tabletop.Events
+          required: true
+        - label: High-res transparent logo (1000x1000 PNG or WebP) is attached or linked
+          required: true

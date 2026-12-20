@@ -16,14 +16,14 @@ Eligible TTGX badgeholders are automatically entered into every remaining monthl
 
 The earlier you buy your badge, the more monthly drawings you are entered into automatically:
 
-| Entry Period | Drawing Date | Prize | MSRP |
-| --- | --- | --- | --- |
-| October 2026 | November 1, 2026 | *Squirrel Away* | \$30 |
-| November 2026 | December 1, 2026 | *Final Strike* | \$50 |
-| **December 2026** | **January 1, 2027** | ***Sprocketforge*** | **\$70** |
-| January 2027 | February 1, 2027 | *Planet Unknown* | \$80 |
-| February 2027 | March 1, 2027 | *Lunar Rush* | \$85 |
-| March 2027 | April 1, 2027 | *Luthier* | \$130 |
+| Entry Period (Draw) | Prize | MSRP |
+| --- | --- | --- |
+| Oct 2026 (Nov 1) | *Squirrel Away* | \$30 |
+| Nov 2026 (Dec 1) | *Final Strike* | \$50 |
+| **Dec 2026 (Jan 1)** | ***Sprocketforge*** | **\$70** |
+| Jan 2027 (Feb 1) | *Planet Unknown* | \$80 |
+| Feb 2027 (Mar 1) | *Lunar Rush* | \$85 |
+| Mar 2027 (Apr 1) | *Luthier* | \$130 |
 
 ## Convention-Wide Drawing
 
@@ -44,6 +44,6 @@ On **April 16, 2027**, we will draw **27 winners** for board games totaling \$1,
 
 {{< badge-cta heading="Get a Badge to Enter" body="Every badgeholder is automatically entered into the 27 convention-wide prizes and all remaining monthly drawings. Save $10 on Deluxe and All-In badges through December 31." ctaText="Buy Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
-### Official Rules & Free Entry
+## Official Rules & Free Entry
 
 *No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). Prizes are picked up at TTGX (April 16-18, 2027) with complimentary pickup access. Enter without purchasing via the [free online entry form](https://click.ttgexpo.com/sweep) and review the [2026-2027 Sweepstakes Official Rules](/policies/sweepstakes/).*

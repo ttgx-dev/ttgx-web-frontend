@@ -1,9 +1,16 @@
 {{- $event := site.Data.event -}}
-{{- $heading := .Get "heading" | default "Stay in the Loop" -}}
-{{- $body := .Get "body" | default (printf "Not ready to buy a badge yet? Join %s local gamers getting exhibitor announcements, event registration alerts, and giveaway updates." $event.stats.newsletterSubscribers) -}}
+{{- $heading := .Get "heading" | default "Get the Schedule Drop First" -}}
+{{- $body := .Get "body" | default (printf "Join %s local gamers getting the February 17 event schedule announcement first, plus new exhibitor reveals and monthly board game giveaway alerts." $event.stats.newsletterSubscribers) -}}
 {{- $id := printf "ttgx-newsletter-%s" (anchorize $heading) -}}
 <section class="ttgx-newsletter" aria-labelledby="{{ $id }}">
   <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
-  <p>{{ $body }}</p>
-  <iframe title="{{ $heading }}" loading="lazy" src="{{ $event.links.newsletterEmbed }}" frameborder="0" scrolling="no" allowfullscreen></iframe>
+  <p class="ttgx-newsletter__body">{{ $body }}</p>
+  <iframe
+    title="{{ $heading }}"
+    loading="lazy"
+    src="{{ $event.links.newsletterEmbed }}"
+    sandbox="allow-forms allow-scripts allow-same-origin"
+    referrerpolicy="no-referrer"
+  ></iframe>
+  <p class="ttgx-newsletter__privacy">For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
 </section>

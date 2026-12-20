@@ -5,9 +5,14 @@
   {{- $sponsorSlugs = split . "," -}}
 {{- end -}}
 {{- $showCaptions := eq (.Get "captions") "true" -}}
+{{- $sponsorsOnly := eq (.Get "sponsorsOnly") "true" -}}
+{{- $excludeSponsors := eq (.Get "excludeSponsors") "true" -}}
+{{- $eagerCount := int (.Get "eagerCount" | default "0") -}}
 {{- $slugs := slice -}}
 {{- if eq (.Get "featured") "true" -}}
   {{- $slugs = $event.featuredExhibitors | default (slice) -}}
+{{- else if $sponsorsOnly -}}
+  {{- $slugs = $sponsorSlugs -}}
 {{- else -}}
   {{- with .Get "slugs" -}}
     {{- $slugs = split . "," -}}
@@ -23,14 +28,29 @@
     {{- end -}}
     {{- $exhibitors = $exhibitors | append (index $matches 0) -}}
   {{- end -}}
+{{- else if $excludeSponsors -}}
+  {{- $filtered := slice -}}
+  {{- range $exhibitors -}}
+    {{- if not (in $sponsorSlugs .slug) -}}
+      {{- $filtered = $filtered | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $exhibitors = $filtered -}}
 {{- end -}}
 {{- if not $exhibitors -}}
-  {{- errorf "exhibitor-mosaic shortcode requires a non-empty data/exhibitors.json file" -}}
+  {{- errorf "exhibitor-mosaic shortcode requires a non-empty exhibitor list" -}}
+{{- end -}}
+{{- $listLabel := cond $sponsorsOnly "Official sponsors" "Exhibitors" -}}
+{{- $mosaicClasses := "ttgx-exhibitor-mosaic" -}}
+{{- if $showCaptions -}}
+  {{- $mosaicClasses = printf "%s ttgx-exhibitor-mosaic--captioned" $mosaicClasses -}}
+{{- end -}}
+{{- if $sponsorsOnly -}}
+  {{- $mosaicClasses = printf "%s ttgx-exhibitor-mosaic--sponsors" $mosaicClasses -}}
 {{- end -}}
 
-<div class="ttgx-exhibitor-mosaic{{ if $showCaptions }} ttgx-exhibitor-mosaic--captioned{{ end }}" aria-label="Exhibitor logos">
-  {{- range $exhibitors -}}
-    {{- $exhibitor := . -}}
+<ul class="{{ $mosaicClasses }}" aria-label="{{ $listLabel }}">
+  {{- range $idx, $exhibitor := $exhibitors -}}
     {{- if or (not .title) (not .image) (not .link) -}}
       {{- errorf "each exhibitor must include title, image, and link" -}}
     {{- end -}}
@@ -40,30 +60,44 @@
     {{- end -}}
     {{- $processedImage := $image.Resize "480x q80 webp" | fingerprint -}}
     {{- $isSponsor := in $sponsorSlugs $exhibitor.slug -}}
-    {{- $ariaLabel := $exhibitor.title -}}
-    {{- if $isSponsor -}}
-      {{- $ariaLabel = printf "%s, Sponsor" $exhibitor.title -}}
-    {{- end -}}
-    {{- $topGame := "" -}}
-    {{- if and $exhibitor.games (gt (len $exhibitor.games) 0) -}}
+    {{- $topGame := $exhibitor.subtitle | default "" -}}
+    {{- if and (not $topGame) $exhibitor.games (gt (len $exhibitor.games) 0) -}}
       {{- $topGame = (index $exhibitor.games 0).title -}}
     {{- end -}}
-    <a class="ttgx-exhibitor-mosaic__tile" href="{{ $exhibitor.link }}" aria-label="{{ $ariaLabel }}">
-      <img src="{{ $processedImage.RelPermalink }}" alt="{{ $exhibitor.title }} logo" width="{{ $processedImage.Width }}" height="{{ $processedImage.Height }}" loading="lazy" decoding="async">
-      {{- if $isSponsor }}
-      <span class="ttgx-exhibitor-sponsor-badge">Sponsor</span>
-      {{- end }}
-      {{- if $showCaptions }}
-      <span class="ttgx-exhibitor-mosaic__caption">
-        <span class="ttgx-exhibitor-mosaic__name">{{ $exhibitor.title }}</span>
-        {{- with $topGame }}
-        <span class="ttgx-exhibitor-mosaic__game">{{ . }}</span>
+    {{- $loading := cond (lt $idx $eagerCount) "eager" "lazy" -}}
+    <li class="ttgx-exhibitor-mosaic__item">
+      <a
+        class="ttgx-exhibitor-mosaic__tile{{ if $isSponsor }} ttgx-exhibitor-mosaic__tile--sponsor{{ end }}"
+        href="{{ $exhibitor.link }}"
+        {{- if not $showCaptions }} aria-label="{{ $exhibitor.title }}{{ if $isSponsor }}, Official Sponsor{{ end }}"{{ end -}}
+      >
+        <span class="ttgx-exhibitor-mosaic__stage">
+          <img
+            src="{{ $processedImage.RelPermalink }}"
+            alt=""
+            width="{{ $processedImage.Width }}"
+            height="{{ $processedImage.Height }}"
+            loading="{{ $loading }}"
+            decoding="async"
+          >
+        </span>
+        {{- if $showCaptions }}
+        <span class="ttgx-exhibitor-mosaic__caption">
+          {{- if $isSponsor }}
+          <span class="ttgx-exhibitor-mosaic__sponsor-tag">Official Sponsor</span>
+          {{- end }}
+          <span class="ttgx-exhibitor-mosaic__name">{{ $exhibitor.title }}</span>
+          {{- with $topGame }}
+          <span class="ttgx-exhibitor-mosaic__game">{{ . }}</span>
+          {{- end }}
+        </span>
+        {{- else if $isSponsor }}
+        <span class="ttgx-exhibitor-mosaic__sponsor-tag">Sponsor</span>
         {{- end }}
-      </span>
-      {{- end }}
-    </a>
+      </a>
+    </li>
   {{- end -}}
-</div>
+</ul>
 {{- if eq (.Get "showAllButton") "true" }}
 <p class="ttgx-center-action"><a class="ttgx-button-primary" href="/exhibitors/">View All {{ len .Site.Data.exhibitors }}+ Exhibitors</a></p>
 {{- end -}}

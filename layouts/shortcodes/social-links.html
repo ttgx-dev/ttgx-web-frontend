@@ -1,0 +1,21 @@
+{{- $links := site.Data.event.links -}}
+{{- $items := slice
+  (dict "title" "Discord" "icon" "discord" "url" $links.discord)
+  (dict "title" "Bluesky" "icon" "bluesky" "url" $links.bluesky)
+  (dict "title" "Facebook" "icon" "facebook" "url" $links.facebook)
+  (dict "title" "Instagram" "icon" "instagram" "url" $links.instagram)
+  (dict "title" "X (Twitter)" "icon" "x-twitter" "url" $links.twitter)
+-}}
+<ul class="ttgx-social-bar not-prose" aria-label="TTGX social media links">
+  {{- range $item := $items }}
+    {{- with $item.url }}
+    <li>
+      <a class="ttgx-social-pill" href="{{ . }}" target="_blank" rel="noopener">
+        {{- partial "utils/icon.html" (dict "name" $item.icon "attributes" `height="18" width="18" aria-hidden="true" focusable="false"`) -}}
+        <span>{{ $item.title }}</span>
+        <span class="hx:sr-only"> (opens in a new tab)</span>
+      </a>
+    </li>
+    {{- end }}
+  {{- end }}
+</ul>

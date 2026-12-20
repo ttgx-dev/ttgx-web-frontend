@@ -1,0 +1,58 @@
+:root {
+  /* 1. Bridge Hextra's internal Tailwind primary ramp to TTGX Teal (#006283) */
+  --primary-hue: 195deg;
+  --primary-saturation: 100%;
+  --primary-lightness: 26%;
+
+  /* 2. Brand & Semantic Colors (Light Mode) */
+  --ttgx-brand-primary: #006283;
+  --ttgx-brand-primary-hover: #004b66;
+  --ttgx-brand-sky: #69b4d3;
+  --ttgx-brand-ink-on-primary: #ffffff;
+
+  --ttgx-accent-gold: #d59b16;
+  --ttgx-accent-gold-bg: #fff6dc;
+  --ttgx-accent-gold-border: #e8c86d;
+  --ttgx-accent-gold-ink: #6b4700;
+
+  --ttgx-status-success: #166534;
+  --ttgx-status-success-bg: #eef8f1;
+  --ttgx-status-success-border: #b9dfc4;
+
+  /* 3. Surfaces, Borders & Text */
+  --ttgx-bg-canvas: #eef3f6;
+  --ttgx-bg-surface: #ffffff;
+  --ttgx-bg-subtle: #f5f9fb;
+  --ttgx-bg-tint: #e6f3f8;
+  --ttgx-bg-logo-stage: #ffffff;
+
+  --ttgx-border-subtle: #d5e2e8;
+  --ttgx-border-strong: #9fc2d0;
+
+  --ttgx-text-primary: #102a36;
+  --ttgx-text-secondary: #3b525e;
+  --ttgx-text-muted: #4b5563;
+
+  /* 4. Typography */
+  --ttgx-font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --ttgx-font-body: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* 5. Unified Radius Scale */
+  --ttgx-radius-sm: 0.5rem;
+  --ttgx-radius-md: 0.75rem;
+  --ttgx-radius-lg: 1rem;
+  --ttgx-radius-pill: 9999px;
+
+  /* 6. Elevation & Focus */
+  --ttgx-shadow-sheet: 0 0 28px rgba(16, 42, 54, 0.08);
+  --ttgx-shadow-card: 0 2px 8px rgba(16, 42, 54, 0.06);
+  --ttgx-shadow-card-hover: 0 8px 20px rgba(0, 98, 131, 0.14);
+  --ttgx-shadow-featured: 0 6px 24px rgba(0, 98, 131, 0.18);
+  --ttgx-focus-ring: 0 0 0 3px rgba(105, 180, 211, 0.55);
+  --ttgx-focus-outline: 3px solid var(--ttgx-brand-primary);
+
+  /* 7. Layout Rhythm */
+  --ttgx-container-max: 72rem;
+  --ttgx-prose-max: 68ch;
+  --ttgx-space-section: clamp(2.5rem, 5vw, 4rem);
+}

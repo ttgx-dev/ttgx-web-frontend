@@ -1,0 +1,72 @@
+{{- $link := .link -}}
+{{- $title := .title -}}
+{{- $icon := .icon -}}
+{{- $subtitle := .subtitle -}}
+{{- $image := .image -}}
+{{- $hasAltKey := isset . "alt" -}}
+{{- $alt := cond $hasAltKey .alt "" -}}
+{{- $width := .width -}}
+{{- $height := .height -}}
+{{- $tag := .tag -}}
+{{- $tagColor := .tagColor | default .tagType | default "" -}}
+{{- $tagBorder := not (eq .tagBorder false) | default true -}}
+{{- $tagIcon := .tagIcon -}}
+
+{{- $external := or (hasPrefix $link "https://") (hasPrefix $link "http://") -}}
+{{- $href := cond (hasPrefix $link "/") ($link | relURL) $link -}}
+{{- $baseClass := "hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:transition-all hx:duration-200" -}}
+{{- $interactiveClass := cond (ne $link "") "hx:hover:border-gray-300 hx:hover:bg-slate-50 hx:hover:shadow-md" "hextra-card--static" -}}
+
+{{- if $link -}}
+<a
+  class="{{ $baseClass }} {{ $interactiveClass }}"
+  href="{{ $href }}"
+  {{- if $external }} target="_blank" rel="noopener"{{- end }}
+>
+{{- else -}}
+<div class="{{ $baseClass }} {{ $interactiveClass }}">
+{{- end -}}
+  {{- with $image -}}
+    <div class="ttgx-card-media">
+      <img
+        alt="{{ $alt }}"
+        class="hextra-card-image"
+        loading="lazy"
+        decoding="async"
+        src="{{ $image | safeURL }}"
+        {{- with $width }} width="{{ . }}"{{- end }}
+        {{- with $height }} height="{{ . }}"{{- end }}
+      />
+    </div>
+  {{- end -}}
+
+  {{- $hasSubtitle := and $subtitle (ne $subtitle "") -}}
+  {{- $padding := cond $hasSubtitle "hx:pt-4 hx:px-4" "hx:p-4" -}}
+
+  <div class="ttgx-card-body">
+    <span class="hextra-card-icon hx:flex hx:font-semibold hx:items-center hx:gap-2 {{ $padding }} hx:text-gray-700">
+      {{- with $icon }}{{ partial "utils/icon.html" (dict "name" $icon "attributes" `aria-hidden="true" focusable="false"`) -}}{{- end -}}
+      <span class="hextra-card-title">{{- $title -}}</span>
+      {{- if $external }}<span class="hx:sr-only"> (opens in a new tab)</span>{{- end -}}
+    </span>
+    {{- if $hasSubtitle -}}
+      <div class="hextra-card-subtitle hx:line-clamp-3 hx:text-sm hx:font-normal hx:text-gray-600 hx:px-4 hx:mb-4 hx:mt-2">{{- $subtitle | markdownify -}}</div>
+    {{- end -}}
+  </div>
+
+  {{- if $tag }}
+    {{- partial "shortcodes/badge.html" (dict
+      "content" $tag
+      "color" $tagColor
+      "class" "hextra-card-tag"
+      "border" $tagBorder
+      "icon" $tagIcon
+      )
+    -}}
+  {{- end -}}
+{{- if $link -}}
+</a>
+{{- else -}}
+</div>
+{{- end -}}
+{{- "" -}}

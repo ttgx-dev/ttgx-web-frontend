@@ -8,7 +8,7 @@ type: blog
 
 Volunteers help attendees and exhibitors, support organized play, and keep the convention running smoothly.
 
-{{< cards >}}
+{{< cards cols="1" >}}
   {{< card title="Apply To Volunteer" subtitle="Let us know you are interested in volunteering by filling out this short survey." icon="document-report" link="https://forms.gle/AZonfhGZXNVSALNs7" >}}
 {{< /cards >}}
 

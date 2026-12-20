@@ -80,8 +80,28 @@ links:
   hotel: https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT
   directions: https://maps.app.goo.gl/MMPdb53cTw2jywzT9
   newsletterEmbed: https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==
-  discord: https://discord.gg/uEZ8jdZC5v
+  discord: https://discord.gg/TGdS4Sff
   instagram: https://www.instagram.com/ttgexpo/
   facebook: https://www.facebook.com/ttgexpo/
   bluesky: https://bsky.app/profile/ttgexpo.bsky.social
   twitter: https://x.com/ttgexpo
+
+analytics:
+  allowedHosts: "ttgexpo.com,www.ttgexpo.com"
+  gtmId: "GTM-NXPDNVJ9"
+  metaPixelId: "1646341093493858"
+  # Set enableMetricool to false once H-06 confirms Metricool retirement
+  enableMetricool: true
+  metricoolHash: "a4819dfd430901a19998168d4484ef62"
+  regionLookupUrl: "https://api.country.is/"
+  correlatorUrl: "https://ttgx-conversion-correlator-3b22vat2gq-uc.a.run.app/api/conversion-context"
+  correlatorOptOutUrl: "https://ttgx-conversion-correlator-3b22vat2gq-uc.a.run.app/api/conversion-context/opt-out"
+  ttePrefix: "/conventions/twin-cities-tabletop-games-expo/"
+
+incidentBanner:
+  enabled: false
+  # severity: info | warning | critical
+  severity: "info"
+  message: ""
+  link: ""
+  linkText: ""

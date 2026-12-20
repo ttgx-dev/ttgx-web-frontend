@@ -26,15 +26,12 @@ faqs:
 
 {{< asset-image image="images/banner-wide.webp" alt="Board game boxes featured at Twin Cities Tabletop Games Expo in Minnesota" fetchpriority="high" >}}
 
-<div class="ttgx-hero-actions">
-  <a class="ttgx-button-primary ttgx-button-lg" href="/#badges">Buy Badges</a>
-  <a class="ttgx-button-secondary ttgx-button-lg" href="/events/">Explore Events</a>
-</div>
+{{< hero-actions >}}
 
 {{< cards cols="3" >}}
-  {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." link="/exhibitors/" >}}
-  {{< card title="Game Library" subtitle="Play over 2,000 board and card games all weekend, included with admission." link="/events/#game-library" >}}
-  {{< card title="Board Game Events" subtitle="Learn-to-Plays, tournaments, RPGs, and meetups." link="/events/" >}}
+  {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
+  {{< card title="Game Library" subtitle="Play over 2,000 board and card games all weekend, included with admission." icon="collection" link="/events/#game-library" >}}
+  {{< card title="Scheduled Events" subtitle="Learn-to-Plays, tournaments, RPGs, and meetups." icon="calendar" link="/events/" >}}
 {{< /cards >}}
 
 **Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 2,000+ game library, and a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators.
@@ -58,11 +55,7 @@ Interested in exhibiting or sponsoring? [Apply through Tabletop.Events](https://
 
 {{< badge-pricing >}}
 
-<section class="ttgx-perks" aria-label="Venue and family perks">
-  <div><a href="https://heritagecenter.mn" target="_blank" rel="noopener noreferrer"><strong>Free Parking</strong></a><span>At the Heritage Center</span></div>
-  <div><a href="/attendees/#accessibility-and-family-information"><strong>Kids 6 &amp; Under Free</strong></a><span>With a registered adult</span></div>
-  <div><a href="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" target="_blank" rel="noopener noreferrer"><strong>Connected Hotel</strong></a><span>Room block from $145/night</span></div>
-</section>
+{{< venue-perks >}}
 
 ## Organized by Local Gaming & Event Veterans
 

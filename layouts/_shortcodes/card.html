@@ -1,0 +1,49 @@
+{{- $link := .Get "link" -}}
+{{- $title := .Get "title" -}}
+{{- $icon := .Get "icon" -}}
+{{- $subtitle := .Get "subtitle" -}}
+{{- $image := .Get "image" -}}
+{{- /* Default image alt to empty string so card images don't duplicate the visible card title */ -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $width := 0 -}}
+{{- $height := 0 -}}
+{{- $tag := .Get "tag" -}}
+{{- $tagColor := .Get "tagColor" | default (.Get "tagType") | default "" -}}
+{{- $tagBorder := not (eq (.Get "tagBorder") false) | default true -}}
+{{- $tagIcon := .Get "tagIcon" | default "" -}}
+
+{{- $method := .Get "method" | default "Resize" | humanize -}}
+{{- $options := .Get "options" | default "800x webp q80" -}}
+{{- $process := .Get "process" | default (printf "%s %s" $method $options) -}}
+
+{{- if and $image (not (urls.Parse $image).Scheme) -}}
+  {{- with or (.Page.Resources.Get $image) (resources.Get $image) -}}
+    {{- if (not (eq .MediaType.SubType "svg")) -}}
+      {{- $processed := .Process $process -}}
+      {{- $width = $processed.Width -}}
+      {{- $height = $processed.Height -}}
+      {{- $image = $processed.RelPermalink -}}
+    {{- end -}}
+  {{- else -}}
+    {{- if hasPrefix $image "/" -}}
+      {{- $image = relURL (strings.TrimPrefix "/" $image) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- partial "shortcodes/card" (dict
+  "page"      .Page
+  "link"      $link
+  "title"     $title
+  "icon"      $icon
+  "subtitle"  $subtitle
+  "image"     $image
+  "alt"       $alt
+  "width"     $width
+  "height"    $height
+  "tag"       $tag
+  "tagType"   $tagColor
+  "tagBorder" $tagBorder
+  "tagIcon"   $tagIcon
+  )
+-}}
