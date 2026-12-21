@@ -243,10 +243,10 @@
   {{- range . -}}
     {{- $questions = $questions | append (dict
       "@type" "Question"
-      "name" .q
+      "name" (partial "utils/expand-tokens.html" .q)
       "acceptedAnswer" (dict
         "@type" "Answer"
-        "text" .a
+        "text" (partial "utils/expand-tokens.html" .a)
       )
     ) -}}
   {{- end -}}

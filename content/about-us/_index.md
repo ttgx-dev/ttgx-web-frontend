@@ -11,7 +11,7 @@ Email us at [contact@ttgexpo.com](mailto:contact@ttgexpo.com) or connect through
 
 ## Organizers
 
-TTGX is organized by Trove Expo Group, LLC. Founded by Jeremy Geenen, Thomas Hagen, and Trevor Kirchner to bring an exhibitor-focused tabletop and board game event to the Twin Cities. Our dragon mascot and convention merch artwork are hand-drawn by a local Minnesota artist.
+TTGX is organized by Trove Expo Group, LLC. Founded by Jeremy Geenen, Thomas Hagen, and Trevor Kirchner to bring an exhibitor-focused tabletop and board game event to the Twin Cities. Our dragon mascot and convention merch artwork are hand-drawn by local Minnesota artist [@cloverlily.art](https://www.instagram.com/cloverlily.art/).
 
 {{< organizer-grid >}}
 

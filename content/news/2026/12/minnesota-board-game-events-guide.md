@@ -13,7 +13,7 @@ faqs:
   - q: What are the major board game events in Minnesota in 2027?
     a: Major 2027 Minnesota board game events include Protospiel MN (January 22-24, Bloomington), Castle Con (January 29-31, Rochester), 2D Con Unplugged (February 5-7, Bloomington), Con of the North (February 12-14, Bloomington), Twin Cities Tabletop Games Expo / TTGX (April 16-18, Brooklyn Center), and 2D Con (August 20-22, Bloomington).
   - q: Which Twin Cities board game event focuses on publishers and buying new games?
-    a: Twin Cities Tabletop Games Expo (TTGX) on April 16-18, 2027 features a 13,000 sq ft exhibit hall with 27+ Minnesota and Midwest publishers and creators, plus a 2,000+ game library and scheduled events.
+    a: Twin Cities Tabletop Games Expo (TTGX) on April 16-18, 2027 features a 13,000 sq ft exhibit hall with {exhibitor_count} Minnesota and Midwest publishers and creators, plus a 2,000+ game library and scheduled events.
   - q: Are Minnesota board game conventions welcoming to beginners?
     a: Yes. Many Minnesota conventions include Learn-to-Play sessions where hosts teach rules from scratch, along with open-play libraries and demo booths for newcomers and solo players.
 ---
