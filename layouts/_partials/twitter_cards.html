@@ -1,0 +1,24 @@
+{{- $twTitle := .Params.seoTitle | default .Title | default .Site.Title -}}
+{{- $twDesc := partial "utils/page-description.html" . -}}
+{{- $twImage := "" -}}
+{{- with $.Params.images -}}
+  {{- $first := index . 0 -}}
+  {{- with $.Resources.GetMatch $first -}}
+    {{- $twImage = .Permalink -}}
+  {{- else -}}
+    {{- $twImage = (cond (hasPrefix $first "/") (relURL (strings.TrimPrefix "/" $first)) $first) | absURL -}}
+  {{- end -}}
+{{- else -}}
+  {{- with $.Site.Params.images -}}
+    {{- $first := index . 0 -}}
+    {{- $twImage = (cond (hasPrefix $first "/") (relURL (strings.TrimPrefix "/" $first)) $first) | absURL -}}
+  {{- end -}}
+{{- end -}}
+<meta name="twitter:card" content="{{ cond (ne $twImage "") "summary_large_image" "summary" }}" />
+{{- with $twImage }}
+<meta name="twitter:image" content="{{ . }}" />
+{{- end }}
+<meta name="twitter:title" content="{{ $twTitle }}" />
+{{- with $twDesc }}
+<meta name="twitter:description" content="{{ . }}" />
+{{- end }}

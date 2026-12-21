@@ -1,5 +1,5 @@
 {{- $ogTitle := .Params.seoTitle | default .Title | default .Site.Title -}}
-{{- $ogDesc := (.Description | default (cond .IsHome .Site.Params.description .Summary)) | plainify | htmlUnescape | strings.TrimSpace -}}
+{{- $ogDesc := partial "utils/page-description.html" . -}}
 {{- $ogType := cond (and .IsPage (eq .Section "news")) "article" "website" -}}
 <meta property="og:title" content="{{ $ogTitle }}" />
 {{- with $ogDesc }}

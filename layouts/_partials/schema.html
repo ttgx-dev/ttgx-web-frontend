@@ -120,7 +120,7 @@
 {{- end -}}
 
 {{- if or (eq .RelPermalink "/events/") (eq .RelPermalink "/attendees/") -}}
-  {{- $pageDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $pageDesc := partial "utils/page-description.html" . -}}
   {{- $webPage := dict
     "@type" "WebPage"
     "name" (.Params.seoTitle | default .Title)
@@ -133,7 +133,7 @@
 {{- end -}}
 
 {{- if eq .RelPermalink "/exhibitors/" -}}
-  {{- $pageDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $pageDesc := partial "utils/page-description.html" . -}}
   {{- $colPage := dict
     "@type" "CollectionPage"
     "name" (.Params.seoTitle | default .Title)
@@ -195,7 +195,7 @@
 
 {{- if and .IsPage (eq .Section "news") (not .Params.noindex) -}}
   {{- $iso8601 := "2006-01-02T15:04:05-07:00" -}}
-  {{- $articleDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $articleDesc := partial "utils/page-description.html" . -}}
   {{- $article := dict
     "@type" "Article"
     "headline" (.Params.seoTitle | default .Title)

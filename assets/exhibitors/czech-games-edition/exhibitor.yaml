@@ -1,0 +1,48 @@
+slug: "czech-games-edition"
+title: "Czech Games Edition"
+link: "/exhibitors/details/czech-games-edition/"
+image: "exhibitors/czech-games-edition/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Family & Kids"
+  - "Party & Casual"
+description: "Czech Games Edition (CGE) publishes Codenames, Lost Ruins of Arnak, SETI, and Galaxy Trucker, and distributes Heidelbär Games in North America."
+websiteLabel: "Visit the Czech Games Edition website"
+website: "https://czechgames.com"
+bio: |
+  Czech Games Edition is a group of game enthusiasts with a mission to bring our passion for board games to people around the world. We value laughter, depth, surprise, and ingenuity — and the titles we publish reflect this vision for delivering innovative and fun new gaming experiences to your tabletop.
+
+  Founded in 2007, Czech Games Edition (CGE) has published more than 50 games and expansions, including Codenames, Galaxy Trucker, The Lost Ruins of Arnak, SETI: Search for Extraterrestrial Intelligence and many more. Our games have been translated into over 40 different languages and are manufactured to our high standards in the Czech Republic.
+
+  We are the North American distributor for Heidelbär Games whose titles include Spicy, Fish & Katz, Mü & More, and Frank’s Zoo. We have also partnered with Warhorse Studios to present Kingdom Come: Deliverance - The Board Game in 2026.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/CzechGames"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/czech_games_edition/"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@CzechGamesEdition"
+    icon: "youtube"
+  - title: "Twitter/X"
+    link: "https://twitter.com/czechgames"
+    icon: "twitter"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/czechgames.com"
+    icon: "bluesky"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Codenames"
+    link: "https://boardgamegeek.com/boardgame/178900/codenames"
+    image: "exhibitors/czech-games-edition/cge-codenames.jpg"
+  - title: "Lost Ruins of Arnak"
+    link: "https://boardgamegeek.com/boardgame/312484/lost-ruins-of-arnak"
+    image: "exhibitors/czech-games-edition/cge-lost-ruins-of-arnak.jpg"
+  - title: "SETI: Search for Extraterrestrial Intelligence"
+    link: "https://boardgamegeek.com/boardgame/423151/seti-search-for-extraterrestrial-intelligence"
+    image: "exhibitors/czech-games-edition/cge-seti.jpg"

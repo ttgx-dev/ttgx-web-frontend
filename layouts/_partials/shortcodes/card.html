@@ -1,7 +1,7 @@
 {{- $link := .link -}}
 {{- $title := .title -}}
 {{- $icon := .icon -}}
-{{- $subtitle := .subtitle -}}
+{{- $subtitle := partial "utils/expand-tokens.html" .subtitle -}}
 {{- $image := .image -}}
 {{- $hasAltKey := isset . "alt" -}}
 {{- $alt := cond $hasAltKey .alt "" -}}

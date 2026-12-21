@@ -1,0 +1,13 @@
+{{- $desc := "" -}}
+{{- with .Description | plainify | htmlUnescape -}}
+  {{- $desc = . -}}
+{{- else -}}
+  {{- if .IsHome -}}
+    {{- with .Site.Params.description | plainify | htmlUnescape -}}
+      {{- $desc = . -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $desc = .Summary | plainify | htmlUnescape | chomp -}}
+  {{- end -}}
+{{- end -}}
+{{- partial "utils/expand-tokens.html" ($desc | strings.TrimSpace) -}}

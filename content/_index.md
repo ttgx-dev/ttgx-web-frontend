@@ -4,7 +4,7 @@ seoTitle: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 date: 2025-12-10T20:21:52-06:00
 draft: false
 toc: false
-description: Join us April 16–18, 2027 in Minneapolis Area (Brooklyn Center, MN) for board game events, 27+ exhibitors, a 2,000+ game library, and open play. Badges start at $22.38 (incl. TTE fee).
+description: Join us April 16–18, 2027 in Minneapolis Area (Brooklyn Center, MN) for board game events, {exhibitor_count} exhibitors, a 2,000+ game library, and open play. Badges start at $22.38 (incl. TTE fee).
 faqs:
   - q: Where and when is Twin Cities Tabletop Games Expo (TTGX)?
     a: TTGX takes place April 16–18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block at $145/night plus tax (zero resort fee) with free parking and complimentary made-to-order breakfast.
