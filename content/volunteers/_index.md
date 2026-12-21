@@ -14,7 +14,7 @@ Volunteers help attendees and exhibitors, support organized play, and keep the c
 
 ## Perks
 
-{{< callout icon="sparkles" >}}
+{{< callout icon="star" >}}
   Volunteers earn free badges to the event... and more!
 {{< /callout >}}
 

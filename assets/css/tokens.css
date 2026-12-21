@@ -1,4 +1,4 @@
-/* Self-hosted brand fonts (A-29 / H-14: Bungee headers + League Spartan subtitles + system body font; zero external font requests) */
+/* Self-hosted brand fonts (Bungee headers, League Spartan subtitles, system body font; no external font requests) */
 @font-face {
   font-family: "Bungee";
   font-style: normal;
@@ -50,7 +50,7 @@
   --ttgx-text-secondary: #3b525e;
   --ttgx-text-muted: #4b5563;
 
-  /* 4. Typography (H-14 approved) */
+  /* 4. Typography */
   --ttgx-font-display: "Bungee", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --ttgx-font-subtitle: "League Spartan", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --ttgx-font-body: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;

@@ -32,8 +32,8 @@ This policy applies to all TTGX Event Hosts, Game Masters (GMs), facilitators, a
 
 ### Early vs. Late Submission Deadlines (TTGX 2027)
 
-- **Early Submissions Close — January 22, 2027:** Approved events submitted on or before January 22 are **guaranteed inclusion in the February 17, 2027 schedule preview** and receive **priority table assignment** ahead of the main attendee signup rush.
-- **Late Submissions Close — March 19, 2027:** Events submitted after January 22 are scheduled on a **space-available basis** and will miss the initial February 17–26 signup rush.
+- **Early Submissions Close (January 22, 2027):** Approved events submitted on or before January 22 are **guaranteed inclusion in the February 17, 2027 schedule preview** and receive **priority table assignment** ahead of the main attendee signup rush.
+- **Late Submissions Close (March 19, 2027):** Events submitted after January 22 are scheduled on a **space-available basis** and will miss the initial February 17–26 signup rush.
 
 ### Event Accuracy, Age Ratings, and Safety Tools
 
@@ -88,11 +88,11 @@ TTGX offers badge refunds to Event Hosts who run at least **32 eligible player-h
 
 - **Eligibility:** All TTGX scheduled events are eligible, including late submissions. In-booth demos are not eligible unless scheduled as official events in Tabletop.Events.
 - **Earning Credit:** Credit is earned for events that are not canceled, are run as scheduled (or reasonably close with TTGX awareness), and are not subject to a confirmed host no-show report.
-- **Threshold (All-or-Nothing for Year 1):** One (1) badge refund is earned at **32 eligible player-hours** (strictly all-or-nothing at 32 player-hours for 2027—no partial prorated refunds below 32 player-hours).
+- **Threshold (All-or-Nothing for Year 1):** One (1) badge refund is earned at **32 eligible player-hours** (all-or-nothing at 32 player-hours for 2027, with no partial prorated refunds below 32 player-hours).
 - **Individual Cap:** Individual Event Hosts may earn up to **one (1) badge refund** per TTGX show year.
 - **Organizations & Groups:** Publishers, exhibitors, and Event Host groups may earn multiple badge refunds by pooling player-hours across submitted events (1 refund per 32 eligible player-hours). Organizations must designate the individuals receiving earned refunds; player-hours may not be double-counted.
 - **Refund Amount & 6% Fee Waived:** Each reward refunds the admission price paid for one (1) badge, **up to the cost of a 3-Day Base badge ($50.00) plus applicable taxes and Tabletop.Events fees**, with the standard 6% refund processing fee **waived**. Additional costs for upgraded badges (3-Day Deluxe or 3-Day All-In) or add-ons are not included.
-- **Automatic Verification & 30-Day Payout SLA:** Following the convention, TTGX automatically verifies completed player-hours and issues qualifying refunds within **30 days after the convention** to the original payment method whenever possible. TTGX may reach out if additional information is needed to allocate organizational rewards.
+- **Automatic Verification & 30-Day Refund Window:** Following the convention, TTGX automatically verifies completed player-hours and issues qualifying refunds within **30 days after the convention** to the original payment method whenever possible. TTGX may reach out if additional information is needed to allocate organizational rewards.
 - **Reward Limitations:** Each individual may receive no more than one (1) badge refund per TTGX show year regardless of whether earned individually or through an organization. Rewards cannot be exchanged for cash separate from an eligible badge purchase, transferred after issuance, or carried over to future TTGX events.
 
 ## 9. Player-Hour Calculation and Attendee No-Shows
@@ -113,4 +113,4 @@ Violations of this policy may result in warnings, removal of an event from the s
 | :--- | :--- | :--- |
 | 1.0 | July 13, 2026 | Initial version |
 | 1.1 | November 9, 2026 | Clarified badge purchase timing, refund process, and player-hour calculation |
-| 1.2 | December 20, 2026 | Published natively on `ttgexpo.com`; explicitly included taxes/fees + waived 6% fee on 32-player-hour refunds; documented Early vs. Late deadline benefits, best-effort Game Library holds, paid-materials disbursement, and age rating / safety tool guidance |
+| 1.2 | December 20, 2026 | Published on ttgexpo.com; explicitly included taxes/fees + waived 6% fee on 32-player-hour refunds; documented Early vs. Late deadline benefits, best-effort Game Library holds, paid-materials disbursement, and age rating / safety tool guidance |

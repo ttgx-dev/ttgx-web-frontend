@@ -104,7 +104,7 @@ body {
     margin: 0.75rem 0 1.75rem;
 }
 
-/* Hero headline — solid high-contrast brand ink (replaces fading gradient invisible in Forced Colors) */
+/* Hero headline: solid high-contrast brand ink (replaces fading gradient invisible in Forced Colors) */
 .ttgx-hero-headline {
     color: var(--ttgx-text-primary);
     font-size: clamp(2.125rem, 4.5vw, 3.25rem);
@@ -157,7 +157,7 @@ body {
     opacity: 1;
 }
 
-/* Accessible scrollable table wrapper (WCAG 1.3.1, 2.1.1 — restores native table semantics) */
+/* Accessible scrollable table wrapper (WCAG 1.3.1, 2.1.1; restores native table semantics) */
 .ttgx-table-wrap {
     margin: 1.5rem 0;
     overflow-x: auto;
@@ -194,7 +194,7 @@ body {
     border-bottom: 0;
 }
 
-/* Fast-toggle incident banner (A-33) */
+/* Fast-toggle incident banner */
 .ttgx-incident-banner {
     padding: 0.7rem 1rem;
     font-size: 0.92rem;
@@ -237,7 +237,7 @@ body {
     text-underline-offset: 0.18em;
 }
 
-/* Static read-only schedule fallback (A-33) */
+/* Static read-only schedule fallback */
 .ttgx-schedule {
     margin: 2rem 0;
 }
@@ -2115,7 +2115,7 @@ a.hextra-card .hextra-card-icon {
     color: var(--ttgx-brand-ink-on-primary);
 }
 
-/* Brand typography application (A-29 / H-14: Bungee headers, League Spartan subtitles) */
+/* Brand typography application (Bungee headers, League Spartan subtitles) */
 .ttgx-hero-headline,
 .ttgx-page-title,
 .ttgx-nav-wordmark {

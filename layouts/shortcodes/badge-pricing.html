@@ -12,7 +12,7 @@
     <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}" data-early-bird-label="{{ $event.earlyBird.deadlineLabel }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
   </div>
   <p class="ttgx-early-callout__summary">
-    Save {{ $event.earlyBird.savings }}+ through {{ $event.earlyBird.deadlineLabel }} on <strong>3-Day Deluxe</strong> ({{ $deluxe.earlyBirdPrice | default $deluxe.price }} vs. {{ $deluxe.regularPrice }}) and <strong>3-Day All-In</strong> ({{ $allIn.earlyBirdPrice | default $allIn.price }} vs. {{ $allIn.regularPrice }}), get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and unlock early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
+    Save {{ $event.earlyBird.savings }}+ through {{ $event.earlyBird.deadlineLabel }} on <strong>3-Day Deluxe</strong> ({{ $deluxe.earlyBirdPrice | default $deluxe.price }} vs. {{ $deluxe.regularPrice }}) and <strong>3-Day All-In</strong> ({{ $allIn.earlyBirdPrice | default $allIn.price }} vs. {{ $allIn.regularPrice }}), get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
   </p>
 </aside>
 {{- end }}
@@ -129,7 +129,7 @@
     </figure>
     {{- end }}
   </div>
-  <p class="ttgx-merch-strip__note">* Tentative merch designs shown. Included merch is picked up on-site at Registration during open convention hours through Sunday at 4:00 PM CT (on-site pickup only; no shipping).</p>
+  <p class="ttgx-merch-strip__note">* Tentative merch designs shown; original dragon mascot and merch artwork hand-drawn by a local Minnesota artist. Included merch is picked up on-site at Registration during open convention hours through Sunday at 4:00 PM CT (on-site pickup only; no shipping).</p>
 </section>
 {{- end }}
 

@@ -24,7 +24,7 @@ Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16–18, 2027**, 
 Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library powered by 2D Con** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
 
 {{< cards cols="3" >}}
-  {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 2,000+ library, and meet fellow gamers." icon="sparkles" link="/first-time-guide/" >}}
+  {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 2,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
   {{< card title="Accessibility & Inclusion" subtitle="Free Companion/PCA badges, seated ADA check-in, and venue details." icon="heart" link="/accessibility/" >}}
   {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
 {{< /cards >}}
@@ -45,7 +45,7 @@ Registration opens **2 hours early on Friday at 10:00 AM CT** so you can pick up
 
 Included convention merch (3-Day Base, Deluxe, and All-In) is picked up on-site at **Registration** during any open convention hours through **Sunday, April 18 at 4:00 PM CT** (on-site pickup only; no shipping). **3-Day All-In** is capped at **100 badges** for 2027 and includes early event signup (**February 19 at 7:00 PM CT**), priority badge pickup, and our Supporter appreciation event (details TBA).
 
-Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and allow unlimited re-entry; lost badges can be replaced once for \$25 or 50% of original price, whichever is lower. Badges are refundable (minus a 6% fee) or transferable through **April 15, 2027 at 11:59 PM CT**, with an Illness Exception if you fall sick before badge pickup—see our full [Refund & Transfer Policy](/policies/refund/).
+Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and allow unlimited re-entry; lost badges can be replaced once for \$25 or 50% of original price, whichever is lower. Badges are refundable (minus a 6% fee) or transferable through **April 15, 2027 at 11:59 PM CT**, with an Illness Exception if you fall sick before badge pickup. See our full [Refund & Transfer Policy](/policies/refund/).
 
 ## Getting There, Parking & Connected Hotel
 
@@ -64,13 +64,13 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 
-Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and we are planning **rotating food trucks in the parking lot** for evening dining. No on-site convention breakfast is served—Embassy Suites guests enjoy complimentary made-to-order breakfast, and coffee/bagel shops are 2–4 minutes away. Re-entry with your badge is always allowed.
+Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and we are planning **rotating food trucks in the parking lot** for evening dining. No on-site convention breakfast is served. Embassy Suites guests get free made-to-order breakfast, and coffee and bagel shops are 2–4 minutes away. Re-entry with your badge is always allowed.
 
 Refillable water bottles are welcome. General outside food is restricted by the venue; if you have diabetes, severe food allergies, medical dietary needs, or infant formula/food requirements, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time so we can coordinate clearly with Heritage Center staff.
 
 ### Nearby Restaurants, Coffee & Groceries
 
-*Spot-check individual restaurant hours during convention week.*
+*Restaurant hours can change, so double-check before heading over.*
 
 | Spot | Distance | Notes |
 | :--- | :--- | :--- |
@@ -90,7 +90,7 @@ Refillable water bottles are welcome. General outside food is restricted by the 
 
 ## Accessibility, Families & Service Animals
 
-TTGX provides free Companion/PCA badges, a free seated ADA badge pickup lane, 60"+ aisles, Metro Mobility front-door drop-off, a lactation room, and changing tables—read our full [Accessibility & Inclusion Guide](/accessibility/). ADA-recognized service animals are welcome, with an outdoor relief area on-site.
+TTGX provides free Companion/PCA badges, a free seated ADA badge pickup lane, 60"+ aisles, Metro Mobility front-door drop-off, a lactation room, and changing tables (see our full [Accessibility & Inclusion Guide](/accessibility/)). ADA-recognized service animals are welcome, with an outdoor relief area on-site.
 
 Children age 6 and under attend free with a registered adult; attendees under 18 must be accompanied by a parent or legal guardian at all times.
 
@@ -98,7 +98,7 @@ Children age 6 and under attend free with a registered adult; attendees under 18
 
 Photography, video, and audio recording take place during the convention. If you ask another attendee not to photograph you, they must comply; to request removal of a published TTGX photo, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with a link to the image.
 
-TTGX is an all-ages event. Weapons (including replicas/weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), and [Refund & Transfer Policy](/policies/refund/)—or browse [all policies](/policies/)—before attending.
+TTGX is an all-ages event. Weapons (including replicas/weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Please review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), and [Refund & Transfer Policy](/policies/refund/) (or browse [all policies](/policies/)) before attending.
 
 ## Frequently Asked Questions
 

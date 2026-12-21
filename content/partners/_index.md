@@ -6,7 +6,7 @@ toc: false
 type: blog
 ---
 
-Whether you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS), or organize a local board game club or peer convention, we'd love to partner with you for **TTGX 2027 (April 16–18, 2027)**.
+If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS), or help organize a local board game club or convention, we'd love to partner with you for **TTGX 2027 (April 16–18, 2027)**.
 
 ## Media & Content Creator Passes
 

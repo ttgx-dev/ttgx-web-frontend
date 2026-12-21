@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Automated Jan 1, 2027 Early Bird Cutover script (A-07 / H-01).
+Automated Jan 1, 2027 Early Bird cutover script.
 
 Transitions the site from `phase: early_bird` to `phase: regular_sales`:
   1. Updates `data/event.yaml`:

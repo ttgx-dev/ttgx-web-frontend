@@ -9,7 +9,6 @@
         {{ if .Title }}
         <div class="{{ if $isExhibitor }}ttgx-exhibitor-title-row{{ else }}hx:flex hx:flex-col hx:sm:flex-row hx:items-start hx:sm:items-center hx:sm:justify-between hx:gap-4 hx:mt-2{{ end }}">
           <h1 class="ttgx-page-title hx:mb-0">{{ .Title }}</h1>
-          {{ partial "components/page-context-menu" . }}
         </div>
         {{ end }}
         {{- if or .Date .Params.authors -}}

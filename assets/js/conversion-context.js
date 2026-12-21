@@ -265,7 +265,7 @@
     return true;
   }
 
-  // Option A (H-06): We defer Cloud Run POSTs exclusively to consenting outbound
+  // Defer Cloud Run POSTs exclusively to consenting outbound
   // Tabletop.Events checkout clicks, so opt-out simply clears in-memory identifiers.
   window.__ttgxPurgeCorrelation = function () {
     cachedGaClientId = undefined;

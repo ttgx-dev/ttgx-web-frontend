@@ -18,18 +18,18 @@ faqs:
     a: Yes. Many Minnesota conventions include Learn-to-Play sessions where hosts teach rules from scratch, along with open-play libraries and demo booths for newcomers and solo players.
 ---
 
-Minnesota and the Twin Cities host **board game events** throughout the year, from winter playtesting weekends and tabletop conventions to spring expos and local game store nights.
+Minnesota and the Twin Cities have board game events going on all year, from winter playtesting weekends and tabletop conventions to spring expos and weekly game store nights.
 
 ## 2027 Calendar Overview
 
 | Event, Dates & Location | Focus |
 | --- | --- |
-| **Protospiel MN** — Jan 22–24, 2027 · Bloomington, MN | Playtesting unpublished board game prototypes |
-| **Castle Con** — Jan 29–31, 2027 · Rochester, MN | Open library, RPGs, tournaments, and charity auction |
-| **2D Con Unplugged** — Feb 5–7, 2027 · Bloomington, MN | Tabletop-only open play, RPGs, TCGs, and miniatures |
-| **Con of the North** — Feb 12–14, 2027 · Bloomington, MN | Scheduled TTRPGs, board games, and miniatures |
-| **[Twin Cities Tabletop Games Expo (TTGX)](/)** — **Apr 16–18, 2027 · Brooklyn Center, MN** | **{{< exhibitor-count >}} exhibitors, 2,000+ game library, and scheduled events** |
-| **2D Con** — Aug 20–22, 2027 · Bloomington, MN | Video games, arcades, Indie Island, and tabletop room |
+| **Protospiel MN** (Jan 22–24, 2027, Bloomington, MN) | Playtesting unpublished board game prototypes |
+| **Castle Con** (Jan 29–31, 2027, Rochester, MN) | Open library, RPGs, tournaments, and charity auction |
+| **2D Con Unplugged** (Feb 5–7, 2027, Bloomington, MN) | Tabletop-only open play, RPGs, TCGs, and miniatures |
+| **Con of the North** (Feb 12–14, 2027, Bloomington, MN) | Scheduled TTRPGs, board games, and miniatures |
+| **[Twin Cities Tabletop Games Expo (TTGX)](/)** (**Apr 16–18, 2027, Brooklyn Center, MN**) | **{{< exhibitor-count >}} exhibitors, 2,000+ game library, and scheduled events** |
+| **2D Con** (Aug 20–22, 2027, Bloomington, MN) | Video games, arcades, Indie Island, and tabletop room |
 
 ## Protospiel MN (January 22-24, 2027, Bloomington, MN)
 [Protospiel MN](https://tabletop.events/conventions/protospiel-mn-2027) is a winter playtesting weekend at the DoubleTree by Hilton Minneapolis Airport where players sit down directly with local and visiting designers to test unpublished board game prototypes. Playtester badges start at \$20 for the whole weekend. Keep in mind there are no published games to play, only prototypes and giving feedback on them. Casual gamers are welcome as long as you know what you are getting into.
@@ -44,7 +44,7 @@ Presented by [Game Haven](https://www.mygamehaven.com/) at the Kahler Grand Hote
 [Con of the North](https://www.conofthenorth.org/) has been part of the Minnesota tabletop calendar for decades. Held each winter at the DoubleTree by Hilton Bloomington, it focuses on scheduled tabletop RPGs, board game sessions, and miniatures events.
 
 ## Twin Cities Tabletop Games Expo (April 16-18, 2027, Brooklyn Center, MN)
-[Twin Cities Tabletop Games Expo (TTGX)](/) runs **April 16-18, 2027** at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. TTGX features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} exhibitors](/exhibitors/), a **2,000+ game library** included with admission, and [scheduled board game events](/events/) including Learn-to-Plays, tournaments, and TTRPGs. Parking is free, kids 6 and under attend free, and badges start at \$20.
+[Twin Cities Tabletop Games Expo (TTGX)](/) runs **April 16-18, 2027** at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. TTGX features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} exhibitors](/exhibitors/), a **2,000+ game library** included with admission, and [scheduled board game events](/events/) including Learn-to-Plays, tournaments, and TTRPGs. Parking is free, kids 6 and under attend free, and 1-day badges start at \$22.38 (incl. TTE fee).
 
 ## 2D Con (August 20-22, 2027, Bloomington, MN)
 [2D Con](https://www.2dcon.net/) is Minnesota's largest all-around gaming convention, held at the DoubleTree by Hilton Bloomington (with a Day Zero preview night on August 19). Alongside video games, arcades, and its Indie Island showcase, 2D Con runs an active tabletop room and a large board game library.
@@ -57,10 +57,7 @@ Between conventions, local groups and shops run recurring board game events arou
 - **Local game stores:** Friendly local game stores across the metro and state host weekly open board game nights, learn-to-play demos, and tournaments.
 
 ## First-Time Tips
-- **Try a Learn-to-Play or demo booth:** You do not need to know the rules ahead of time. Hosts and publishers are glad to teach.
-- **Leave open time in your schedule:** Keep a few unscheduled blocks to browse booths or grab a game from the library.
-- **Pack for a long day:** Comfortable shoes and a refillable water bottle help.
-- **Connect ahead of time:** Join the [TTGX Discord](https://discord.gg/TGdS4Sff) to meet local gamers and find tables.
+If you haven't been to a Minnesota board game convention before, don't stress about knowing every rule ahead of time. Learn-to-Play events and publisher demo booths are built for teaching from scratch, and it's worth leaving a few open blocks in your schedule so you aren't sprinting between tables all weekend. Bring comfortable shoes and a refillable water bottle, and feel free to hop into the [TTGX Discord](https://discord.gg/TGdS4Sff) if you want to meet local gamers or find a table before April.
 
 ## Frequently Asked Questions
 

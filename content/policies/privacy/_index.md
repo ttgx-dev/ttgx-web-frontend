@@ -16,7 +16,7 @@ toc: false
 
 Twin Cities Tabletop Games Expo (**TTGX**) is operated by **Trove Expo Group, LLC**. This Privacy Policy describes how we collect, use, retain, and disclose personal information in connection with `ttgexpo.com`, our convention, badge registrations, applications, newsletters, sweepstakes, and communications.
 
-Certain services—including badge purchases, event registrations, exhibitor applications, newsletter subscriptions, and hotel bookings—are operated by third-party platforms whose own privacy policies also apply.
+Certain services, including badge purchases, event registrations, exhibitor applications, newsletter subscriptions, and hotel bookings, are operated by third-party platforms whose own privacy policies also apply.
 
 ## 2. Information We Collect
 
@@ -64,7 +64,7 @@ If you subscribe to our newsletter, you may unsubscribe at any time via the unsu
 
 ## 7. Data Retention and Security
 
-We retain convention registration, exhibitor, and financial records as reasonably needed to operate TTGX, resolve disputes, and comply with legal/tax obligations (such as Minnesota Form ST19 retention). Analytics correlation records are retained only for short attribution windows. We use administrative and technical safeguards—including HTTPS encryption, minimized scripts, and strict access controls—to protect personal information, though no online system is 100% secure.
+We retain convention registration, exhibitor, and financial records as reasonably needed to operate TTGX, resolve disputes, and comply with legal/tax obligations (such as Minnesota Form ST19 retention). Analytics correlation records are retained only for short attribution windows. We use administrative and technical safeguards, including HTTPS encryption, minimized scripts, and strict access controls, to protect personal information, though no online system is 100% secure.
 
 ## 8. Children's Privacy
 

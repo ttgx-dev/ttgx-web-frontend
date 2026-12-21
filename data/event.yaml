@@ -6,7 +6,7 @@ email: contact@ttgexpo.com
 organizersEmail: organizers@ttgexpo.com
 eventsEmail: events@ttgexpo.com
 
-# Lifecycle phase state machine (A-13):
+# Lifecycle phase state machine:
 # early_bird | regular_sales | schedule_preview | reg_early | reg_open | kbyg_week | live_onsite | post_con
 phase: early_bird
 
@@ -172,7 +172,7 @@ analytics:
   allowedHosts: "ttgexpo.com,www.ttgexpo.com"
   gtmId: "GTM-NXPDNVJ9"
   metaPixelId: "1646341093493858"
-  # Confirmed kept in H-06 (disclosed in /policies/privacy/)
+  # Disclosed in /policies/privacy/
   enableMetricool: true
   metricoolHash: "a4819dfd430901a19998168d4484ef62"
   regionLookupUrl: "https://api.country.is/"

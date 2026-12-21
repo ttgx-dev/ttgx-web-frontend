@@ -36,7 +36,7 @@ faqs:
 
 **Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 2,000+ game library powered by 2D Con, a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
-Minnesota and the Midwest have one of the deepest tabletop communities in the country. Whether you want to demo new releases directly from the people who made them, pull a classic off the library shelves, or jump into a Learn-to-Play or TTRPG session, there is a seat at the table for you.
+Minnesota and the Midwest are packed with great tabletop publishers, designers, and gaming groups. Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
 
 ## Featured Exhibitors & Sponsors
 

@@ -1,14 +1,14 @@
 ---
 title: Sponsor TTGX 2027
-seoTitle: Sponsor TTGX 2027 — Packages & À La Carte Options | Twin Cities Tabletop Games Expo
+seoTitle: Sponsor TTGX 2027 - Packages & À La Carte Options | Twin Cities Tabletop Games Expo
 description: Partner with Twin Cities Tabletop Games Expo (April 16–18, 2027) in Minneapolis Area, MN. Modular sponsorship packages ($1,000–$2,000), à la carte signage ($100–$1,500), and in-kind demo opportunities.
 toc: false
 type: blog
 ---
 
-Put your brand front and center with hundreds of engaged Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16–18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 2,000+ Game Library, and {{< exhibitor-count >}} confirmed exhibitors).
+Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16–18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 2,000+ Game Library, and {{< exhibitor-count >}} confirmed exhibitors).
 
-Join founding Year-1 Official Sponsors **Office Dog Games** and **Speedrobo Games**—every official sponsor receives prominent placement on our website, social and newsletter shoutouts, priority booth selection within their deposit group, and a post-event Sponsor Impact summary.
+Join founding Year-1 Official Sponsors **Office Dog Games** and **Speedrobo Games**. Every official sponsor receives prominent placement on our website, social and newsletter shoutouts, priority booth selection within their deposit group, and a post-event Sponsor Impact summary.
 
 ## Bundled Sponsorship Packages
 
@@ -19,7 +19,7 @@ Join founding Year-1 Official Sponsors **Office Dog Games** and **Speedrobo Game
 
 ## À La Carte Sponsorship Options
 
-*Sponsors provide print-ready artwork assets; TTGX coordinates production and placement.*
+*Sponsors provide print-ready artwork assets, and TTGX handles production and placement. In line with our [Exhibitor Rules](/policies/exhibitor-rules/), all sponsor artwork must be human-created with no generative AI art.*
 
 | Option | Price | Details & Availability |
 | :--- | :--- | :--- |
@@ -36,7 +36,7 @@ Have a new release launching in Spring/Summer 2027 or looking for a custom partn
 
 ## Reserve Your Sponsorship
 
-Ready to lock in a sponsorship or build a custom package? Email our organizer team directly at **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)**.
+Interested in sponsoring or putting together a custom package? Email our organizer team directly at **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)**.
 
 {{< cards cols="2" >}}
   {{< card title="Email organizers@ttgexpo.com" subtitle="Request availability, art specs, or a custom sponsorship package." icon="mail" link="mailto:organizers@ttgexpo.com?subject=TTGX%202027%20Sponsorship%20Inquiry" >}}

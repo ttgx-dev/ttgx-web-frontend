@@ -19,11 +19,11 @@ These Exhibitor Rules & Policies ("Policies") apply to all exhibitors, their sta
 
 ## 3. Booth Types and Standard Furnishings
 
-Booth sizes offered (subject to availability): `10'×10' Inline`, `10'×10' Corner`, `10'×20' Inline`, `10'×20' Endcap`, and `20'×20' Island`.
+Booth sizes offered (subject to availability): 10'×10' Inline, 10'×10' Corner, 10'×20' Inline, 10'×20' Endcap, and 20'×20' Island.
 
 Standard furnishings included per 100 sq. ft. of contracted exhibit space:
 
-- One (1) `8'×30"` table
+- One (1) 8'×30" table
 - Two (2) chairs
 - Pipe & drape between booths (as applicable)
 
@@ -95,7 +95,7 @@ Outside food and beverages are not permitted in the Exhibit Hall unless explicit
 
 ## 16. Taxes and Minnesota Form ST19
 
-Exhibitors are responsible for all applicable city, county, state, and federal taxes related to sales or promotional activity at TTGX. Under Minnesota law (`Minn. Stat. § 297A.87`), **every exhibitor must provide a completed Minnesota Operator Certificate of Compliance (Form ST19)** to TTGX prior to move-in. Please email your completed ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup forms will also be available at Friday check-in). Exhibitors who do not provide Form ST19 will not be permitted to set up.
+Exhibitors are responsible for all applicable city, county, state, and federal taxes related to sales or promotional activity at TTGX. Under Minnesota law (Minn. Stat. § 297A.87), **every exhibitor must provide a completed Minnesota Operator Certificate of Compliance (Form ST19)** to TTGX prior to move-in. Please email your completed ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup forms will also be available at Friday check-in). Exhibitors who do not provide Form ST19 will not be permitted to set up.
 
 ## 17. Indemnification and Limitation of Liability
 

@@ -1,57 +1,57 @@
-# Twin Cities Tabletop Games Expo (TTGX) — Website (`ttgexpo.com`)
+# Twin Cities Tabletop Games Expo (TTGX) Website (`ttgexpo.com`)
 
-Static marketing, exhibitor, and attendee website for **Twin Cities Tabletop Games Expo (TTGX)**, operated by **Trove Expo Group, LLC**.
+Website for **Twin Cities Tabletop Games Expo (TTGX)**, run by Trove Expo Group, LLC.
 
-Built with **Hugo Extended `0.152.2`** and the **Hextra** theme (Tailwind CSS v4), deployed automatically to GitHub Pages from `main`.
+Built with Hugo Extended `0.152.2` and the Hextra theme, deployed to GitHub Pages from `main`.
 
-## 5-Minute Local Setup
+## Local Setup
 
 ### Prerequisites
-- **Hugo Extended `0.152.2`** (`hugo version` must show `+extended`)
-- **Python 3.10+** (used for zero-dependency site validation — no `pip install` needed)
-- **Git** (with submodules initialized for `themes/hextra`)
+- Hugo Extended `0.152.2` (`hugo version` should show `+extended`)
+- Python 3.10+ (for `scripts/validate_site.py`, no extra packages needed)
+- Git (with submodules initialized for `themes/hextra`)
 
 ### Clone & Run Locally
 ```bash
-git clone --recurse-submodules https://github.com/trove-expo-group/ttgx-web-frontend.git
+git clone --recurse-submodules https://github.com/ttgx-dev/ttgx-web-frontend.git
 cd ttgx-web-frontend
 
-# Start live local dev server (analytics/tracking are automatically disabled off production)
+# Start local dev server (analytics stay disabled off production)
 hugo server -D
 ```
 
 ### Validate & Build Before Opening a PR
 ```bash
-# 1. Run zero-dependency schema, link, deadline & hygiene checks
+# Run data, link, deadline, and asset checks
 python3 scripts/validate_site.py
 
-# 2. Verify a clean zero-warning production build
+# Verify a clean production build
 hugo --panicOnWarning --gc --minify --environment production
 ```
 
-## Project Architecture
+## Project Layout
 
 | Path | Purpose |
 | :--- | :--- |
-| `hugo.yaml` | Site config, primary navigation menu, banner, and Goldmark safety settings (`unsafe: false`) |
-| `data/event.yaml` | Single source of truth for dates, venue, refund rules, Early Bird deadline, sponsors, analytics config, and fast-toggle `incidentBanner` |
-| `data/badges.json` | Badge tiers, pricing, benefits, merch mockups, and JSON-LD `schemaOffers` |
-| `data/exhibitors.json` | Exhibitor directory (bios, logos, websites, socials, games, YouTube IDs) |
-| `assets/css/tokens.css` | TTGX brand design tokens (`--ttgx-*` + Hextra `--primary-*` bridge) |
-| `assets/css/custom.css` | Component, layout, and accessibility styles |
-| `assets/js/` | Hugo-piped, minified, SRI-fingerprinted scripts (`consent.js`, `conversion-context.js`, `early-bird.js`, `youtube-facade.js`, `schedule-filter.js`) |
-| `layouts/` | Semantic HTML overrides, shortcodes, branded `404.html`, and accessibility/SEO partials |
-| `schemas/` | JSON schemas documenting `data/exhibitors.json` and `data/badges.json` |
-| `scripts/` | `validate_site.py`, `new_exhibitor.py`, and `optimize_images.py` |
+| `hugo.yaml` | Site config, primary nav menu, banner, and Goldmark renderer settings (`unsafe: false`) |
+| `data/event.yaml` | Dates, venue, refund rules, Early Bird deadline, sponsors, analytics config, and `incidentBanner` toggle |
+| `data/badges.json` | Badge tiers, pricing, benefits, merch images, and JSON-LD `schemaOffers` |
+| `assets/exhibitors/<slug>/` | Per-exhibitor YAML records, logos, and game images |
+| `assets/css/tokens.css` | Brand design tokens and self-hosted fonts |
+| `assets/css/custom.css` | Custom component, layout, and accessibility styles |
+| `assets/js/` | Hugo-piped scripts (`consent.js`, `conversion-context.js`, `early-bird.js`, `exhibitor-filter.js`, `youtube-facade.js`, `schedule-filter.js`) |
+| `layouts/` | Page templates, shortcodes, `404.html`, and SEO/schema partials |
+| `schemas/` | JSON schemas for `data/badges.json` and exhibitor records |
+| `scripts/` | `validate_site.py`, `new_exhibitor.py`, `optimize_images.py`, and `jan1_cutover.py` |
 
-## Emergency Operations
+## Operational Notes
 
-### Post a Live Incident / Outage Banner (~45s deploy)
-Edit `incidentBanner` in `data/event.yaml`, set `enabled: true`, `severity: "warning"` (or `"critical"`), and `message`, then merge to `main`. GitHub Actions deploys within ~45 seconds.
+### Live Alert / Outage Banner
+Edit `incidentBanner` in `data/event.yaml` (`enabled: true`, `severity: "warning"` or `"critical"`, plus `message`) and merge to `main`. GitHub Actions deploys automatically.
 
-### Publish Read-Only Event Schedule Fallback
+### Static Event Schedule Fallback
 Export the Tabletop.Events schedule into `data/schedule.json` (`{ "exportedAt": "...", "events": [...] }`) and include `{{< event-schedule >}}` on `/events/`.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for step-by-step non-developer playbooks (adding exhibitors, posting news, updating prices/dates, and optimizing images).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions on adding exhibitors, posting news updates, updating dates/prices, and optimizing images.

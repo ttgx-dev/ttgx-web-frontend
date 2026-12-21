@@ -29,7 +29,7 @@ All original website text, layouts, TTGX logos, and mascot artwork are owned by 
 
 ## 4. Third-Party Services and Links
 
-Our website links to and integrates third-party services—including **Tabletop.Events** (badge sales, event registration, and exhibitor applications), **Hilton / Embassy Suites** (hotel reservations), **Brevo** (newsletter signup), **BoardGameGeek**, **YouTube** (click-to-load video embeds), and social media platforms. We are not responsible for the content, availability, or privacy practices of third-party websites.
+Our website links to and integrates third-party services, including **Tabletop.Events** (badge sales, event registration, and exhibitor applications), **Hilton / Embassy Suites** (hotel reservations), **Brevo** (newsletter signup), **BoardGameGeek**, **YouTube** (click-to-load video embeds), and social media platforms. We are not responsible for the content, availability, or privacy practices of third-party websites.
 
 ## 5. Pricing, Schedule, and Event Accuracy
 

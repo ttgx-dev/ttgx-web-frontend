@@ -3,7 +3,7 @@ public/
 resources/
 .hugo_build.lock
 
-# Internal audits & planning reports
+# Local notes & planning
 audits/
 
 # OS

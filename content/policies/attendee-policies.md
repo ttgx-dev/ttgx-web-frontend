@@ -48,7 +48,7 @@ Re-entry is permitted with a valid TTGX badge, subject to venue capacity and saf
 
 ## 4. Refunds and Transfers
 
-For complete refund, illness exception, transfer, paid-event ticket, and merchandise refund rules—including the **April 15, 2027 at 11:59 PM CT** deadline—see our consolidated [Refund & Transfer Policy](/policies/refund/).
+For complete refund, illness exception, transfer, paid-event ticket, and merchandise refund rules (including the **April 15, 2027 at 11:59 PM CT** deadline), see our [Refund & Transfer Policy](/policies/refund/).
 
 ## 5. Photography, Recording, and Media Release
 

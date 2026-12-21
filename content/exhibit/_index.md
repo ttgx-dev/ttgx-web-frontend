@@ -1,12 +1,12 @@
 ---
 title: Exhibit at TTGX 2027
-seoTitle: Exhibit at TTGX 2027 — Booth Pricing, Specs & Load-In | Twin Cities Tabletop Games Expo
+seoTitle: Exhibit at TTGX 2027 - Booth Pricing, Specs & Load-In | Twin Cities Tabletop Games Expo
 description: Exhibit at Twin Cities Tabletop Games Expo (April 16–18, 2027) in Minneapolis Area (Brooklyn Center, MN). Transparent booth pricing ($250–$900), ground-level load-in, inclusions, and mandatory MN Form ST19 info.
 toc: false
 type: blog
 ---
 
-Put your board games, TTRPGs, and tabletop creations directly into the hands of Midwest gamers in our **13,000 sq ft Exhibit Hall** at the Heritage Center of Brooklyn Center (**April 16–18, 2027**)—alongside {{< exhibitor-count >}} confirmed publishers, indie designers, and creators.
+Get your board games, TTRPGs, and tabletop creations directly into the hands of Midwest gamers in our **13,000 sq ft Exhibit Hall** at the Heritage Center of Brooklyn Center (**April 16–18, 2027**), alongside {{< exhibitor-count >}} confirmed publishers, indie designers, and creators.
 
 {{< hextra/hero-button text="Apply to Exhibit on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
 
@@ -35,6 +35,6 @@ Every **100 sq ft** of contracted booth space includes **one 8'×30" table**, **
 
 ## Mandatory Minnesota Form ST19 & Exhibitor Rules
 
-Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** prior to move-in—email your PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup copies are also available at Friday check-in). TTGX prohibits generative AI artwork and counterfeit or bootleg merchandise in the Exhibit Hall.
+Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** prior to move-in. Please email your PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup copies are also available at Friday check-in). TTGX prohibits generative AI artwork and counterfeit or bootleg merchandise in the Exhibit Hall.
 
-Review our native [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accepted Exhibitor Ops Guide](/exhibitors/guide/), or printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing). Want extra visibility? Explore [2027 Sponsorship Packages](/sponsors/) or email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).
+Read our [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accepted Exhibitor Ops Guide](/exhibitors/guide/), or printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing). Want extra visibility? Check out our [2027 Sponsorship Packages](/sponsors/) or email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).
