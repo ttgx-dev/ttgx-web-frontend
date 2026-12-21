@@ -1,0 +1,32 @@
+slug: "test-your-connection"
+title: "Test Your Connection"
+link: "/exhibitors/details/test-your-connection/"
+image: "exhibitors/test-your-connection/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Party & Casual"
+description: "Test Your Connection is a fast, unpredictable party board game where teams guess each other's answers to see how well they really know one another."
+websiteLabel: "Visit the Test Your Connection website"
+website: "https://testyourconnection.com/"
+bio: |
+  Test Your Connection is a fast, fun, and unpredictable party game that brings friends, family, couples, and everyone in between closer together, one question at a time.
+
+  Players pair up, read prompts across categories like Trivia, Guess Your Partner, and Guess Anything, and secretly write down their answers before revealing them. Match answers to race down the board, navigate surprises, and spark those unforgettable “WAIT, YOU THOUGHT THAT?!” moments.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/testyourconnection"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/testyourconnection"
+    icon: "instagram"
+  - title: "TikTok"
+    link: "https://www.tiktok.com/@testyourconnection"
+    icon: "link"
+gamesTitle: "Featured Games"
+gamesIntro: "Click the game to visit its official website."
+games:
+  - title: "Test Your Connection"
+    link: "https://testyourconnection.com/"
+    image: "exhibitors/test-your-connection/test-your-connection-game.jpg"

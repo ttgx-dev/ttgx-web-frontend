@@ -1,0 +1,37 @@
+slug: "spy-alley-partners"
+title: "Spy Alley Partners L.L.P."
+link: "/exhibitors/details/spy-alley-partners/"
+image: "exhibitors/spy-alley-partners/logo.jpg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Family & Kids"
+  - "Party & Casual"
+description: "Spy Alley Partners makes Spy Alley, Spy Alley: Dice Game, and Spy Alley Junior, family-friendly deduction games."
+websiteLabel: "Visit the Spy Alley Partners website"
+website: "https://www.spyalley.com"
+bio: |
+  Spy Alley Partners publishes board and card games, including Spy Alley.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/spyalleypartners/"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/spyalleypartners/"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/channel/UCjWdoJKE_k3lRVNa0gVEw_g"
+    icon: "youtube"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Spy Alley"
+    link: "https://boardgamegeek.com/boardgame/1986/spy-alley"
+    image: "exhibitors/spy-alley-partners/spy-alley.jpg"
+  - title: "Spy Alley: Dice Game"
+    link: "https://boardgamegeek.com/boardgame/146926/spy-alley-dice-game"
+    image: "exhibitors/spy-alley-partners/spy-alley-dice-game.png"
+  - title: "Spy Alley Junior"
+    link: "https://boardgamegeek.com/boardgame/93823/spy-alley-junior"
+    image: "exhibitors/spy-alley-partners/spy-alley-junior.jpg"

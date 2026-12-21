@@ -5,14 +5,20 @@
   "required": ["one_day", "three_day_base", "three_day_deluxe", "three_day_all_in"],
   "additionalProperties": {
     "type": "object",
-    "required": ["name", "price", "priceNumeric", "benefits", "ctaText", "url", "schemaOffers"],
+    "required": ["name", "price", "priceNumeric", "regularPrice", "regularPriceNumeric", "benefits", "ctaText", "url", "schemaOffers"],
     "properties": {
       "name": { "type": "string", "minLength": 1 },
       "price": { "type": "string", "minLength": 1 },
       "priceNumeric": { "type": "number", "minimum": 0 },
+      "earlyBirdPrice": { "type": "string" },
+      "earlyBirdPriceNumeric": { "type": "number", "minimum": 0 },
+      "regularPrice": { "type": "string", "minLength": 1 },
+      "regularPriceNumeric": { "type": "number", "minimum": 0 },
       "originalPrice": { "type": "string" },
       "priceSubtext": { "type": "string" },
       "priceLabel": { "type": "string" },
+      "feeBreakdown": { "type": "string" },
+      "regularFeeBreakdown": { "type": "string" },
       "featured": { "type": "boolean" },
       "featuredTag": { "type": "string" },
       "featuredTagStyle": { "type": "string" },
@@ -31,7 +37,8 @@
           "properties": {
             "image": { "type": "string", "minLength": 1 },
             "alt": { "type": "string", "minLength": 1 },
-            "label": { "type": "string", "minLength": 1 }
+            "label": { "type": "string", "minLength": 1 },
+            "tier": { "type": "string" }
           }
         }
       },

@@ -1,1 +1,2 @@
-{{- printf "%d+" (len site.Data.exhibitors) -}}
+{{- $all := partial "exhibitors/all.html" . -}}
+{{- printf "%d+" (len $all) -}}

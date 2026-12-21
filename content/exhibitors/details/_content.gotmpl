@@ -1,0 +1,42 @@
+{{- range resources.Match "exhibitors/*/exhibitor.yaml" -}}
+  {{- $ex := . | transform.Unmarshal -}}
+  {{- $slug := $ex.slug -}}
+  {{- if not $slug -}}
+    {{- errorf "Exhibitor YAML %q is missing required 'slug' field" .Name -}}
+  {{- end -}}
+
+  {{- /* Build enriched SEO title featuring top games when available (A-28) */ -}}
+  {{- $seoTitle := printf "%s — TTGX 2027 Exhibitor | Twin Cities Tabletop Games Expo" $ex.title -}}
+  {{- with $ex.games -}}
+    {{- $gameNames := slice -}}
+    {{- range first 2 . -}}
+      {{- $gameNames = $gameNames | append .title -}}
+    {{- end -}}
+    {{- if gt (len $gameNames) 0 -}}
+      {{- $candidate := printf "%s (%s) — TTGX 2027" $ex.title (delimit $gameNames ", ") -}}
+      {{- if le (len $candidate) 68 -}}
+        {{- $seoTitle = $candidate -}}
+      {{- else -}}
+        {{- $seoTitle = printf "%s (%s) — TTGX 2027" $ex.title (index $gameNames 0) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $page := dict
+    "kind" "page"
+    "path" $slug
+    "title" $ex.title
+    "type" "exhibitors"
+    "content" (dict
+      "mediaType" "text/markdown"
+      "value" ($ex.bio | default $ex.description)
+    )
+    "params" (dict
+      "exhibitor" $ex
+      "description" $ex.description
+      "seoTitle" $seoTitle
+      "toc" false
+    )
+  -}}
+  {{- $.AddPage $page -}}
+{{- end -}}

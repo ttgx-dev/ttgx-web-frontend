@@ -3,8 +3,13 @@
    ========================================================================== */
 
 html {
-    scroll-padding-top: 5.5rem;
-    scroll-padding-bottom: 10rem;
+    scroll-padding-top: 5rem;
+    scroll-padding-bottom: 6rem;
+}
+
+.content :is(h1, h2, h3, h4, h5, h6),
+:is(h1, h2, h3, h4, h5, h6)[id] {
+    scroll-margin-top: 0 !important;
 }
 
 body {
@@ -752,52 +757,61 @@ a.hextra-card .hextra-card-icon {
     margin: 1.25rem 0;
 }
 
+@media (min-width: 960px) {
+    .ttgx-pricing-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
 .ttgx-price-card {
     background: var(--ttgx-bg-surface);
     border: 1px solid var(--ttgx-border-subtle);
     border-radius: var(--ttgx-radius-md);
+    box-shadow: var(--ttgx-shadow-card);
     display: flex;
     flex: 1;
     flex-direction: column;
-    padding: 1.25rem;
+    padding: 1.15rem;
+    position: relative;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
 }
 
-.ttgx-price-card-link {
-    color: inherit;
-    display: flex;
-    text-decoration: none;
-}
-
-.ttgx-price-card-link:hover .ttgx-price-card {
+.ttgx-price-card:hover {
     border-color: var(--ttgx-brand-primary);
+    box-shadow: var(--ttgx-shadow-card-hover);
 }
 
-.ttgx-price-card-link:focus-visible {
-    border-radius: var(--ttgx-radius-md);
+.ttgx-price-card:focus-within {
+    border-color: var(--ttgx-brand-primary);
 }
 
 .ttgx-price-card__header {
     align-items: center;
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
     justify-content: space-between;
 }
 
 .ttgx-price-card h3 {
+    font-size: 1.08rem;
+    line-height: 1.2;
     margin: 0;
+    white-space: nowrap;
 }
 
 .ttgx-featured-tag {
     background: var(--ttgx-accent-gold-bg);
     border: 1px solid var(--ttgx-accent-gold-border);
-    border-radius: var(--ttgx-radius-pill);
+    border-radius: 0.375rem;
     color: var(--ttgx-accent-gold-ink);
-    font-size: 0.72rem;
+    font-size: 0.66rem;
     font-weight: 800;
     letter-spacing: 0.03em;
-    padding: 0.25rem 0.65rem;
+    line-height: 1.1;
+    padding: 0.2rem 0.48rem;
     text-transform: uppercase;
+    white-space: nowrap;
 }
 
 .ttgx-featured-tag--subtle {
@@ -806,50 +820,119 @@ a.hextra-card .hextra-card-icon {
     color: var(--ttgx-brand-primary);
 }
 
+.ttgx-price-block {
+    margin: 0.55rem 0 0.5rem;
+}
+
+.ttgx-price {
+    align-items: baseline;
+    color: var(--ttgx-brand-primary);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.08;
+    margin: 0 0 0.3rem;
+}
+
+.ttgx-price__current {
+    display: inline-flex;
+    align-items: baseline;
+    font-family: var(--ttgx-font-subtitle);
+    font-weight: 800;
+}
+
+.ttgx-price__prefix {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.92rem;
+    font-weight: 700;
+    margin-right: 0.25rem;
+}
+
+.ttgx-price__dollars {
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+}
+
+.ttgx-price__cents {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-left: 0.02em;
+    position: relative;
+    top: -0.58em;
+}
+
+.ttgx-price__was {
+    color: var(--ttgx-text-muted);
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.ttgx-price__was del {
+    color: var(--ttgx-text-muted);
+    font-size: inherit;
+    margin-right: 0;
+}
+
 .ttgx-price-subtext {
     align-self: flex-start;
     background: var(--ttgx-bg-subtle);
     border: 1px solid var(--ttgx-border-subtle);
-    border-radius: var(--ttgx-radius-pill);
+    border-radius: 0.375rem;
     color: var(--ttgx-text-secondary);
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    margin: 0 0 0.5rem;
-    padding: 0.25rem 0.65rem;
+    line-height: 1.2;
+    margin: 0 0 0.7rem;
+    padding: 0.22rem 0.5rem;
+    white-space: nowrap;
+}
+
+.ttgx-price-breakdown {
+    color: var(--ttgx-text-muted);
+    font-size: 0.74rem;
+    line-height: 1.35;
+    margin: 0;
 }
 
 .ttgx-badge-benefits {
+    border-top: 1px solid var(--ttgx-border-subtle);
+    font-size: 0.88rem;
+    line-height: 1.4;
     list-style: none;
-    margin: 0;
-    padding: 0;
+    margin: 0.25rem 0 0;
+    padding: 0.75rem 0 0;
+}
+
+.ttgx-badge-benefits li {
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+.ttgx-badge-benefits li::before {
+    color: var(--ttgx-brand-primary);
+    content: "✓";
+    font-weight: 800;
+    left: 0;
+    position: absolute;
 }
 
 .ttgx-badge-benefits li + li {
-    margin-top: 0.5rem;
-}
-
-.ttgx-price {
-    color: var(--ttgx-brand-primary);
-    font-size: 1.8rem;
-    font-weight: 800;
-    font-variant-numeric: tabular-nums;
-    margin: 0.5rem 0;
-}
-
-.ttgx-price del {
-    color: var(--ttgx-text-muted);
+    margin-top: 0.45rem;
 }
 
 .ttgx-price-label {
     align-self: flex-start;
     background: var(--ttgx-accent-gold-bg);
     border: 1px solid var(--ttgx-accent-gold-border);
-    border-radius: var(--ttgx-radius-pill);
+    border-radius: 0.375rem;
     color: var(--ttgx-accent-gold-ink);
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 700;
-    margin: 0 0 0.5rem;
-    padding: 0.25rem 0.65rem;
+    line-height: 1.2;
+    margin: 0 0 0.7rem;
+    padding: 0.22rem 0.5rem;
+    white-space: nowrap;
 }
 
 .ttgx-price-card--featured {
@@ -859,23 +942,126 @@ a.hextra-card .hextra-card-icon {
 
 .ttgx-price-card__action {
     margin-top: auto;
-    padding-top: 1.25rem;
+    padding-top: 1.1rem;
 }
 
 .ttgx-price-card__button {
     background: var(--ttgx-brand-primary);
     border-radius: var(--ttgx-radius-sm);
-    color: var(--ttgx-brand-ink-on-primary);
+    color: var(--ttgx-brand-ink-on-primary) !important;
     display: block;
-    font-size: 0.95rem;
+    font-size: 0.92rem;
     font-weight: 700;
-    padding: 0.7rem 1rem;
+    padding: 0.7rem 0.85rem;
     text-align: center;
+    text-decoration: none !important;
     transition: background-color 150ms ease;
 }
 
-.ttgx-price-card-link:hover .ttgx-price-card__button {
+.ttgx-price-card__button:hover,
+.ttgx-price-card:hover .ttgx-price-card__button {
     background: var(--ttgx-brand-primary-hover);
+}
+
+.ttgx-stretched-link::after {
+    content: "";
+    inset: 0;
+    position: absolute;
+    z-index: 1;
+}
+
+/* Shared horizontal Included Convention Merch strip */
+.ttgx-merch-strip {
+    background: var(--ttgx-bg-subtle);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-md);
+    margin: 1.25rem 0;
+    padding: 1.15rem 1.25rem;
+}
+
+.ttgx-merch-strip__header {
+    margin-bottom: 0.9rem;
+}
+
+.ttgx-merch-strip__header h3 {
+    font-size: 1.08rem;
+    margin: 0 0 0.2rem;
+}
+
+.ttgx-merch-strip__header p {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.ttgx-merch-strip__grid {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+    .ttgx-merch-strip__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .ttgx-merch-strip__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.ttgx-merch-strip__item {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0.65rem;
+    text-align: center;
+}
+
+.ttgx-merch-strip__item img {
+    aspect-ratio: 1;
+    display: block;
+    max-width: 6.5rem;
+    object-fit: contain;
+    width: 100%;
+}
+
+.ttgx-merch-strip__item figcaption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.45rem;
+}
+
+.ttgx-merch-strip__label {
+    color: var(--ttgx-text-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.ttgx-merch-strip__tier {
+    background: var(--ttgx-bg-tint);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-pill);
+    color: var(--ttgx-brand-primary);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.14rem 0.48rem;
+}
+
+.ttgx-merch-strip__note {
+    color: var(--ttgx-text-muted);
+    font-size: 0.82rem;
+    line-height: 1.45;
+    margin: 0.85rem 0 0;
 }
 
 .ttgx-guarantee {
@@ -1260,21 +1446,39 @@ a.hextra-card .hextra-card-icon {
     justify-content: flex-start;
 }
 
+/* Keep exhibitor game cards uniform 3-col width even when an exhibitor has only 1 or 2 games */
+.hextra-cards.ttgx-game-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+@media (max-width: 820px) {
+    .hextra-cards.ttgx-game-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 520px) {
+    .hextra-cards.ttgx-game-cards {
+        grid-template-columns: 1fr !important;
+    }
+}
+
 .ttgx-game-cards .ttgx-card-media {
     align-items: center;
-    aspect-ratio: 4 / 3;
     background: var(--ttgx-bg-subtle);
     border-bottom: 1px solid var(--ttgx-border-subtle);
     display: flex;
+    height: 230px;
     justify-content: center;
+    overflow: hidden;
     padding: 0.85rem;
     width: 100%;
 }
 
 .ttgx-game-cards .hextra-card-image {
-    border-radius: var(--ttgx-radius-md);
+    border-radius: var(--ttgx-radius-sm);
     box-shadow: 0 3px 10px rgba(16, 42, 54, 0.14);
-    height: auto !important;
+    height: 100% !important;
     max-height: 100%;
     max-width: 100%;
     object-fit: contain !important;
@@ -1513,8 +1717,11 @@ a.hextra-card .hextra-card-icon {
     padding: 0.25rem 0.7rem;
 }
 
-.ttgx-early-callout ul {
-    margin-bottom: 0;
+.ttgx-early-callout ul,
+.ttgx-early-callout__summary {
+    margin: 0.35rem 0 0;
+    font-size: 0.94rem;
+    line-height: 1.5;
 }
 
 /* Footer */
@@ -1836,6 +2043,119 @@ a.hextra-card .hextra-card-icon {
         text-align: center;
         width: 100%;
     }
+}
+
+.ttgx-exhibitor-filter {
+    margin: 0.75rem 0 1rem;
+}
+
+.ttgx-exhibitor-filter__bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+}
+
+.ttgx-exhibitor-filter__btn {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-pill);
+    color: var(--ttgx-text-primary);
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 700;
+    min-height: 2.5rem;
+    padding: 0.45rem 0.9rem;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.ttgx-exhibitor-filter__btn:hover {
+    background: var(--ttgx-bg-tint);
+    border-color: var(--ttgx-brand-primary);
+    color: var(--ttgx-brand-primary);
+}
+
+.ttgx-exhibitor-filter__btn.is-active {
+    background: var(--ttgx-brand-primary);
+    border-color: var(--ttgx-brand-primary);
+    color: var(--ttgx-brand-ink-on-primary);
+}
+
+.ttgx-exhibitor-filter__status {
+    color: var(--ttgx-text-muted);
+    font-size: 0.85rem;
+    margin: 0.55rem 0 0;
+    min-height: 1.25rem;
+}
+
+.ttgx-exhibitor-cats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    justify-content: center;
+    list-style: none;
+    margin: 0.5rem 0 0.75rem;
+    padding: 0;
+}
+
+.ttgx-exhibitor-cats a {
+    background: var(--ttgx-bg-tint);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-pill);
+    color: var(--ttgx-brand-primary);
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.25rem 0.7rem;
+    text-decoration: none;
+}
+
+.ttgx-exhibitor-cats a:hover {
+    background: var(--ttgx-brand-primary);
+    border-color: var(--ttgx-brand-primary);
+    color: var(--ttgx-brand-ink-on-primary);
+}
+
+/* Brand typography application (A-29 / H-14: Bungee headers, League Spartan subtitles) */
+.ttgx-hero-headline,
+.ttgx-page-title,
+.ttgx-nav-wordmark {
+    font-family: var(--ttgx-font-display);
+    letter-spacing: 0.015em;
+}
+
+.ttgx-hero-headline {
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.ttgx-page-title {
+    font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.ttgx-nav-wordmark {
+    font-weight: 400;
+}
+
+.ttgx-page-sheet h2,
+.ttgx-page-sheet h3,
+.ttgx-footer__heading,
+.ttgx-hero-subtitle {
+    font-family: var(--ttgx-font-subtitle);
+    letter-spacing: -0.005em;
+}
+
+.ttgx-page-sheet h2 {
+    font-weight: 700;
+}
+
+.ttgx-page-sheet h3 {
+    font-weight: 700;
+}
+
+.hextra-nav-menu-items {
+    min-width: 11.5rem;
 }
 
 @media (max-width: 32rem) {

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trove Expo Group LLC//TTGX 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttgx-2027-general-reg@ttgexpo.com
+DTSTAMP:20261220T000000Z
+DTSTART:20270227T010000Z
+DTEND:20270227T020000Z
+SUMMARY:TTGX 2027 General Event Registration Opens (7:00 PM CT)
+DESCRIPTION:General event registration opens for all TTGX 2027 badgeholders on Tabletop.Events! https://ttgexpo.com/events/
+URL:https://ttgexpo.com/events/
+LOCATION:https://tabletop.events/conventions/twin-cities-tabletop-games-expo
+END:VEVENT
+END:VCALENDAR

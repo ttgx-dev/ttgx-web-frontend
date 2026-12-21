@@ -1,11 +1,9 @@
 (function () {
   const cfg = window.__ttgxAnalyticsConfig || {};
   const endpoint = cfg.correlatorUrl || "https://ttgx-conversion-correlator-3b22vat2gq-uc.a.run.app/api/conversion-context";
-  const optOutEndpoint = cfg.correlatorOptOutUrl || "";
   const ttePrefix = cfg.ttePrefix || "/conventions/twin-cities-tabletop-games-expo/";
   const clientIdPattern = /^\d+\.\d+$/;
   const measurementIdPattern = /^G-[A-Z0-9]+$/;
-  const captureStorageKey = "ttgx-conversion-context-captured";
   const navigationWaitMs = 300;
   const gaPollTimeoutMs = 3000;
   const gaValueTimeoutMs = 1500;
@@ -267,61 +265,25 @@
     return true;
   }
 
-  // Graceful frontend opt-out purge hook invoked by consent.js stopAnalytics()
+  // Option A (H-06): We defer Cloud Run POSTs exclusively to consenting outbound
+  // Tabletop.Events checkout clicks, so opt-out simply clears in-memory identifiers.
   window.__ttgxPurgeCorrelation = function () {
-    const ids = lastSentIdentifiers || {
-      ga_client_id: cachedGaClientId || getGa4ClientIdFromCookie(),
-      fbp: readCookie("_fbp"),
-      fbc: readCookie("_fbc"),
-    };
     cachedGaClientId = undefined;
     cachedGaSessionId = undefined;
     lastSentIdentifiers = null;
-
-    if (!optOutEndpoint || (!ids.ga_client_id && !ids.fbp && !ids.fbc)) return;
-    void fetchWithTimeout(optOutEndpoint, {
-      method: "POST",
-      mode: "cors",
-      keepalive: true,
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(ids),
-    }).catch(function () {
-      // Backend purge endpoint finalized in H-06; fail gracefully on frontend.
-    });
   };
 
-  function startCheckoutJourney() {
-    let shouldCapture = true;
-    try {
-      if (window.sessionStorage.getItem(captureStorageKey)) {
-        // Still warm the in-memory GA cache for <5ms outbound click dispatch
-        void resolveGaIdentifiers(false);
-        return;
-      }
-      window.sessionStorage.setItem(captureStorageKey, "pending");
-    } catch (_) {}
-
-    void saveCheckoutContext(true)
-      .then(function (saved) {
-        if (!saved) shouldCapture = false;
-      })
-      .catch(function (error) {
-        console.warn("Could not save initial checkout conversion context", error);
-        shouldCapture = false;
-      })
-      .finally(function () {
-        if (!shouldCapture) {
-          try {
-            window.sessionStorage.removeItem(captureStorageKey);
-          } catch (_) {}
-        }
-      });
+  // Warm in-memory GA identifiers after load so outbound clicks dispatch in <5ms
+  // without sending any network POST until the visitor clicks through to checkout.
+  function warmAnalyticsIdentifiers() {
+    if (!hasAnalyticsConsent()) return;
+    void resolveGaIdentifiers(true);
   }
 
   if (document.readyState === "complete") {
-    startCheckoutJourney();
+    warmAnalyticsIdentifiers();
   } else {
-    window.addEventListener("load", startCheckoutJourney, { once: true });
+    window.addEventListener("load", warmAnalyticsIdentifiers, { once: true });
   }
 
   function isTabletopLink(anchor) {

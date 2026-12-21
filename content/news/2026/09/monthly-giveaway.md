@@ -37,12 +37,12 @@ On **April 16, 2027**, we will draw **27 winners** for board games totaling \$1,
 
 | Badge Type | Convention-Wide Entries | Monthly Entries |
 | --- | --- | --- |
-| 1-Day Badge (Fri, Sat, or Sun) | 1 entry | 1 per eligible month |
-| 3-Day Base (\$50) | 4 entries | 1 per eligible month |
-| 3-Day Deluxe (\$90 Early Bird) | 5 entries | 1 per eligible month |
-| 3-Day All-In (\$140 Early Bird) | 6 entries | 1 per eligible month |
+| 1-Day Badge (Fri/Sun $22.38 · Sat $33.07 incl. TTE fee) | 1 entry | 1 per eligible month |
+| 3-Day Base ({{< badge-price "three_day_base" >}} incl. TTE fee) | 4 entries | 1 per eligible month |
+| 3-Day Deluxe ({{< badge-price "three_day_deluxe" >}} incl. TTE fee) | 5 entries | 1 per eligible month |
+| 3-Day All-In ({{< badge-price "three_day_all_in" >}} incl. TTE fee) | 6 entries | 1 per eligible month |
 
-{{< badge-cta heading="Get a Badge to Enter" body="Every badgeholder is automatically entered into the 27 convention-wide prizes and all remaining monthly drawings. Save $10 on Deluxe and All-In badges through December 31." ctaText="Buy Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
+{{< badge-cta heading="Explore TTGX 2027 Badges" body="Planning to attend April 16–18, 2027? Badgeholders are automatically entered into the 27 convention-wide prizes and all remaining monthly drawings — or enter for free below with no purchase necessary." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
 ## Official Rules & Free Entry
 

@@ -1,0 +1,38 @@
+slug: "hall-of-heroes-gaming"
+title: "Hall of Heroes Gaming"
+link: "/exhibitors/details/hall-of-heroes-gaming/"
+image: "exhibitors/hall-of-heroes-gaming/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+description: "Hall of Heroes Gaming, LLC is a board game design studio based in Minneapolis, Minnesota."
+websiteLabel: "Visit the Hall of Heroes Gaming website"
+website: "https://linktr.ee/hallofheroesgaming"
+bio: |
+  Hall of Heroes Gaming, LLC is a board game design studio based in Minneapolis, Minnesota. Founded by a quartet of passionate gamers and creators, we’ve combined our love of tabletop games with a relentless drive to bring fresh ideas to the world!
+
+  Our mission is to create the games we’ve always wanted to play. We strive to create memorable experiences that are imaginative, engaging, and (most importantly) fun to play.
+socials:
+  - title: "Instagram"
+    link: "https://www.instagram.com/hallofheroesgaming"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/HallofHeroesGaming/"
+    icon: "facebook"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/hallofheroesgaming.bsky.social"
+    icon: "bluesky"
+  - title: "Twitter/X"
+    link: "https://x.com/HallofHeroesGms"
+    icon: "twitter"
+  - title: "TikTok"
+    link: "https://www.tiktok.com/@hallofheroesgaming"
+    icon: "link"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Dueling Horns"
+    link: "https://boardgamegeek.com/boardgame/438627/dueling-horns"
+    image: "exhibitors/hall-of-heroes-gaming/dueling-horns.webp"

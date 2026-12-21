@@ -1,5 +1,6 @@
 {{- $event := site.Data.event -}}
-{{- $exhibitors := .Site.Data.exhibitors -}}
+{{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $exhibitors := $allExhibitors -}}
 {{- $sponsorSlugs := $event.sponsors | default (slice) -}}
 {{- with .Get "sponsors" -}}
   {{- $sponsorSlugs = split . "," -}}
@@ -7,6 +8,7 @@
 {{- $showCaptions := eq (.Get "captions") "true" -}}
 {{- $sponsorsOnly := eq (.Get "sponsorsOnly") "true" -}}
 {{- $excludeSponsors := eq (.Get "excludeSponsors") "true" -}}
+{{- $filterable := eq (.Get "filterable") "true" -}}
 {{- $eagerCount := int (.Get "eagerCount" | default "0") -}}
 {{- $slugs := slice -}}
 {{- if eq (.Get "featured") "true" -}}
@@ -22,7 +24,7 @@
   {{- $exhibitors = slice -}}
   {{- range $slugs -}}
     {{- $slug := . -}}
-    {{- $matches := where $.Site.Data.exhibitors "slug" $slug -}}
+    {{- $matches := where $allExhibitors "slug" $slug -}}
     {{- if not $matches -}}
       {{- errorf "exhibitor-mosaic shortcode references unknown exhibitor slug %q" $slug -}}
     {{- end -}}
@@ -49,7 +51,31 @@
   {{- $mosaicClasses = printf "%s ttgx-exhibitor-mosaic--sponsors" $mosaicClasses -}}
 {{- end -}}
 
-<ul class="{{ $mosaicClasses }}" aria-label="{{ $listLabel }}">
+{{- if $filterable }}
+{{- $categoryOptions := slice
+  (dict "slug" "all" "label" "All")
+  (dict "slug" "hobby-strategy" "label" "Hobby & Strategy")
+  (dict "slug" "family-kids" "label" "Family & Kids")
+  (dict "slug" "ttrpg-minis" "label" "TTRPG & Minis")
+  (dict "slug" "party-casual" "label" "Party & Casual")
+  (dict "slug" "art-accessories" "label" "Art & Accessories")
+-}}
+<div class="ttgx-exhibitor-filter not-prose" data-exhibitor-filter>
+  <div class="ttgx-exhibitor-filter__bar" role="toolbar" aria-label="Filter exhibitors by category">
+    {{- range $idx, $cat := $categoryOptions }}
+    <button
+      type="button"
+      class="ttgx-exhibitor-filter__btn{{ if eq $cat.slug "all" }} is-active{{ end }}"
+      data-filter-category="{{ $cat.slug }}"
+      aria-pressed="{{ if eq $cat.slug "all" }}true{{ else }}false{{ end }}"
+    >{{ $cat.label }}</button>
+    {{- end }}
+  </div>
+  <p class="ttgx-exhibitor-filter__status" aria-live="polite" data-filter-status></p>
+</div>
+{{- end }}
+
+<ul class="{{ $mosaicClasses }}" aria-label="{{ $listLabel }}"{{ if $filterable }} data-exhibitor-grid{{ end }}>
   {{- range $idx, $exhibitor := $exhibitors -}}
     {{- if or (not .title) (not .image) (not .link) -}}
       {{- errorf "each exhibitor must include title, image, and link" -}}
@@ -64,8 +90,12 @@
     {{- if and (not $topGame) $exhibitor.games (gt (len $exhibitor.games) 0) -}}
       {{- $topGame = (index $exhibitor.games 0).title -}}
     {{- end -}}
+    {{- $catSlugs := slice -}}
+    {{- range ($exhibitor.categories | default (slice)) -}}
+      {{- $catSlugs = $catSlugs | append (. | urlize) -}}
+    {{- end -}}
     {{- $loading := cond (lt $idx $eagerCount) "eager" "lazy" -}}
-    <li class="ttgx-exhibitor-mosaic__item">
+    <li class="ttgx-exhibitor-mosaic__item" data-categories="{{ delimit $catSlugs "," }}">
       <a
         class="ttgx-exhibitor-mosaic__tile{{ if $isSponsor }} ttgx-exhibitor-mosaic__tile--sponsor{{ end }}"
         href="{{ $exhibitor.link }}"
@@ -99,5 +129,5 @@
   {{- end -}}
 </ul>
 {{- if eq (.Get "showAllButton") "true" }}
-<p class="ttgx-center-action"><a class="ttgx-button-primary" href="/exhibitors/">View All {{ len .Site.Data.exhibitors }}+ Exhibitors</a></p>
+<p class="ttgx-center-action"><a class="ttgx-button-primary" href="/exhibitors/">View All {{ len $allExhibitors }}+ Exhibitors</a></p>
 {{- end -}}

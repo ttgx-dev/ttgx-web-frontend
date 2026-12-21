@@ -1,99 +1,99 @@
 #!/usr/bin/env python3
 """
-Scaffold a new TTGX exhibitor in data/exhibitors.json and content/exhibitors/details/<slug>/index.md.
+Scaffold a new exhibitor bundle under assets/exhibitors/<slug>/exhibitor.yaml.
 
-Zero third-party dependencies (standard library Python 3 only).
+Usage:
+  python3 scripts/new_exhibitor.py \
+    --title "North Star Games" \
+    --website "https://example.com" \
+    --description "Short 1-sentence SEO summary." \
+    --category "Hobby & Strategy" \
+    --logo "path/to/logo.png"
 """
 
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-EXHIBITORS_JSON = ROOT / "data" / "exhibitors.json"
-DETAILS_DIR = ROOT / "content" / "exhibitors" / "details"
+EXHIBITORS_DIR = ROOT / "assets" / "exhibitors"
 
-YOUTUBE_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+APPROVED_CATEGORIES = [
+    "Hobby & Strategy",
+    "Family & Kids",
+    "TTRPG & Minis",
+    "Party & Casual",
+    "Art & Accessories",
+]
 
 
-def slugify(text: str) -> str:
-    slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-    return re.sub(r"-{2,}", "-", slug)
+def slugify(value: str) -> str:
+    slug = re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+    return slug
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Add a new exhibitor to TTGX.")
+    parser = argparse.ArgumentParser(description="Scaffold a new TTGX exhibitor YAML bundle.")
     parser.add_argument("--title", required=True, help="Exhibitor display name")
-    parser.add_argument("--slug", help="Optional custom kebab-case slug")
+    parser.add_argument("--slug", default="", help="Optional custom kebab-case slug")
     parser.add_argument("--website", required=True, help="Official HTTPS website URL")
-    parser.add_argument("--image", required=True, help="Asset path relative to assets/ (e.g. images/exhibitors/my-studio.webp)")
-    parser.add_argument("--description", required=True, help="Short 1-2 sentence exhibitor bio")
-    parser.add_argument("--youtube", default="", help="Optional 11-char YouTube video ID")
+    parser.add_argument("--website-label", default="Visit Website", help="CTA label for website button")
+    parser.add_argument("--description", required=True, help="1-sentence SEO description (120-160 chars)")
+    parser.add_argument("--category", action="append", choices=APPROVED_CATEGORIES, help="Approved category (repeatable)")
+    parser.add_argument("--logo", default="", help="Path to local logo file to copy into bundle")
+    parser.add_argument("--edition", type=int, default=2027, help="Edition year (default: 2027)")
     args = parser.parse_args()
-
-    slug = args.slug or slugify(args.title)
-    if not slug or not re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", slug):
-        print(f"Error: invalid slug '{slug}'", file=sys.stderr)
-        return 1
 
     if not args.website.startswith("https://"):
         print("Error: --website must start with https://", file=sys.stderr)
         return 1
 
-    if args.youtube and not YOUTUBE_RE.match(args.youtube):
-        print("Error: --youtube must be an exact 11-character YouTube video ID", file=sys.stderr)
+    slug = args.slug or slugify(args.title)
+    bundle_dir = EXHIBITORS_DIR / slug
+    yaml_path = bundle_dir / "exhibitor.yaml"
+
+    if yaml_path.exists():
+        print(f"Error: Exhibitor '{slug}' already exists at {yaml_path}", file=sys.stderr)
         return 1
 
-    exhibitors = json.loads(EXHIBITORS_JSON.read_text(encoding="utf-8"))
-    if any(item.get("slug") == slug for item in exhibitors):
-        print(f"Error: exhibitor slug '{slug}' already exists in data/exhibitors.json", file=sys.stderr)
-        return 1
+    bundle_dir.mkdir(parents=True, exist_ok=True)
+    logo_ext = ".png"
+    if args.logo:
+        src = Path(args.logo)
+        if not src.is_file():
+            print(f"Error: Logo file not found: {src}", file=sys.stderr)
+            return 1
+        logo_ext = src.suffix.lower() or ".png"
+        shutil.copy2(src, bundle_dir / f"logo{logo_ext}")
 
-    escaped_desc = html.escape(args.description.strip())
-    entry = {
-        "title": args.title.strip(),
-        "image": args.image.lstrip("/"),
-        "link": f"/exhibitors/details/{slug}/",
-        "slug": slug,
-        "description": args.description.strip(),
-        "websiteLabel": f"Visit the {args.title.strip()} website",
-        "website": args.website.strip(),
-        "youtube": args.youtube.strip(),
-        "socials": [],
-        "descriptionHtml": f"<p>{escaped_desc}</p>",
-    }
+    categories = args.category or ["Hobby & Strategy"]
+    cat_lines = "\n".join(f"  - {json.dumps(c)}" for c in categories)
 
-    exhibitors.append(entry)
-    exhibitors.sort(key=lambda item: item.get("title", "").lower())
-    EXHIBITORS_JSON.write_text(json.dumps(exhibitors, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-    detail_dir = DETAILS_DIR / slug
-    detail_dir.mkdir(parents=True, exist_ok=True)
-    index_md = detail_dir / "index.md"
-    escaped_title = args.title.strip().replace('"', '\\"')
-    escaped_meta = args.description.strip().replace('"', '\\"')
-    index_md.write_text(
-        f'---\n'
-        f'title: "{escaped_title}"\n'
-        f'description: "{escaped_meta}"\n'
-        f'toc: false\n'
-        f'type: blog\n'
-        f'build:\n'
-        f'  list: never\n'
-        f'---\n\n'
-        f'{{{{< exhibitor-detail slug="{slug}" >}}}}\n',
-        encoding="utf-8",
-    )
-
-    print(f"Created exhibitor '{args.title}' ({slug}):")
-    print(f"  - Updated {EXHIBITORS_JSON.relative_to(ROOT)}")
-    print(f"  - Created {index_md.relative_to(ROOT)}")
-    print("Next: place the logo image at assets/" + entry["image"] + " and run `python3 scripts/validate_site.py`.")
+    content = f"""slug: {json.dumps(slug)}
+title: {json.dumps(args.title)}
+link: {json.dumps(f"/exhibitors/details/{slug}/")}
+image: {json.dumps(f"exhibitors/{slug}/logo{logo_ext}")}
+editions:
+  - {args.edition}
+booth: ""
+categories:
+{cat_lines}
+description: {json.dumps(args.description)}
+websiteLabel: {json.dumps(args.website_label)}
+website: {json.dumps(args.website)}
+bio: |
+  {args.description}
+"""
+    yaml_path.write_text(content, encoding="utf-8")
+    print(f"Created {yaml_path.relative_to(ROOT)}")
+    if not args.logo:
+        print(f"Next step: copy exhibitor logo to assets/exhibitors/{slug}/logo{logo_ext}")
+    print("Then run: python3 scripts/validate_site.py && hugo --panicOnWarning")
     return 0
 
 

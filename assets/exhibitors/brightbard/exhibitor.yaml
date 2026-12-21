@@ -1,0 +1,36 @@
+slug: "brightbard"
+title: "BrightBard"
+link: "/exhibitors/details/brightbard/"
+image: "exhibitors/brightbard/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "TTRPG & Minis"
+description: "BrightBard Games makes solo and duet journaling RPGs, whimsical tabletop role-playing games for creative play."
+websiteLabel: "Visit the BrightBard website"
+website: "https://brightbardgames.com/"
+bio: |
+  Bright Bard Games is a Twin Cities-based TTRPG publisher run by queer, disabled creators Jonathon Boyle and Bri de Danann. We make weird and whimsical games focused on easy-to-play, tactile experiences and solo and duet journaling games that encourage creative habits.
+socials:
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/brightbard.bsky.social"
+    icon: "bluesky"
+  - title: "Instagram"
+    link: "https://www.instagram.com/brightbardgames/"
+    icon: "instagram"
+  - title: "itch.io"
+    link: "https://brightbardgames.itch.io/"
+    icon: "link"
+  - title: "Linktree"
+    link: "https://linktr.ee/brightbard"
+    icon: "link"
+gamesTitle: "Featured Games"
+gamesIntro: "Select a game to visit BrightBard on itch.io."
+games:
+  - title: "Trash to Treasure"
+    link: "https://brightbardgames.itch.io/"
+    image: "exhibitors/brightbard/brightbard-trash-to-treasure.png"
+  - title: "Axolotl with a Gun"
+    link: "https://brightbardgames.itch.io/"
+    image: "exhibitors/brightbard/brightbard-axolotl.png"

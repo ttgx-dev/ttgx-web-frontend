@@ -1,18 +1,19 @@
 {{- $event := site.Data.event -}}
 {{- $showPoliciesLink := ne (.Get "showPoliciesLink") "false" -}}
+{{- $isEarlyBird := and (eq $event.phase "early_bird") $event.earlyBird.active -}}
 {{- $tierIds := slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in" -}}
+{{- $deluxe := index site.Data.badges "three_day_deluxe" -}}
+{{- $allIn := index site.Data.badges "three_day_all_in" -}}
 
-{{- if $event.earlyBird.active }}
-<aside class="ttgx-early-callout">
+{{- if $isEarlyBird }}
+<aside class="ttgx-early-callout" aria-labelledby="ttgx-early-callout-heading" data-early-bird-only="true">
   <div class="ttgx-early-callout__header">
-    <h3>Why Buy Early?</h3>
-    <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
+    <h3 id="ttgx-early-callout-heading">Why Buy Early?</h3>
+    <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}" data-early-bird-label="{{ $event.earlyBird.deadlineLabel }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
   </div>
-  <ul>
-    <li>Save {{ $event.earlyBird.savings }} through {{ $event.earlyBird.deadlineLabel }} on 3-Day Deluxe ($90) and 3-Day All-In ($140).</li>
-    <li>Get automatic entry into every remaining monthly board game drawing, starting with December's <em>{{ $event.earlyBird.currentGiveaway }}</em> giveaway. <a href="/news/2026/09/monthly-giveaway/">See the prizes</a>.</li>
-    <li>All-In badgeholders get early event signup on {{ $event.schedule.earlyRegistration }}, one week before general registration opens {{ $event.schedule.generalRegistration }}.</li>
-  </ul>
+  <p class="ttgx-early-callout__summary">
+    Save {{ $event.earlyBird.savings }}+ through {{ $event.earlyBird.deadlineLabel }} on <strong>3-Day Deluxe</strong> ({{ $deluxe.earlyBirdPrice | default $deluxe.price }} vs. {{ $deluxe.regularPrice }}) and <strong>3-Day All-In</strong> ({{ $allIn.earlyBirdPrice | default $allIn.price }} vs. {{ $allIn.regularPrice }}), get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and unlock early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
+  </p>
 </aside>
 {{- end }}
 
@@ -22,59 +23,120 @@
     {{- if not $badge -}}
       {{- errorf "badge-pricing shortcode references unknown badge id %q" $id -}}
     {{- end -}}
+    {{- $hasEarlyBird := and $isEarlyBird $badge.earlyBirdPrice -}}
+    {{- $displayPrice := cond $hasEarlyBird $badge.earlyBirdPrice ($badge.regularPrice | default $badge.price) -}}
+    {{- $displayNumeric := cond $hasEarlyBird $badge.earlyBirdPriceNumeric ($badge.regularPriceNumeric | default $badge.priceNumeric) -}}
+    {{- $displayBreakdown := cond $hasEarlyBird ($badge.feeBreakdown | default "") ($badge.regularFeeBreakdown | default ($badge.feeBreakdown | default "")) -}}
     {{- $class := cond $badge.featured "ttgx-price-card ttgx-price-card--featured" "ttgx-price-card" -}}
     {{- $tagClass := cond (eq $badge.featuredTagStyle "subtle") "ttgx-featured-tag ttgx-featured-tag--subtle" "ttgx-featured-tag" -}}
-  <a class="ttgx-price-card-link" aria-label="Buy {{ $badge.name }} (opens in a new tab)" href="{{ $badge.url }}" target="_blank" rel="noopener" data-badge-tier="{{ $id }}" data-badge-name="{{ $badge.name }}"{{ with $badge.priceNumeric }} data-badge-price="{{ . }}"{{ end }}>
-    <article class="{{ $class }}">
-      <div class="ttgx-price-card__header">
-        <h3>{{ $badge.name }}</h3>
-        {{- with $badge.featuredTag }}
-        <span class="{{ $tagClass }}">{{ . }}</span>
+    {{- /* Split displayPrice into optional "From " prefix, whole dollars, and superscript cents */ -}}
+    {{- $pricePrefix := "" -}}
+    {{- $priceMain := $displayPrice -}}
+    {{- if strings.HasPrefix $priceMain "From " -}}
+      {{- $pricePrefix = "From " -}}
+      {{- $priceMain = strings.TrimPrefix "From " $priceMain -}}
+    {{- end -}}
+    {{- $priceParts := split $priceMain "." -}}
+    {{- $dollars := index $priceParts 0 -}}
+    {{- $cents := "" -}}
+    {{- if gt (len $priceParts) 1 -}}
+      {{- $cents = printf ".%s" (index $priceParts 1) -}}
+    {{- end -}}
+  <article class="{{ $class }}">
+    <div class="ttgx-price-card__header">
+      <h3>{{ $badge.name }}</h3>
+      {{- with $badge.featuredTag }}
+      <span class="{{ $tagClass }}">{{ . }}</span>
+      {{- end }}
+    </div>
+    <div class="ttgx-price-block">
+      <p class="ttgx-price">
+        <span class="ttgx-price__current"{{ if $hasEarlyBird }} data-regular-price="{{ $badge.regularPrice }}"{{ end }}>
+          {{- with $pricePrefix }}<span class="ttgx-price__prefix">{{ . }}</span>{{ end -}}
+          <span class="ttgx-price__dollars">{{ $dollars }}</span>{{- with $cents }}<span class="ttgx-price__cents">{{ . }}</span>{{ end -}}
+        </span>
+        {{- if $hasEarlyBird }}
+        <span class="ttgx-price__was" data-early-bird-only="true"><span class="hx:sr-only">Regular price </span><del>{{ $badge.regularPrice }}</del></span>
         {{- end }}
-      </div>
-      <p class="ttgx-price">{{- with $badge.originalPrice }}<del>{{ . }}</del> {{ end -}}{{ $badge.price }}</p>
-      {{- with $badge.priceSubtext }}
-      <p class="ttgx-price-subtext">{{ . }}</p>
+      </p>
+      {{- with $displayBreakdown }}
+      <p class="ttgx-price-breakdown"{{ if and $hasEarlyBird $badge.regularFeeBreakdown }} data-regular-breakdown="{{ $badge.regularFeeBreakdown }}"{{ end }}>{{ . }}</p>
       {{- end }}
-      {{- with $badge.priceLabel }}
-      <p class="ttgx-price-label">{{ . }}</p>
+    </div>
+    {{- with $badge.priceSubtext }}
+    <p class="ttgx-price-subtext">{{ . }}</p>
+    {{- end }}
+    {{- if and $badge.priceLabel (or (not $badge.earlyBirdPrice) $hasEarlyBird) }}
+    <p class="ttgx-price-label"{{ if $hasEarlyBird }} data-early-bird-only="true"{{ end }}>{{ $badge.priceLabel }}</p>
+    {{- end }}
+    <ul class="ttgx-badge-benefits">
+      {{- range $badge.benefits }}
+      <li>{{ . | $.Page.RenderString (dict "display" "inline") }}</li>
       {{- end }}
-      <ul class="ttgx-badge-benefits">
-        {{- range $badge.benefits }}
-        <li>{{ . | $.Page.RenderString (dict "display" "inline") }}</li>
-        {{- end }}
-      </ul>
-      {{- with $badge.merchImages }}
-      <div class="ttgx-badge-merch">
-        <div class="ttgx-badge-merch__items">
-          {{- range . }}
-          {{- $imgSrc := .image -}}
-          {{- $imgW := "" -}}
-          {{- $imgH := "" -}}
-          {{- with resources.Get (strings.TrimPrefix "/" .image) -}}
-            {{- $processed := .Resize "320x q80 webp" | fingerprint -}}
-            {{- $imgSrc = $processed.RelPermalink -}}
-            {{- $imgW = $processed.Width -}}
-            {{- $imgH = $processed.Height -}}
-          {{- end -}}
-          <figure>
-            <img src="{{ $imgSrc }}" alt="{{ .alt }}"{{ with $imgW }} width="{{ . }}"{{ end }}{{ with $imgH }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
-            <figcaption>{{ .label }}</figcaption>
-          </figure>
-          {{- end }}
-        </div>
-      </div>
-      {{- end }}
-      <div class="ttgx-price-card__action">
-        <span class="ttgx-price-card__button">{{ $badge.ctaText | default (printf "Buy %s" $badge.name) }}</span>
-      </div>
-    </article>
-  </a>
+    </ul>
+    <div class="ttgx-price-card__action">
+      <a
+        class="ttgx-price-card__button ttgx-stretched-link"
+        href="{{ $badge.url }}"
+        target="_blank"
+        rel="noopener"
+        data-badge-tier="{{ $id }}"
+        data-badge-name="{{ $badge.name }}"
+        data-badge-price="{{ $displayNumeric }}"
+        {{- if $hasEarlyBird }} data-regular-price-numeric="{{ $badge.regularPriceNumeric }}"{{ end }}
+        aria-describedby="ttgx-pricing-disclaimer"
+      >{{ $badge.ctaText | default (printf "Buy %s" $badge.name) }}<span class="hx:sr-only"> (opens in a new tab)</span></a>
+    </div>
+  </article>
   {{- end -}}
 </div>
 
+{{- /* Shared horizontal Included Convention Merch strip below the 4-col pricing grid */ -}}
+{{- $allMerch := slice -}}
+{{- range $id := $tierIds -}}
+  {{- $b := index site.Data.badges $id -}}
+  {{- with $b.merchImages -}}
+    {{- range . -}}
+      {{- $allMerch = $allMerch | append . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $allMerch) 0 }}
+<section class="ttgx-merch-strip" aria-labelledby="ttgx-merch-strip-heading">
+  <div class="ttgx-merch-strip__header">
+    <h3 id="ttgx-merch-strip-heading">Included Convention Merch</h3>
+    <p>3-Day Base includes the collectible meeple set; 3-Day Deluxe &amp; All-In include all 5 items.</p>
+  </div>
+  <div class="ttgx-merch-strip__grid">
+    {{- range $allMerch }}
+      {{- $imgSrc := .image -}}
+      {{- $imgW := "" -}}
+      {{- $imgH := "" -}}
+      {{- with resources.Get (strings.TrimPrefix "/" .image) -}}
+        {{- $processed := .Resize "320x q80 webp" | fingerprint -}}
+        {{- $imgSrc = $processed.RelPermalink -}}
+        {{- $imgW = $processed.Width -}}
+        {{- $imgH = $processed.Height -}}
+      {{- end -}}
+    <figure class="ttgx-merch-strip__item">
+      <img src="{{ $imgSrc }}" alt="{{ .alt }}"{{ with $imgW }} width="{{ . }}"{{ end }}{{ with $imgH }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
+      <figcaption>
+        <span class="ttgx-merch-strip__label">{{ .label }}</span>
+        {{- with .tier }}
+        <span class="ttgx-merch-strip__tier">{{ . }}</span>
+        {{- end }}
+      </figcaption>
+    </figure>
+    {{- end }}
+  </div>
+  <p class="ttgx-merch-strip__note">* Tentative merch designs shown. Included merch is picked up on-site at Registration during open convention hours through Sunday at 4:00 PM CT (on-site pickup only; no shipping).</p>
+</section>
+{{- end }}
+
 <div class="ttgx-guarantee">
-  <strong>Refunds and transfers:</strong> Badges are refundable (minus a {{ $event.refund.fee }} processing fee) or transferable to another attendee through <strong>{{ $event.refund.deadline }}</strong>, the day before the expo.{{ if $showPoliciesLink }} <a href="/attendees/#badge-options-and-policies">Badge policies</a>.{{ end }}
+  <strong>Refunds, illness exception &amp; transfers:</strong> Badges are refundable (minus a {{ $event.refund.fee }} processing fee) or transferable to another attendee through <strong>{{ $event.refund.deadline }} at {{ $event.refund.deadlineTime }}</strong>, the day before the expo. Feeling sick? Our Illness Exception lets you request a refund or future credit before badge pickup.{{ if $showPoliciesLink }} <a href="/policies/refund/">Read the full Refund Policy</a> · <a href="/accessibility/">Accessibility &amp; free PCA badges</a>.{{ end }}
 </div>
 
-<p class="ttgx-checkout-note">* Tentative merch designs shown. Checkout is hosted securely via Tabletop.Events (used by major tabletop conventions), where your free account also lets you build your schedule and sign up for events starting {{ $event.schedule.generalRegistration }}. Taxes and Tabletop.Events fees are added at checkout.</p>
+<p class="ttgx-checkout-note" id="ttgx-pricing-disclaimer"><strong>All-in badge pricing:</strong> Displayed single-badge totals include mandatory Tabletop.Events convenience fees; Minnesota sales tax is added at checkout. Checkout is hosted securely via Tabletop.Events, where your free account also lets you preview the schedule ({{ $event.schedule.published }} at {{ $event.schedule.publishedTime }}) and register for events ({{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} for 3-Day All-In; {{ $event.schedule.generalRegistration }} at {{ $event.schedule.generalRegistrationTime }} for all badgeholders).</p>
+
+<p class="ttgx-checkout-note"><strong>Giveaway Short Rules:</strong> No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. residents 18+. See <a href="/policies/sweepstakes/">Official Rules</a> and <a href="/news/2026/09/monthly-giveaway/">free entry details</a>.</p>

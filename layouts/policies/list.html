@@ -1,0 +1,40 @@
+{{ define "main" }}
+  {{- $isHub := eq .RelPermalink "/policies/" -}}
+  <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+    {{ if .Params.toc }}{{ partial "toc.html" . }}{{ end }}
+    <main id="content" tabindex="-1" class="ttgx-page-sheet {{ if $isHub }}ttgx-page-sheet--section{{ else }}ttgx-page-sheet--article{{ end }} hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+      <article class="ttgx-article">
+        {{ partial "breadcrumb.html" (dict "page" . "enable" (not $isHub)) }}
+        {{ if .Title }}
+        <h1 class="ttgx-page-title">{{ .Title }}</h1>
+        {{ end }}
+        {{- if or .Params.policyVersion .Params.effectiveDate }}
+        <p class="ttgx-article-meta">
+          {{- with .Params.policyVersion }}Version {{ . }}{{ end -}}
+          {{- if and .Params.policyVersion .Params.effectiveDate }} · {{ end -}}
+          {{- with .Params.effectiveDate }}Effective {{ . }}{{ end -}}
+        </p>
+        {{- end }}
+        <div class="content ttgx-prose-body">
+          {{ .Content }}
+        </div>
+        {{- if $isHub }}
+          {{- $policyPages := .Pages.ByWeight -}}
+          {{- if gt (len $policyPages) 0 }}
+          <div class="hextra-cards hx:mt-6 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 2;">
+            {{- range $policyPages }}
+              {{- partial "shortcodes/card" (dict
+                "link" .RelPermalink
+                "title" .Title
+                "subtitle" (.Params.summary | default .Description)
+              ) -}}
+            {{- end }}
+          </div>
+          {{- end }}
+        {{- end }}
+        {{- partial "components/last-updated.html" . -}}
+      </article>
+    </main>
+  </div>
+{{ end }}

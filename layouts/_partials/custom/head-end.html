@@ -9,10 +9,12 @@
     {{- $srcset = printf "%s, %s 1200w" $srcset $hero1200.RelPermalink -}}
   {{- end -}}
   {{- $srcset = printf "%s, %s %dw" $srcset $heroFull.RelPermalink $heroFull.Width -}}
-<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" imagesrcset="{{ $srcset }}" imagesizes="(max-width: 767px) 100vw, 1080px" fetchpriority="high">
+<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" {{ printf "imagesrcset=%q" $srcset | safeHTMLAttr }} imagesizes="(max-width: 767px) 100vw, 1080px" fetchpriority="high">
 {{- end -}}
 {{- end -}}
 
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bungee-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/league-spartan-latin.woff2" crossorigin>
 <meta name="facebook-domain-verification" content="bxmqbu5pndme8h7aghfzyz5y1onjo4" />
 
 {{- with resources.Get "js/early-bird.js" -}}
@@ -31,6 +33,16 @@
 <script src="{{ $yt.RelPermalink }}"{{ with $yt.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
 {{- end -}}
 
+{{- if eq .RelPermalink "/exhibitors/" -}}
+{{- with resources.Get "js/exhibitor-filter.js" -}}
+  {{- $ef := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $ef = $ef | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $ef.RelPermalink }}"{{ with $ef.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+{{- end -}}
+
 {{- if hugo.IsProduction -}}
   {{- $analytics := site.Data.event.analytics -}}
   {{- $conv := resources.Get "js/conversion-context.js" | minify | fingerprint -}}
@@ -45,7 +57,6 @@
   data-metricool-hash="{{ $analytics.metricoolHash }}"
   data-region-url="{{ $analytics.regionLookupUrl | default "https://api.country.is/" }}"
   data-correlator-url="{{ $analytics.correlatorUrl }}"
-  data-correlator-optout-url="{{ $analytics.correlatorOptOutUrl }}"
   data-tte-prefix="{{ $analytics.ttePrefix | default "/conventions/twin-cities-tabletop-games-expo/" }}"
   data-conversion-context-src="{{ $conv.RelPermalink }}"
   data-conversion-context-integrity="{{ $conv.Data.Integrity }}"

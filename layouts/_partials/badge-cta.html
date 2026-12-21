@@ -1,6 +1,8 @@
 {{- $event := site.Data.event -}}
-{{- $exhibitorCount := len site.Data.exhibitors -}}
-{{- $defaultBody := printf "%s in %s, %s. %d+ exhibitors, a %s game library, scheduled board game events, and free parking. Badges start at $20 and are refundable or transferable through %s." $event.dates $event.venue.city $event.venue.state $exhibitorCount $event.stats.libraryGames $event.refund.deadline -}}
+{{- $exhibitorCount := len (partial "exhibitors/all.html" .) -}}
+{{- $oneDay := index site.Data.badges "one_day" -}}
+{{- $startPrice := strings.TrimPrefix "From " ($oneDay.price | default "$22.38") -}}
+{{- $defaultBody := printf "%s in %s. %d+ exhibitors, a %s game library, scheduled board game events, and free parking. Badges start at %s (incl. TTE fee; + tax) and are refundable (minus a %s processing fee) or transferable through %s." $event.dates $event.venue.area $exhibitorCount $event.stats.libraryGames $startPrice $event.refund.fee $event.refund.deadline -}}
 {{- $heading := .heading | default "Get Your Badge" -}}
 {{- $body := .body | default $defaultBody -}}
 {{- $ctaText := .ctaText | default "Buy Badges" -}}

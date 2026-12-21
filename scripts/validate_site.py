@@ -6,14 +6,12 @@ Runs on standard Python 3 (Ubuntu GitHub Actions runners and local dev machines)
 with no third-party packages required.
 
 Checks:
-  1. JSON syntax and required fields in data/exhibitors.json & data/badges.json
+  1. JSON syntax and required fields in data/badges.json
   2. Structural & deadline checks in data/event.yaml and badges.json (validThrough / earlyBird)
-  3. Unique exhibitor slugs & 1:1 matching content/exhibitors/details/<slug>/index.md pages
-  4. All referenced exhibitor, game, and badge merch images exist in assets/ or page bundles
-  5. Strict 11-char YouTube ID regex validation
-  6. HTTPS enforcement across data/ URLs (fails on cleartext http:// links)
-  7. Asset hygiene (flags oversized assets and warns on legacy filenames with spaces)
-  8. Stale exhibitor count detection across content/ and hugo.yaml
+  3. Per-exhibitor YAML records in assets/exhibitors/<slug>/exhibitor.yaml:
+     unique slugs, required fields, approved categories, https:// URLs, YouTube IDs, existing assets
+  4. Asset hygiene (flags oversized assets and warns on filenames with spaces)
+  5. Stale exhibitor count detection across content/ and hugo.yaml
 """
 
 from __future__ import annotations
@@ -27,12 +25,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 ASSETS_DIR = ROOT / "assets"
+EXHIBITORS_DIR = ASSETS_DIR / "exhibitors"
 CONTENT_DIR = ROOT / "content"
-DETAILS_DIR = CONTENT_DIR / "exhibitors" / "details"
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 YOUTUBE_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 EXHIBITOR_COUNT_RE = re.compile(r"\b(\d+)\+\s+(?:exhibitors|publishers)\b", re.IGNORECASE)
+
+APPROVED_CATEGORIES = {
+    "Hobby & Strategy",
+    "Family & Kids",
+    "TTRPG & Minis",
+    "Party & Casual",
+    "Art & Accessories",
+}
 
 ASSET_WARN_BYTES = 500 * 1024
 ASSET_FAIL_BYTES = 5 * 1024 * 1024
@@ -59,12 +65,8 @@ def parse_iso_dt(value: str) -> dt.datetime | None:
         return None
 
 
-def resolve_asset(rel_path: str, page_dir: Path | None = None) -> Path | None:
+def resolve_asset(rel_path: str) -> Path | None:
     cleaned = rel_path.lstrip("/")
-    if page_dir is not None:
-        candidate = page_dir / cleaned
-        if candidate.is_file():
-            return candidate
     candidate = ASSETS_DIR / cleaned
     if candidate.is_file():
         return candidate
@@ -84,6 +86,18 @@ def check_https(url: str, context: str) -> None:
         err(f"{context}: external URL must start with https:// ({url})")
 
 
+def unquote_yaml(raw: str) -> str:
+    raw = raw.strip()
+    if len(raw) >= 2 and raw[0] == '"' and raw[-1] == '"':
+        try:
+            return json.loads(raw)
+        except json.JSONDecodeError:
+            return raw[1:-1]
+    if len(raw) >= 2 and raw[0] == "'" and raw[-1] == "'":
+        return raw[1:-1]
+    return raw
+
+
 def validate_event_yaml() -> dict[str, str]:
     event_path = DATA_DIR / "event.yaml"
     if not event_path.is_file():
@@ -93,12 +107,10 @@ def validate_event_yaml() -> dict[str, str]:
     text = event_path.read_text(encoding="utf-8")
     extracted: dict[str, str] = {}
 
-    # Check required top-level sections
-    for key in ("name:", "shortName:", "organizerName:", "dates:", "earlyBird:", "links:", "sponsors:"):
+    for key in ("name:", "shortName:", "organizerName:", "phase:", "dates:", "earlyBird:", "links:", "sponsors:"):
         if not re.search(rf"(?m)^{re.escape(key)}", text):
             err(f"data/event.yaml missing required key '{key.rstrip(':')}'")
 
-    # Check earlyBird active/deadline
     eb_block_match = re.search(r"(?ms)^earlyBird:\n((?:  [^\n]*\n?)+)", text)
     if eb_block_match:
         eb_block = eb_block_match.group(1)
@@ -114,10 +126,9 @@ def validate_event_yaml() -> dict[str, str]:
             elif is_active and dt.datetime.now(dt.timezone.utc) > parsed:
                 err(
                     f"data/event.yaml earlyBird.active is still true after deadline {deadline_str}! "
-                    "Run the post-Early-Bird cutover."
+                    "Run scripts/jan1_cutover.py."
                 )
 
-    # Check links block for cleartext http://
     for idx, line in enumerate(text.splitlines(), start=1):
         if "http://" in line and not line.strip().startswith("#"):
             err(f"data/event.yaml:{idx}: cleartext http:// URL found")
@@ -153,7 +164,7 @@ def validate_badges() -> None:
         if not isinstance(tier, dict):
             err(f"{ctx} must be an object")
             continue
-        for field in ("name", "price", "priceNumeric", "benefits", "ctaText", "url", "schemaOffers"):
+        for field in ("name", "price", "priceNumeric", "regularPrice", "regularPriceNumeric", "benefits", "ctaText", "url", "schemaOffers"):
             if field not in tier:
                 err(f"{ctx} missing required field '{field}'")
 
@@ -182,103 +193,86 @@ def validate_badges() -> None:
 
 
 def validate_exhibitors() -> int:
-    exhibitors_path = DATA_DIR / "exhibitors.json"
-    if not exhibitors_path.is_file():
-        err("Missing data/exhibitors.json")
+    if not EXHIBITORS_DIR.is_dir():
+        err("Missing assets/exhibitors/ directory")
         return 0
 
-    try:
-        exhibitors = json.loads(exhibitors_path.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        err(f"data/exhibitors.json invalid JSON: {exc}")
-        return 0
-
-    if not isinstance(exhibitors, list) or len(exhibitors) == 0:
-        err("data/exhibitors.json must be a non-empty JSON array")
+    yaml_files = sorted(EXHIBITORS_DIR.glob("*/exhibitor.yaml"))
+    if not yaml_files:
+        err("No assets/exhibitors/*/exhibitor.yaml files found")
         return 0
 
     seen_slugs: set[str] = set()
-    required_fields = (
-        "title",
-        "slug",
-        "image",
-        "link",
-        "description",
-        "descriptionHtml",
-        "websiteLabel",
-        "website",
-    )
+    required_keys = ("slug", "title", "link", "image", "description", "websiteLabel", "website", "bio")
 
-    for idx, ex in enumerate(exhibitors):
-        ctx = f"data/exhibitors.json[{idx}]"
-        if not isinstance(ex, dict):
-            err(f"{ctx} must be an object")
-            continue
+    for yaml_path in yaml_files:
+        folder_slug = yaml_path.parent.name
+        ctx = f"assets/exhibitors/{folder_slug}/exhibitor.yaml"
+        text = yaml_path.read_text(encoding="utf-8")
 
-        slug = ex.get("slug", "")
-        ctx = f"exhibitor '{slug or idx}'"
+        scalars: dict[str, str] = {}
+        for key in required_keys + ("youtube",):
+            m = re.search(rf"(?m)^{re.escape(key)}:\s*(.+)$", text)
+            if m:
+                scalars[key] = unquote_yaml(m.group(1))
 
-        for field in required_fields:
-            val = ex.get(field)
-            if not isinstance(val, str) or not val.strip():
-                err(f"{ctx} missing or empty required field '{field}'")
+        for key in required_keys:
+            if not scalars.get(key):
+                err(f"{ctx}: missing required field '{key}'")
 
+        slug = scalars.get("slug", "")
         if slug:
+            if slug != folder_slug:
+                err(f"{ctx}: slug '{slug}' does not match directory '{folder_slug}'")
             if not SLUG_RE.match(slug):
-                err(f"{ctx}: slug must be lowercase kebab-case")
+                err(f"{ctx}: slug '{slug}' must be lowercase kebab-case")
             if slug in seen_slugs:
                 err(f"{ctx}: duplicate slug '{slug}'")
             seen_slugs.add(slug)
 
             expected_link = f"/exhibitors/details/{slug}/"
-            if ex.get("link") != expected_link:
-                err(f"{ctx}: link '{ex.get('link')}' does not match '{expected_link}'")
+            if scalars.get("link") != expected_link:
+                err(f"{ctx}: link '{scalars.get('link')}' does not match '{expected_link}'")
 
-            detail_page = DETAILS_DIR / slug / "index.md"
-            if not detail_page.is_file():
-                err(f"{ctx}: missing matching page {detail_page.relative_to(ROOT)}")
+        if scalars.get("website"):
+            check_https(scalars["website"], f"{ctx}.website")
 
-        if ex.get("website"):
-            check_https(ex["website"], f"{ctx}.website")
-
-        yt = ex.get("youtube", "")
+        yt = scalars.get("youtube", "")
         if yt and not YOUTUBE_RE.match(yt):
             err(f"{ctx}.youtube: invalid YouTube video ID '{yt}'")
 
-        logo_path = ex.get("image", "")
-        if logo_path:
-            resolved = resolve_asset(logo_path, DETAILS_DIR / slug if slug else None)
-            if not resolved:
-                err(f"{ctx}.image: missing image '{logo_path}'")
+        logo_rel = scalars.get("image", "")
+        if logo_rel and not resolve_asset(logo_rel):
+            err(f"{ctx}.image: missing asset '{logo_rel}'")
 
-        for s_idx, social in enumerate(ex.get("socials", [])):
-            s_link = social.get("link", "")
-            check_https(s_link, f"{ctx}.socials[{s_idx}].link")
-            if "utm_" in s_link:
-                warn(f"{ctx}.socials[{s_idx}].link contains UTM share parameters ({s_link})")
+        # Validate categories list
+        cat_block = re.search(r"(?ms)^categories:\n((?:  - [^\n]+\n?)+)", text)
+        if not cat_block:
+            err(f"{ctx}: missing 'categories' list")
+        else:
+            for line in cat_block.group(1).splitlines():
+                cat = unquote_yaml(line.strip().lstrip("-").strip())
+                if cat not in APPROVED_CATEGORIES:
+                    err(f"{ctx}: unapproved category '{cat}'")
 
-        for g_idx, game in enumerate(ex.get("games", [])):
-            gctx = f"{ctx}.games[{g_idx}]"
-            if not game.get("title"):
-                err(f"{gctx}: missing title")
-            if game.get("link"):
-                check_https(game["link"], f"{gctx}.link")
-            g_img = game.get("image", "")
-            if g_img:
-                resolved = resolve_asset(g_img, DETAILS_DIR / slug if slug else None)
-                if not resolved:
-                    err(f"{gctx}.image: missing image '{g_img}'")
-            if "imageStyle" in game:
-                warn(f"{gctx}: contains deprecated inline 'imageStyle' attribute")
+        # Check all link/image fields in socials and games
+        for m in re.finditer(r'(?m)^\s+link:\s*(.+)$', text):
+            url = unquote_yaml(m.group(1))
+            if url.startswith("http"):
+                check_https(url, f"{ctx} link")
+                if "utm_" in url:
+                    warn(f"{ctx}: URL contains UTM share parameters ({url})")
 
-    # Ensure no orphan exhibitor detail directories exist
-    if DETAILS_DIR.is_dir():
-        for child in sorted(DETAILS_DIR.iterdir()):
-            if child.is_dir() and (child / "index.md").is_file():
-                if child.name not in seen_slugs:
-                    err(f"Orphan exhibitor page found without data/exhibitors.json entry: {child.relative_to(ROOT)}")
+        for m in re.finditer(r'(?m)^\s+image:\s*(.+)$', text):
+            img_rel = unquote_yaml(m.group(1))
+            if not resolve_asset(img_rel):
+                err(f"{ctx}: missing game image '{img_rel}'")
 
-    return len(exhibitors)
+        for idx, line in enumerate(text.splitlines(), start=1):
+            if "http://" in line and not line.strip().startswith("#"):
+                err(f"{ctx}:{idx}: cleartext http:// URL found")
+
+    return len(seen_slugs)
 
 
 def validate_assets() -> None:
@@ -311,7 +305,7 @@ def validate_stale_counts(exhibitor_count: int) -> None:
             if claimed > exhibitor_count:
                 err(
                     f"{path.relative_to(ROOT)}: claims '{match.group(0)}' "
-                    f"but data/exhibitors.json only has {exhibitor_count} entries"
+                    f"but assets/exhibitors/ only has {exhibitor_count} entries"
                 )
 
 

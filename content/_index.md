@@ -4,14 +4,14 @@ seoTitle: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 date: 2025-12-10T20:21:52-06:00
 draft: false
 toc: false
-description: Join us April 16-18, 2027 in Minneapolis / Brooklyn Center, MN for board game events, 27+ exhibitors, a 2,000+ game library, and open play. Badges start at $20.
+description: Join us April 16–18, 2027 in Minneapolis Area (Brooklyn Center, MN) for board game events, 27+ exhibitors, a 2,000+ game library, and open play. Badges start at $22.38 (incl. TTE fee).
 faqs:
   - q: Where and when is Twin Cities Tabletop Games Expo (TTGX)?
-    a: TTGX takes place April 16-18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block starting at $145/night.
+    a: TTGX takes place April 16–18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block at $145/night plus tax (zero resort fee) with free parking and complimentary made-to-order breakfast.
   - q: How much do badges cost, and what is included?
-    a: 1-Day badges are $20 for Friday or Sunday and $30 for Saturday. 3-Day Base is $50 (saving $20 vs. three 1-Day Badges) and includes a collectible meeple set. 3-Day Deluxe is $90 Early Bird ($100 regular) with 4 additional merch items. 3-Day All-In is $140 Early Bird ($150 regular) with early event signup and priority pickup. Every badge includes the exhibit hall, the 2,000+ game library, and scheduled board game events.
+    a: Displayed single-badge prices include mandatory Tabletop.Events convenience fees (MN sales tax added at checkout). 1-Day badges are $22.38 for Friday or Sunday ($20 + $2.38 fee) and $33.07 for Saturday ($30 + $3.07 fee). 3-Day Base is $54.46 ($50 + $4.46 fee) and includes a collectible meeple set. 3-Day Deluxe is $97.23 Early Bird ($107.92 regular) with 4 additional merch items. 3-Day All-In is $150.69 Early Bird ($161.39 regular) with early event signup and priority pickup. Every badge includes the exhibit hall, the 2,000+ game library, and scheduled board game events.
   - q: Are badges refundable or transferable if my plans change?
-    a: Yes. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through April 15, 2027, the day before the expo begins.
+    a: Yes. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through April 15, 2027 at 11:59 PM CT, the day before the expo begins. We also offer an Illness Exception if you fall sick before badge pickup.
   - q: Is parking free and is TTGX beginner- or family-friendly?
     a: Yes. Free uncovered parking is available around the Heritage Center, kids age 6 and under attend free with a registered adult, and scheduled Learn-to-Play events teach rules from scratch.
 ---
@@ -21,7 +21,7 @@ faqs:
 {{< /hextra/hero-headline >}}
 
 {{< hextra/hero-subtitle >}}
-  April 16-18, 2027 | Brooklyn Center, MN (Minneapolis Area)
+  April 16–18, 2027 | Minneapolis Area (Brooklyn Center, MN)
 {{< /hextra/hero-subtitle >}}
 
 {{< asset-image image="images/banner-wide.webp" alt="Board game boxes featured at Twin Cities Tabletop Games Expo in Minnesota" fetchpriority="high" >}}
@@ -34,16 +34,9 @@ faqs:
   {{< card title="Scheduled Events" subtitle="Learn-to-Plays, tournaments, RPGs, and meetups." icon="calendar" link="/events/" >}}
 {{< /cards >}}
 
-**Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 2,000+ game library, and a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators.
+**Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 2,000+ game library powered by 2D Con, a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
-Minnesota and the Midwest have a deep history of tabletop gaming, with more board game publishers and designers than almost anywhere else in the country. TTGX brings together the local publishers, indie designers, and neighborhood gaming groups that make the hobby great.
-
-Whether you want to browse the show floor or spend the whole weekend rolling dice, there is a spot at the table for you:
-
-- **[Explore the Exhibit Hall](/exhibitors/):** Browse booths from {{< exhibitor-count >}} local and Midwest publishers and creators, demo new games, and buy directly from the people who made them.
-- **[Play From the Game Library](/events/#game-library):** Grab a seat in open play with friends or join a pickup group to try over 2,000 board and card games, included with your badge.
-- **[Join Scheduled Events](/events/):** Sign up for Learn-to-Play sessions, tournaments, TTRPGs, big-game sessions, and community-run board game events throughout the weekend.
-- **[Meet the Community & Win Games](/news/2026/09/monthly-giveaway/):** Connect with local Twin Cities gaming clubs and get entered into $1,500 in board game giveaways (including *Planet Unknown*, *Luthier*, *Lunar Rush*, and *Root*).
+Minnesota and the Midwest have one of the deepest tabletop communities in the country. Whether you want to demo new releases directly from the people who made them, pull a classic off the library shelves, or jump into a Learn-to-Play or TTRPG session, there is a seat at the table for you.
 
 ## Featured Exhibitors & Sponsors
 

@@ -1,0 +1,165 @@
+{{ define "main" }}
+  {{- $ex := .Params.exhibitor -}}
+  {{- $event := site.Data.event -}}
+  {{- $allExhibitors := partial "exhibitors/all.html" . -}}
+  {{- $image := resources.Get $ex.image -}}
+  {{- if not $image -}}
+    {{- errorf "exhibitor %q references missing image %q" $ex.title $ex.image -}}
+  {{- end -}}
+  {{- $processedImage := $image.Resize "600x q80 webp" | fingerprint -}}
+  {{- $currentEdition := int ($event.edition | default 2027) -}}
+  {{- $editions := $ex.editions | default (slice $currentEdition) -}}
+  {{- $isPastExhibitor := not (in $editions $currentEdition) -}}
+  <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--article ttgx-page-sheet--exhibitor hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+      <article class="ttgx-article">
+        {{ partial "breadcrumb.html" (dict "page" . "enable" true) }}
+        <div class="ttgx-exhibitor-title-row">
+          <h1 class="ttgx-page-title hx:mb-0">{{ .Title }}</h1>
+          {{ partial "components/page-context-menu" . }}
+        </div>
+
+        <div class="content ttgx-prose-body">
+          {{- if $isPastExhibitor }}
+          <div class="ttgx-callout ttgx-callout--info" role="note">
+            <div class="ttgx-callout__body">
+              <p><strong>Past Exhibitor Archive:</strong> {{ $ex.title }} exhibited at an earlier edition of TTGX. <a href="/exhibitors/">View the current {{ $currentEdition }} exhibitor lineup</a>.</p>
+            </div>
+          </div>
+          {{- end }}
+
+          <div class="ttgx-exhibitor-hero not-prose">
+            <div class="ttgx-exhibitor-logo-wrap">
+              <img
+                class="ttgx-exhibitor-logo"
+                src="{{ $processedImage.RelPermalink }}"
+                alt="{{ $ex.title }} logo"
+                width="{{ $processedImage.Width }}"
+                height="{{ $processedImage.Height }}"
+                decoding="async"
+              >
+            </div>
+
+            <p class="ttgx-exhibitor-meta">
+              Exhibiting at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}
+              {{- with $ex.booth }} | Booth {{ . }}{{ end -}}
+            </p>
+
+            {{- with $ex.categories }}
+            <ul class="ttgx-exhibitor-cats" aria-label="Exhibitor categories">
+              {{- range . }}
+              <li><a href="/exhibitors/?category={{ . | urlize }}">{{ . }}</a></li>
+              {{- end }}
+            </ul>
+            {{- end }}
+
+            <p class="ttgx-exhibitor-website"><a class="ttgx-button-secondary" href="{{ $ex.website }}" target="_blank" rel="noopener">{{ $ex.websiteLabel }}<span class="hx:sr-only"> (opens in a new tab)</span></a></p>
+          </div>
+
+          <div class="ttgx-exhibitor-description">
+            {{ .Content }}
+          </div>
+
+          {{- with $ex.youtube -}}
+            {{- if not (findRE `^[A-Za-z0-9_-]{11}$` .) -}}
+              {{- errorf "exhibitor %q has invalid YouTube video ID %q" $ex.title . -}}
+            {{- end -}}
+          <div
+            class="ttgx-youtube-facade not-prose"
+            data-youtube-id="{{ . }}"
+            data-youtube-title="{{ $ex.title }} featured video"
+          >
+            <button type="button" class="ttgx-youtube-facade__trigger" aria-label="Play {{ $ex.title }} featured video (loads external video from YouTube)">
+              <span class="ttgx-youtube-facade__play" aria-hidden="true">
+                <svg viewBox="0 0 68 48" width="68" height="48" focusable="false" aria-hidden="true">
+                  <path class="ttgx-youtube-facade__play-bg" d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55C3.97 2.33 2.27 4.81 1.48 7.74.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"/>
+                  <path d="M45 24 27 14v20" fill="#fff"/>
+                </svg>
+              </span>
+              <span class="ttgx-youtube-facade__title">Watch {{ $ex.title }} Featured Video</span>
+              <span class="ttgx-youtube-facade__notice">Loads external video from YouTube (youtube-nocookie.com)</span>
+            </button>
+          </div>
+          {{- end -}}
+
+          {{- if or $ex.socials $ex.socialNote -}}
+          <h2 id="social-media">Social Media
+            <a href="#social-media" class="subheading-anchor" aria-label="Permalink to Social Media"></a>
+          </h2>
+            {{- with $ex.socials }}
+          <div class="hextra-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+              {{- range . }}
+                {{- partial "shortcodes/card" (dict "link" .link "title" .title "icon" .icon) -}}
+              {{- end }}
+          </div>
+            {{- end }}
+            {{- with $ex.socialNote }}
+          <p>{{ . }}</p>
+            {{- end }}
+          {{- end -}}
+
+          {{- with $ex.gamesTitle }}
+            {{- $heading := . -}}
+            {{- $anchor := anchorize . -}}
+          <h2 id="{{ $anchor }}">{{ $heading }}
+            <a href="#{{ $anchor }}" class="subheading-anchor" aria-label="Permalink to {{ $heading }}"></a>
+          </h2>
+            {{- with $ex.gamesIntro }}
+          <p>{{ . }}</p>
+            {{- end }}
+            {{- with $ex.games }}
+          <div class="hextra-cards ttgx-game-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+              {{- range . }}
+                {{- $game := . -}}
+                {{- $source := resources.Get $game.image -}}
+                {{- if not $source -}}
+                  {{- errorf "exhibitor game %q references missing image %q" $game.title $game.image -}}
+                {{- end -}}
+                {{- $img400 := $source.Resize "400x q80 webp" | fingerprint -}}
+                {{- $img800 := $source.Resize "800x q80 webp" | fingerprint -}}
+              <a
+                class="hextra-card hx:group hx:flex hx:flex-col hx:justify-start hx:overflow-hidden hx:rounded-lg hx:border hx:border-gray-200 hx:text-current hx:no-underline hx:shadow-xs hx:transition-all hx:duration-200 hx:hover:border-gray-300 hx:bg-gray-100 hx:shadow-sm hx:hover:shadow-md"
+                href="{{ $game.link }}"
+                target="_blank"
+                rel="noopener"
+              >
+                <div class="ttgx-card-media">
+                  <img
+                    alt=""
+                    class="hextra-card-image"
+                    src="{{ $img800.RelPermalink }}"
+                    srcset="{{ $img400.RelPermalink }} 400w, {{ $img800.RelPermalink }} 800w"
+                    sizes="(max-width: 640px) 100vw, 360px"
+                    width="{{ $img800.Width }}"
+                    height="{{ $img800.Height }}"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="hextra-card-icon hx:flex hx:font-semibold hx:items-start hx:gap-2 hx:p-4 hx:text-gray-700 hx:hover:text-gray-900">
+                  {{- $game.title -}}<span class="hx:sr-only"> (opens in a new tab)</span>
+                </span>
+              </a>
+              {{- end }}
+          </div>
+            {{- end }}
+          {{- end -}}
+
+          {{- $oneDay := index site.Data.badges "one_day" -}}
+          {{- $startPrice := strings.TrimPrefix "From " ($oneDay.price | default "$22.38") -}}
+          {{- $ctaBody := printf "Visit %s and %d+ other exhibitors %s in %s. Badges start at %s (incl. TTE fee; + tax), include our %s game library and scheduled board game events, and are refundable (minus a %s processing fee) through %s." $ex.title (sub (len $allExhibitors) 1) $event.dates $event.venue.area $startPrice $event.stats.libraryGames $event.refund.fee $event.refund.deadline -}}
+          {{- partial "badge-cta.html" (dict
+            "heading" (printf "Meet %s at %s" $ex.title $event.shortName)
+            "body" $ctaBody
+            "ctaText" "Buy Badges"
+            "ctaLink" "/#badges"
+            "secondaryText" "All Exhibitors"
+            "secondaryLink" "/exhibitors/"
+            "ariaLabel" "Get your TTGX badge"
+          ) -}}
+        </div>
+      </article>
+    </main>
+  </div>
+{{ end }}

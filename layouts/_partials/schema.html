@@ -1,18 +1,21 @@
 {{- $eventData := site.Data.event -}}
-{{- $exhibitorCount := len site.Data.exhibitors -}}
+{{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $exhibitorCount := len $allExhibitors -}}
+{{- $isEarlyBird := and (eq $eventData.phase "early_bird") $eventData.earlyBird.active -}}
 {{- $graph := slice -}}
-{{- $organizerId := "https://ttgexpo.com/#organizer" -}}
-{{- $eventId := "https://ttgexpo.com/#event" -}}
-{{- $websiteId := "https://ttgexpo.com/#website" -}}
-{{- $logoUrl := "https://ttgexpo.com/android-chrome-512x512.png" -}}
-{{- $socialImage := "https://ttgexpo.com/images/social-card.webp" -}}
+{{- $homeUrl := site.Home.Permalink -}}
+{{- $organizerId := printf "%s#organizer" $homeUrl -}}
+{{- $eventId := printf "%s#event" $homeUrl -}}
+{{- $websiteId := printf "%s#website" $homeUrl -}}
+{{- $logoUrl := "android-chrome-512x512.png" | absURL -}}
+{{- $socialImage := (index site.Params.images 0 | default "/images/social-card.webp") | absURL -}}
 
 {{- $organizer := dict
   "@type" "Organization"
   "@id" $organizerId
   "name" $eventData.organizerName
   "alternateName" $eventData.name
-  "url" "https://ttgexpo.com/about-us/"
+  "url" ("/about-us/" | absURL)
   "email" $eventData.email
   "logo" (dict
     "@type" "ImageObject"
@@ -36,21 +39,28 @@
   {{- end -}}
   {{- $offers := slice -}}
   {{- range (slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in") -}}
-    {{- with index site.Data.badges . -}}
-      {{- range .schemaOffers -}}
+    {{- $badge := index site.Data.badges . -}}
+    {{- if $badge -}}
+      {{- range $badge.schemaOffers -}}
+        {{- $offerPrice := .price -}}
+        {{- $offerName := .name -}}
+        {{- if and (not $isEarlyBird) $badge.regularPriceNumeric (ne $badge.regularPriceNumeric .price) -}}
+          {{- $offerPrice = $badge.regularPriceNumeric -}}
+          {{- $offerName = replace $offerName " — Early Bird" "" -}}
+        {{- end -}}
         {{- $offer := dict
           "@type" "Offer"
-          "name" .name
+          "name" $offerName
           "url" .url
-          "price" .price
+          "price" $offerPrice
           "priceCurrency" "USD"
           "availability" "https://schema.org/InStock"
         -}}
         {{- with .validFrom -}}
           {{- $offer = merge $offer (dict "validFrom" .) -}}
         {{- end -}}
-        {{- with .validThrough -}}
-          {{- $offer = merge $offer (dict "validThrough" .) -}}
+        {{- if and $isEarlyBird .validThrough -}}
+          {{- $offer = merge $offer (dict "validThrough" .validThrough) -}}
         {{- end -}}
         {{- $offers = $offers | append $offer -}}
       {{- end -}}
@@ -58,7 +68,7 @@
   {{- end -}}
   {{- $sponsors := slice -}}
   {{- range $slug := $eventData.sponsors -}}
-    {{- range (where site.Data.exhibitors "slug" $slug) -}}
+    {{- range (where $allExhibitors "slug" $slug) -}}
       {{- $sponsors = $sponsors | append (dict "@type" "Organization" "name" .title "url" (.link | absURL)) -}}
     {{- end -}}
   {{- end -}}
@@ -70,7 +80,7 @@
     "url" .Permalink
     "publisher" (dict "@id" $organizerId)
   -}}
-  {{- $eventDesc := printf "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis-St. Paul Twin Cities featuring %d+ exhibitors, a %s board game library, scheduled board game events, tournaments, and learn-to-play sessions." $exhibitorCount $eventData.stats.libraryGames -}}
+  {{- $eventDesc := printf "A three-day Minnesota board game event and tabletop gaming convention in the Minneapolis–St. Paul Twin Cities featuring %d+ exhibitors, a %s board game library, scheduled board game events, tournaments, and learn-to-play sessions." $exhibitorCount $eventData.stats.libraryGames -}}
   {{- $event := dict
     "@type" "Event"
     "@id" $eventId
@@ -105,17 +115,78 @@
   {{- $graph = $graph | append $website $event $organizer -}}
 {{- end -}}
 
-{{- if eq .RelPermalink "/events/" -}}
-  {{- $eventsDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
-  {{- $eventsPage := dict
+{{- if or (eq .RelPermalink "/events/") (eq .RelPermalink "/attendees/") -}}
+  {{- $pageDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $webPage := dict
     "@type" "WebPage"
     "name" (.Params.seoTitle | default .Title)
-    "description" $eventsDesc
+    "description" $pageDesc
     "url" .Permalink
     "about" (dict "@id" $eventId)
     "isPartOf" (dict "@id" $websiteId)
   -}}
-  {{- $graph = $graph | append $eventsPage -}}
+  {{- $graph = $graph | append $webPage -}}
+{{- end -}}
+
+{{- if eq .RelPermalink "/exhibitors/" -}}
+  {{- $pageDesc := (.Description | default .Summary) | plainify | htmlUnescape | strings.TrimSpace -}}
+  {{- $colPage := dict
+    "@type" "CollectionPage"
+    "name" (.Params.seoTitle | default .Title)
+    "description" $pageDesc
+    "url" .Permalink
+    "about" (dict "@id" $eventId)
+    "isPartOf" (dict "@id" $websiteId)
+  -}}
+  {{- $graph = $graph | append $colPage -}}
+{{- end -}}
+
+{{- if and (strings.HasPrefix .RelPermalink "/exhibitors/details/") .Params.exhibitor -}}
+  {{- $ex := .Params.exhibitor -}}
+  {{- $exSameAs := slice -}}
+  {{- range ($ex.socials | default (slice)) -}}
+    {{- if .link -}}{{- $exSameAs = $exSameAs | append .link -}}{{- end -}}
+  {{- end -}}
+  {{- $exLogoUrl := "" -}}
+  {{- with resources.Get $ex.image -}}
+    {{- $exLogo := .Resize "600x q80 webp" | fingerprint -}}
+    {{- $exLogoUrl = $exLogo.Permalink -}}
+  {{- end -}}
+  {{- $pubOrg := dict
+    "@type" "Organization"
+    "@id" (printf "%s#publisher" .Permalink)
+    "name" $ex.title
+    "description" $ex.description
+    "url" $ex.website
+  -}}
+  {{- if $exLogoUrl -}}
+    {{- $pubOrg = merge $pubOrg (dict "logo" $exLogoUrl) -}}
+  {{- end -}}
+  {{- if gt (len $exSameAs) 0 -}}
+    {{- $pubOrg = merge $pubOrg (dict "sameAs" $exSameAs) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $pubOrg -}}
+  {{- with $ex.games -}}
+    {{- $gameItems := slice -}}
+    {{- range $gIdx, $g := . -}}
+      {{- $gameItems = $gameItems | append (dict
+        "@type" "ListItem"
+        "position" (add $gIdx 1)
+        "item" (dict
+          "@type" "Game"
+          "name" $g.title
+          "url" $g.link
+        )
+      ) -}}
+    {{- end -}}
+    {{- if gt (len $gameItems) 0 -}}
+      {{- $graph = $graph | append (dict
+        "@type" "ItemList"
+        "name" (printf "Games by %s at TTGX 2027" $ex.title)
+        "itemListElement" $gameItems
+      ) -}}
+    {{- end -}}
+  {{- end -}}
 {{- end -}}
 
 {{- if and .IsPage (eq .Section "news") (not .Params.noindex) -}}
@@ -141,13 +212,16 @@
 {{- end -}}
 
 {{- if and (not .IsHome) (not .Params.noindex) -}}
-  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (site.Home.Permalink)) -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $homeUrl) -}}
   {{- $pos := 2 -}}
   {{- if strings.HasPrefix .RelPermalink "/exhibitors/details/" -}}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Exhibitors" "item" ("/exhibitors/" | absURL)) -}}
     {{- $pos = add $pos 1 -}}
   {{- else if and (eq .Section "news") (ne .RelPermalink "/news/") -}}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "News" "item" ("/news/" | absURL)) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- else if and (eq .Section "policies") (ne .RelPermalink "/policies/") -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Policies" "item" ("/policies/" | absURL)) -}}
     {{- $pos = add $pos 1 -}}
   {{- end -}}
   {{- if .Title -}}

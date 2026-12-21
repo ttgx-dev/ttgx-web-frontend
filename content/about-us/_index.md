@@ -17,8 +17,8 @@ TTGX is organized by Trove Expo Group, LLC. Founded by Jeremy Geenen, Thomas Hag
 
 ## Event Credentials
 
-Our team brings years of publishing and event-organizing experience from across Minnesota:
+*TTGX is independently produced by Trove Expo Group, LLC. Our founders have been active organizers and contributors in Minnesota's tabletop and tech communities, including Minnestar, Protospiel MN, and 2D Con.*
 
 {{< organizer-credentials >}}
 
-{{< badge-cta heading="Join Us April 16-18, 2027" secondaryText="Explore Events" secondaryLink="/events/" >}}
+{{< badge-cta heading="Join Us April 16–18, 2027" secondaryText="Explore Events" secondaryLink="/events/" >}}

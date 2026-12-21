@@ -1,0 +1,25 @@
+{{ define "main" }}
+  <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
+    {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+    {{ if .Params.toc }}{{ partial "toc.html" . }}{{ end }}
+    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--article hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+      <article class="ttgx-article">
+        {{ partial "breadcrumb.html" (dict "page" . "enable" true) }}
+        {{ if .Title }}
+        <h1 class="ttgx-page-title">{{ .Title }}</h1>
+        {{ end }}
+        {{- if or .Params.policyVersion .Params.effectiveDate }}
+        <p class="ttgx-article-meta">
+          {{- with .Params.policyVersion }}Version {{ . }}{{ end -}}
+          {{- if and .Params.policyVersion .Params.effectiveDate }} · {{ end -}}
+          {{- with .Params.effectiveDate }}Effective {{ . }}{{ end -}}
+        </p>
+        {{- end }}
+        <div class="content ttgx-prose-body">
+          {{ .Content }}
+        </div>
+        {{- partial "components/last-updated.html" . -}}
+      </article>
+    </main>
+  </div>
+{{ end }}

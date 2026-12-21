@@ -46,23 +46,41 @@ menu:
       url: /exhibitors/
       params:
         type: link
-    - name: Info
+    - name: Get Involved
       weight: 5
-    - name: Volunteers
-      parent: Info
+    - name: Exhibit at TTGX
+      parent: Get Involved
       weight: 1
+      url: /exhibit/
+      params:
+        type: link
+    - name: Sponsor TTGX
+      parent: Get Involved
+      weight: 2
+      url: /sponsors/
+      params:
+        type: link
+    - name: Partners & Press
+      parent: Get Involved
+      weight: 3
+      url: /partners/
+      params:
+        type: link
+    - name: Volunteers & Staff
+      parent: Get Involved
+      weight: 4
       url: /volunteers/
       params:
         type: link
     - name: About Us
-      parent: Info
-      weight: 2
+      parent: Get Involved
+      weight: 5
       url: /about-us/
       params:
         type: link
-    - name: News
-      parent: Info
-      weight: 3
+    - name: News & Giveaways
+      parent: Get Involved
+      weight: 6
       url: /news/
       params:
         type: link

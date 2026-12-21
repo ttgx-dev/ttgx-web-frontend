@@ -1,0 +1,38 @@
+slug: "dead-alive-games"
+title: "Dead Alive Games"
+link: "/exhibitors/details/dead-alive-games/"
+image: "exhibitors/dead-alive-games/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Family & Kids"
+description: "Dead Alive Games makes Omicron Protocol, Cyber Pet Quest, and Kittens in Space, accessible and imaginative tabletop games."
+websiteLabel: "Visit the Dead Alive Games website"
+website: "https://www.deadalivegames.com"
+bio: |
+  Since 2018, Dead Alive Games has aimed to design and publish high quality games that are inclusive and representative of the diverse gaming community they belong to.
+
+  They create bold, thematic games that combine accessible mechanics with imaginative worlds. Their lineup includes Omicron Protocol, Lunar Rush, Cyber Pet Quest, Lunar Skyline, Cat Rescue, and Kittens in Space, with solo play, cooperative adventures, and competitive strategy for gamers of all stripes.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/deadalivegames"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/deadalivegames"
+    icon: "instagram"
+  - title: "TikTok"
+    link: "https://www.tiktok.com/@deadalivegames"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Omicron Protocol"
+    link: "https://boardgamegeek.com/boardgame/249748/omicron-protocol"
+    image: "exhibitors/dead-alive-games/dead-alive-omicron-protocol.png"
+  - title: "Cyber Pet Quest"
+    link: "https://boardgamegeek.com/boardgame/389220/cyber-pet-quest"
+    image: "exhibitors/dead-alive-games/dead-alive-cyber-pet-quest.png"
+  - title: "Kittens in Space"
+    link: "https://boardgamegeek.com/boardgame/446480/kittens-in-space"
+    image: "exhibitors/dead-alive-games/dead-alive-kittens-in-space.jpg"

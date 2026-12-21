@@ -1,0 +1,31 @@
+slug: "featherstone-games"
+title: "Featherstone Games"
+link: "/exhibitors/details/featherstone-games/"
+image: "exhibitors/featherstone-games/logo.jpeg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Party & Casual"
+  - "Family & Kids"
+description: "Small box casual games that have outstanding art, scalable rules, and take less than an hour to play."
+websiteLabel: "Visit the Featherstone Games website"
+website: "https://featherstonegames.com"
+bio: |
+  Featherstone Games is a small board game publisher located in Minneapolis MN, focusing on small box casual games that have outstanding art, scalable rules, and take less than an hour to play.
+socials:
+  - title: "Instagram"
+    link: "https://www.instagram.com/featherstonegames/"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/featherstonegames"
+    icon: "facebook"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Winterhaven Woods"
+    link: "https://boardgamegeek.com/boardgame/339302/winterhaven-woods"
+    image: "exhibitors/featherstone-games/featherstone-winterhaven-woods.jpg"
+  - title: "Open Ocean"
+    link: "https://boardgamegeek.com/boardgame/308354/open-ocean"
+    image: "exhibitors/featherstone-games/featherstone-open-ocean.jpg"

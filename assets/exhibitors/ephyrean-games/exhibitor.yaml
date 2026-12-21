@@ -1,0 +1,37 @@
+slug: "ephyrean-games"
+title: "Ephyrean Games"
+link: "/exhibitors/details/ephyrean-games/"
+image: "exhibitors/ephyrean-games/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Party & Casual"
+description: "Ephyrean Games focuses on fast paced, simultaneous play styles with a touch of inspiration from video games."
+websiteLabel: "Visit the Ephyrean Games website"
+website: "https://www.ephyreangames.com"
+bio: |
+  Ephyrean Games is a small, solo owned business from Wade Piche. Based in Minnesota, Ephyrean Games focuses on fast paced, simultaneous play styles with a touch of inspiration from video games.
+socials:
+  - title: "Instagram"
+    link: "https://www.instagram.com/ephyreangames/"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/ephyreangames"
+    icon: "facebook"
+  - title: "Discord"
+    link: "https://discord.gg/bNkdeH35Kp"
+    icon: "discord"
+  - title: "Patreon"
+    link: "https://www.patreon.com/Wpiche"
+    icon: "link"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Aerodome: Rising Horizons"
+    link: "https://boardgamegeek.com/boardgame/345194/aerodome-rising-horizons"
+    image: "exhibitors/ephyrean-games/ephyrean-aerodome.jpeg"
+  - title: "Super Dice Battle"
+    link: "https://boardgamegeek.com/boardgame/395411/super-dice-battle"
+    image: "exhibitors/ephyrean-games/ephyrean-super-dice-battle.png"

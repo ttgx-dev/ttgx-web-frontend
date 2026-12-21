@@ -19,12 +19,10 @@
   const conversionContextSrc = dataset.conversionContextSrc || "";
   const conversionContextIntegrity = dataset.conversionContextIntegrity || "";
   const correlatorUrl = dataset.correlatorUrl || "";
-  const correlatorOptOutUrl = dataset.correlatorOptoutUrl || "";
   const ttePrefix = dataset.ttePrefix || "/conventions/twin-cities-tabletop-games-expo/";
 
   window.__ttgxAnalyticsConfig = {
     correlatorUrl: correlatorUrl,
-    correlatorOptOutUrl: correlatorOptOutUrl,
     ttePrefix: ttePrefix,
   };
 

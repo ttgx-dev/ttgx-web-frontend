@@ -1,0 +1,43 @@
+slug: "adams-apple-games"
+title: "Adam's Apple Games"
+link: "/exhibitors/details/adams-apple-games/"
+image: "exhibitors/adams-apple-games/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Family & Kids"
+description: "Adam's Apple Games makes Planet Unknown, Thrive, and Swordcrafters, strategic tabletop games for a range of players."
+websiteLabel: "Visit the Adam's Apple Games website"
+website: "https://adamsapplegames.com"
+youtube: "q6_FMeOmPUk"
+bio: |
+  Independent board game publisher located in Minneapolis, MN. Creators of Defenders of the Dictionary, Gnomeville, Tatsumi, Planet Unknown, Thrive, Four Humours, Swordcrafters, Truck Off, and much more!
+
+  We love making board games with stunning table presence and creative components that satisfy a wide variety of players, from competitive to cooperative, solo to large group, and families to gamer groups.
+socials:
+  - title: "Twitter/X"
+    link: "https://twitter.com/adamsapplegames"
+    icon: "twitter"
+  - title: "Instagram"
+    link: "https://instagram.com/adamsapplegames"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://facebook.com/adamsapplegames"
+    icon: "facebook"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@AdamsAppleGames"
+    icon: "youtube"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Planet Unknown"
+    link: "https://boardgamegeek.com/boardgame/258779/planet-unknown"
+    image: "exhibitors/adams-apple-games/adams-apple-planet-unknown.jpg"
+  - title: "Thrive"
+    link: "https://boardgamegeek.com/boardgame/250725/thrive"
+    image: "exhibitors/adams-apple-games/adams-apple-thrive.png"
+  - title: "Swordcrafters"
+    link: "https://boardgamegeek.com/boardgame/243994/swordcrafters"
+    image: "exhibitors/adams-apple-games/adams-apple-swordcrafters.png"
