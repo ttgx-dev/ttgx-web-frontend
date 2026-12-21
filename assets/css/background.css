@@ -1,5 +1,5 @@
 /* Compiled background wallpaper (eliminates inline <style> in head-end.html for strict CSP) */
-{{- with resources.Get "images/background.webp" | fingerprint }}
+{{- with resources.Get "images/background.svg" | minify | fingerprint }}
 body {
   background-image: url("{{ .RelPermalink }}");
 }
