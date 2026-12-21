@@ -24,7 +24,7 @@ faqs:
   April 16–18, 2027 | Minneapolis Area (Brooklyn Center, MN)
 {{< /hextra/hero-subtitle >}}
 
-{{< asset-image image="images/banner-wide.webp" alt="Board game boxes featured at Twin Cities Tabletop Games Expo in Minnesota" fetchpriority="high" >}}
+{{< asset-image image="images/banner-wide.webp" alt="Exhibitor board games featured at Twin Cities Tabletop Games Expo, including Planet Unknown, Witches' Quarrel, NecroMansters, Sprocketforge, Lost Ruins of Arnak, River of Gold, Earthborne Rangers, and Lunar Rush" fetchpriority="high" >}}
 
 {{< hero-actions >}}
 

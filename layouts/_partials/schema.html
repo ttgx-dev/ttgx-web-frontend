@@ -33,9 +33,13 @@
 -}}
 
 {{- if .IsHome -}}
-  {{- $eventImage := "" -}}
-  {{- with resources.Get "images/banner-wide.webp" | fingerprint -}}
-    {{- $eventImage = .Permalink -}}
+  {{- $eventImages := slice -}}
+  {{- with resources.Get "images/banner-wide.webp" -}}
+    {{- $hero16x9 := .Fill "1020x574 Center q80 webp" | fingerprint -}}
+    {{- $hero4x3 := .Fill "765x574 Center q80 webp" | fingerprint -}}
+    {{- $hero1x1 := .Fill "574x574 Center q80 webp" | fingerprint -}}
+    {{- $heroOrig := . | fingerprint -}}
+    {{- $eventImages = slice $hero16x9.Permalink $hero4x3.Permalink $hero1x1.Permalink $heroOrig.Permalink -}}
   {{- end -}}
   {{- $offers := slice -}}
   {{- range (slice "one_day" "three_day_base" "three_day_deluxe" "three_day_all_in") -}}
@@ -89,7 +93,7 @@
     "description" $eventDesc
     "keywords" "board game events, Minnesota board game events, Twin Cities board game convention, Minneapolis tabletop gaming event, board game expo"
     "url" .Permalink
-    "image" (slice $eventImage)
+    "image" $eventImages
     "startDate" $eventData.startDate
     "endDate" $eventData.endDate
     "eventStatus" "https://schema.org/EventScheduled"
