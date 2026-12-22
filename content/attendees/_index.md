@@ -1,7 +1,7 @@
 ---
 title: Attendees
 seoTitle: Attendee Guide, Hours, Hotel & Dining - Twin Cities Tabletop Games Expo (2027)
-description: "Plan your visit to Twin Cities Tabletop Games Expo in Minneapolis Area (Brooklyn Center, MN): badge prices, Registration hours, free parking, connected $145 Embassy Suites hotel, food & dining, accessibility, and policies."
+description: "Plan your visit to Twin Cities Tabletop Games Expo in Brooklyn Center, MN: badge prices, Registration hours, free parking, connected $145 Embassy Suites hotel, food & dining, accessibility, and policies."
 toc: false
 type: blog
 faqs:

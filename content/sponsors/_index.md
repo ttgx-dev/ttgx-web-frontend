@@ -1,7 +1,7 @@
 ---
 title: Sponsor TTGX 2027
 seoTitle: Sponsor TTGX 2027 - Packages & À La Carte Options | Twin Cities Tabletop Games Expo
-description: Partner with Twin Cities Tabletop Games Expo (April 16-18, 2027) in Minneapolis Area, MN. Modular sponsorship packages ($1,000-$2,000), à la carte signage ($100-$1,500), and in-kind demo opportunities.
+description: Partner with Twin Cities Tabletop Games Expo (April 16-18, 2027) in Brooklyn Center, MN. Modular sponsorship packages ($1,000-$2,000), à la carte signage ($100-$1,500), and in-kind demo opportunities.
 toc: false
 type: blog
 ---

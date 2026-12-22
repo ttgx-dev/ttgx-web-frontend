@@ -14,7 +14,7 @@ Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027) is committed to we
 | :--- | :--- |
 | **Companion / PCA Badge** | **Free** Companion or Personal Care Assistant badge. Email us ahead of time or ask at Registration |
 | **ADA Check-In Lane** | **Free seated priority ADA pickup lane** at Registration (opens 10:00 AM Friday, 2 hrs before doors) |
-| **Venue & Aisles** | Single-level Heritage Center with step-free entrances, accessible restrooms/parking & 60"+ aisles |
+| **Venue & Aisles** | Heritage Center with step-free entrances, elevator, accessible restrooms/parking & 60"+ aisles |
 | **Metro Mobility Drop-Off** | Direct drop-off at the **main front entrance door** of the Heritage Center |
 | **Mobility Strollers** | Standard strollers are not permitted on the floor, with an **explicit exception for medical/mobility strollers** |
 | **Connected Hotel ADA Rooms** | Embassy Suites (group code **CES90K**) offers ADA rooms. Call the front desk at **(763) 560-2700** after booking for specific features |

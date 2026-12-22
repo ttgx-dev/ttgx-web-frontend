@@ -10,7 +10,7 @@ faqs:
   - q: What exact time does the TTGX 2027 event schedule publish and registration open?
     a: The 2027 schedule publishes February 17, 2027 at 7:00 PM CT. 3-Day All-In early event registration opens February 19, 2027 at 7:00 PM CT, and general event registration opens February 26, 2027 at 7:00 PM CT via Tabletop.Events.
   - q: How does the 1,000+ Game Library work?
-    a: The library is open during all Open Play hours with no extra fee and no ID collateral. Just scan your TTGX badge to check out a game. There is no strict checkout time limit, but games must be returned before closing each night (no overnight checkout).
+    a: The library is open during all Open Play hours with no extra fee. There is no strict checkout time limit, but games must be returned before closing each night (no overnight checkout).
   - q: Can I attend TTGX board game events as a solo player or beginner?
     a: Yes! Learn-to-Play sessions teach rules from scratch, and open-play tables plus our Discord LFG channels make it easy for solo attendees and first-time visitors to join a game.
   - q: How do Event Hosts earn a badge refund?
@@ -32,7 +32,7 @@ Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library
 
 ## 1,000+ Game Library {#game-library}
 
-Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just scan your TTGX badge at the desk, with **no ID collateral required** and no strict hourly timer (just return games promptly and before closing each night; no overnight checkouts).
+Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just grab a game at the desk, with no strict hourly timer (just return games promptly and before closing each night; no overnight checkouts).
 
 {{< cards cols="1" >}}
   {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the full game library collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
