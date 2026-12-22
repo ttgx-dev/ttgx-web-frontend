@@ -19,6 +19,10 @@ caches:
 
 markup:
   goldmark:
+    extensions:
+      typographer:
+        enDash: "-"
+        emDash: "-"
     renderer:
       unsafe: false
   highlight:

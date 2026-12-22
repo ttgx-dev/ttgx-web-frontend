@@ -34,7 +34,7 @@ body:
     id: bio
     attributes:
       label: Exhibitor Description / Bio
-      description: 1–3 paragraphs describing the studio and what they are bringing to TTGX.
+      description: 1-3 paragraphs describing the studio and what they are bringing to TTGX.
     validations:
       required: true
   - type: input

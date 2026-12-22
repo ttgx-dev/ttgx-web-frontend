@@ -10,7 +10,7 @@ eventsEmail: events@ttgexpo.com
 # early_bird | regular_sales | schedule_preview | reg_early | reg_open | kbyg_week | live_onsite | post_con
 phase: early_bird
 
-dates: April 16–18, 2027
+dates: April 16-18, 2027
 startDate: "2027-04-16T12:00:00-05:00"
 endDate: "2027-04-18T16:00:00-05:00"
 

@@ -21,4 +21,4 @@ TTGX is organized by Trove Expo Group, LLC. Founded by Jeremy Geenen, Thomas Hag
 
 {{< organizer-credentials >}}
 
-{{< badge-cta heading="Join Us April 16–18, 2027" secondaryText="Explore Events" secondaryLink="/events/" >}}
+{{< badge-cta heading="Join Us April 16-18, 2027" secondaryText="Explore Events" secondaryLink="/events/" >}}

@@ -6,7 +6,7 @@ toc: false
 type: blog
 ---
 
-If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS), or help organize a local board game club or convention, we'd love to partner with you for **TTGX 2027 (April 16–18, 2027)**.
+If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS), or help organize a local board game club or convention, we'd love to partner with you for **TTGX 2027 (April 16-18, 2027)**.
 
 ## Media & Content Creator Passes
 
@@ -16,7 +16,7 @@ Accredited media and creators also receive early Exhibit Hall access during our 
 
 ## FLGS, Board Game Clubs & Peer Conventions
 
-Want to share TTGX with your store regulars or gaming group? We offer **free 11"×17" posters and flyers**, a **trackable 10% referral discount code** for your customers or club members, **1–2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
+Want to share TTGX with your store regulars or gaming group? We offer **free 11"×17" posters and flyers**, a **trackable 10% referral discount code** for your customers or club members, **1-2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
 
 Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request posters, a referral code, or a Community Table spot.
 
@@ -24,7 +24,7 @@ Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request posters
 
 | Field | Details |
 | :--- | :--- |
-| **Event & Dates** | Twin Cities Tabletop Games Expo (TTGX 2027) · **April 16–18, 2027** |
+| **Event & Dates** | Twin Cities Tabletop Games Expo (TTGX 2027) · **April 16-18, 2027** |
 | **Venue & Hotel** | Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430) · Free parking · Connected Embassy Suites at \$145/night |
 | **Highlights** | 13,000 sq ft Exhibit Hall with {{< exhibitor-count >}} publishers (*Chip Theory Games*, *Office Dog Games*, *Earthborne Games*, *Adam's Apple Games*, *Speedrobo Games*), **1,000+ Game Library**, Learn-to-Plays, tournaments, TTRPGs & \$1,500 in giveaways |
 | **Admission** | Single-day badges from {{< badge-price "one_day" "amount" >}}; 3-Day Base {{< badge-price "three_day_base" >}} (incl. TTE fee; + MN tax; kids 6 & under free) |

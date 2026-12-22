@@ -48,7 +48,7 @@ def update_badges_json() -> None:
         tier.pop("originalPrice", None)
         tier.pop("priceLabel", None)
         for offer in tier.get("schemaOffers", []):
-            offer["name"] = offer["name"].replace(" — Early Bird", "")
+            offer["name"] = offer["name"].replace(" - Early Bird", "")
             offer["price"] = tier["regularPriceNumeric"]
             offer.pop("validThrough", None)
 

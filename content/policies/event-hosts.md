@@ -33,7 +33,7 @@ This policy applies to all TTGX Event Hosts, Game Masters (GMs), facilitators, a
 ### Early vs. Late Submission Deadlines (TTGX 2027)
 
 - **Early Submissions Close (January 22, 2027):** Approved events submitted on or before January 22 are **guaranteed inclusion in the February 17, 2027 schedule preview** and receive **priority table assignment** ahead of the main attendee signup rush.
-- **Late Submissions Close (March 19, 2027):** Events submitted after January 22 are scheduled on a **space-available basis** and will miss the initial February 17–26 signup rush.
+- **Late Submissions Close (March 19, 2027):** Events submitted after January 22 are scheduled on a **space-available basis** and will miss the initial February 17-26 signup rush.
 
 ### Event Accuracy, Age Ratings, and Safety Tools
 

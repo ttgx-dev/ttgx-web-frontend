@@ -15,16 +15,16 @@ Welcome to **TTGX 2027**! This quick-reference operations guide covers what conf
 | **Shared Booth Requests Due** | **March 17, 2027** *(30 days prior)* | Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) for written approval of any booth-sharing partner |
 | **Minnesota Form ST19 Due** | **March 15, 2027** | Email completed MN Form ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) *(required before setup)* |
 | **Hotel Block Cutoff (CES90K)** | **March 17, 2027 · 12:00 PM CT** | Reserve connected Embassy Suites at \$145/night + tax (zero resort fee, free breakfast/parking) |
-| **Move-In & Setup** | **Friday, April 16 · 6:00 AM – 12:00 PM** | Check in by **10:00 AM**; show-ready by **11:45 AM** |
-| **Move-Out & Teardown** | **Sunday, April 18 · 4:00 PM – 10:00 PM** | No packing or teardown before **4:00 PM** |
+| **Move-In & Setup** | **Friday, April 16 · 6:00 AM - 12:00 PM** | Check in by **10:00 AM**; show-ready by **11:45 AM** |
+| **Move-Out & Teardown** | **Sunday, April 18 · 4:00 PM - 10:00 PM** | No packing or teardown before **4:00 PM** |
 
 ## Loading Dock, Hours & Overnight Security
 
 - **Loading Dock:** South end of the Heritage Center off Earle Brown Dr (1 ground-level bay + 2 trailer bays; elevator available; minimum aisle width 60").
 - **Exhibitor Access Hours:** Exhibitors may enter **1 hour before** and stay **1 hour after** public Exhibit Hall hours:
-  - **Friday:** Public 12:00 PM – 6:00 PM (Exhibitors 6:00 AM – 7:00 PM)
-  - **Saturday:** Public 10:00 AM – 6:00 PM (Exhibitors 9:00 AM – 7:00 PM)
-  - **Sunday:** Public 10:00 AM – 4:00 PM (Exhibitors 9:00 AM – 10:00 PM teardown)
+  - **Friday:** Public 12:00 PM - 6:00 PM (Exhibitors 6:00 AM - 7:00 PM)
+  - **Saturday:** Public 10:00 AM - 6:00 PM (Exhibitors 9:00 AM - 7:00 PM)
+  - **Sunday:** Public 10:00 AM - 4:00 PM (Exhibitors 9:00 AM - 10:00 PM teardown)
 - **Overnight Security:** Exhibit Hall doors are locked and secured overnight.
 
 ## Power, Internet, Shipping & Displays

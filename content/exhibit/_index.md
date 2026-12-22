@@ -1,12 +1,12 @@
 ---
 title: Exhibit at TTGX 2027
 seoTitle: Exhibit at TTGX 2027 - Booth Pricing, Specs & Load-In | Twin Cities Tabletop Games Expo
-description: Exhibit at Twin Cities Tabletop Games Expo (April 16–18, 2027) in Minneapolis Area (Brooklyn Center, MN). Transparent booth pricing ($250–$900), ground-level load-in, inclusions, and mandatory MN Form ST19 info.
+description: Exhibit at Twin Cities Tabletop Games Expo (April 16-18, 2027) in Minneapolis Area (Brooklyn Center, MN). Transparent booth pricing ($250-$900), ground-level load-in, inclusions, and mandatory MN Form ST19 info.
 toc: false
 type: blog
 ---
 
-Get your board games, TTRPGs, and tabletop creations directly into the hands of Midwest gamers in our **13,000 sq ft Exhibit Hall** at the Heritage Center of Brooklyn Center (**April 16–18, 2027**), alongside {{< exhibitor-count >}} confirmed publishers, indie designers, and creators.
+Get your board games, TTRPGs, and tabletop creations directly into the hands of Midwest gamers in our **13,000 sq ft Exhibit Hall** at the Heritage Center of Brooklyn Center (**April 16-18, 2027**), alongside {{< exhibitor-count >}} confirmed publishers, indie designers, and creators.
 
 {{< hextra/hero-button text="Apply to Exhibit on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
 
@@ -27,9 +27,9 @@ Every **100 sq ft** of contracted booth space includes **one 8'×30" table**, **
 | Detail | TTGX 2027 Spec |
 | :--- | :--- |
 | **Loading Dock & Access** | South end off Earle Brown Dr (1 ground-level bay + 2 trailer bays, elevator, free parking, 60"+ aisles) |
-| **Move-In / Setup** | **Fri, Apr 16, 6:00 AM – 12:00 PM** *(no Thu move-in; check in by 10:00 AM, show-ready 11:45 AM)* |
-| **Exhibit Hall Public Hours** | Fri 12–6 PM, Sat 10 AM–6 PM, Sun 10 AM–4 PM *(exhibitors enter 1 hr early / stay 1 hr late)* |
-| **Move-Out / Teardown** | **Sun, Apr 18, 4:00 PM – 10:00 PM** *(no early teardown before 4:00 PM)* |
+| **Move-In / Setup** | **Fri, Apr 16, 6:00 AM - 12:00 PM** *(no Thu move-in; check in by 10:00 AM, show-ready 11:45 AM)* |
+| **Exhibit Hall Public Hours** | Fri 12-6 PM, Sat 10 AM-6 PM, Sun 10 AM-4 PM *(exhibitors enter 1 hr early / stay 1 hr late)* |
+| **Move-Out / Teardown** | **Sun, Apr 18, 4:00 PM - 10:00 PM** *(no early teardown before 4:00 PM)* |
 | **Overnight Security** | Exhibit Hall doors are locked and secured overnight |
 | **Power, Wi-Fi & Shipping** | Free general Wi-Fi (cellular hotspot recommended for POS); 20A/120V power ~\$100 advance / \$150 on-site; advance packages accepted up to 3 days prior (~1 pallet limit) |
 

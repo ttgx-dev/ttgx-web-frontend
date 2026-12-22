@@ -24,12 +24,12 @@ Minnesota and the Twin Cities have board game events going on all year, from win
 
 | Event, Dates & Location | Focus |
 | --- | --- |
-| **Protospiel MN** (Jan 22–24, 2027, Bloomington, MN) | Playtesting unpublished board game prototypes |
-| **Castle Con** (Jan 29–31, 2027, Rochester, MN) | Open library, RPGs, tournaments, and charity auction |
-| **2D Con Unplugged** (Feb 5–7, 2027, Bloomington, MN) | Tabletop-only open play, RPGs, TCGs, and miniatures |
-| **Con of the North** (Feb 12–14, 2027, Bloomington, MN) | Scheduled TTRPGs, board games, and miniatures |
-| **[Twin Cities Tabletop Games Expo (TTGX)](/)** (**Apr 16–18, 2027, Brooklyn Center, MN**) | **{{< exhibitor-count >}} exhibitors, 1,000+ game library, and scheduled events** |
-| **2D Con** (Aug 20–22, 2027, Bloomington, MN) | Video games, arcades, Indie Island, and tabletop room |
+| **Protospiel MN** (Jan 22-24, 2027, Bloomington, MN) | Playtesting unpublished board game prototypes |
+| **Castle Con** (Jan 29-31, 2027, Rochester, MN) | Open library, RPGs, tournaments, and charity auction |
+| **2D Con Unplugged** (Feb 5-7, 2027, Bloomington, MN) | Tabletop-only open play, RPGs, TCGs, and miniatures |
+| **Con of the North** (Feb 12-14, 2027, Bloomington, MN) | Scheduled TTRPGs, board games, and miniatures |
+| **[Twin Cities Tabletop Games Expo (TTGX)](/)** (**Apr 16-18, 2027, Brooklyn Center, MN**) | **{{< exhibitor-count >}} exhibitors, 1,000+ game library, and scheduled events** |
+| **2D Con** (Aug 20-22, 2027, Bloomington, MN) | Video games, arcades, Indie Island, and tabletop room |
 
 ## Protospiel MN (January 22-24, 2027, Bloomington, MN)
 [Protospiel MN](https://tabletop.events/conventions/protospiel-mn-2027) is a winter playtesting weekend at the DoubleTree by Hilton Minneapolis Airport where players sit down directly with local and visiting designers to test unpublished board game prototypes. Playtester badges start at \$20 for the whole weekend. Keep in mind there are no published games to play, only prototypes and giving feedback on them. Casual gamers are welcome as long as you know what you are getting into.

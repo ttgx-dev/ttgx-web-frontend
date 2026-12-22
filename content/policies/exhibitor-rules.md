@@ -11,7 +11,7 @@ toc: false
 
 ## 1. Purpose and Scope
 
-These Exhibitor Rules & Policies ("Policies") apply to all exhibitors, their staff, contractors, and approved assistants participating in Twin Cities Tabletop Games Expo (**TTGX**, April 16–18, 2027). By submitting an exhibitor application and/or checking in on-site, the exhibitor agrees to comply with these Policies, the [TTGX Code of Conduct](/policies/code-of-conduct/), and all venue safety rules.
+These Exhibitor Rules & Policies ("Policies") apply to all exhibitors, their staff, contractors, and approved assistants participating in Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027). By submitting an exhibitor application and/or checking in on-site, the exhibitor agrees to comply with these Policies, the [TTGX Code of Conduct](/policies/code-of-conduct/), and all venue safety rules.
 
 ## 2. Show Management Authority
 
@@ -46,21 +46,21 @@ Exhibitors select their booth location during the February 2027 booth selection 
 All cancellations must be submitted in writing to [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Timing is based on the first official day of TTGX (Friday, April 16, 2027):
 
 - **On or before January 15, 2027 (>90 days prior):** Refund issued minus any non-refundable processing fees.
-- **January 16 – February 15, 2027 (90–60 days prior):** 50% cancellation fee (TTGX retains 50% of booth fees).
+- **January 16 - February 15, 2027 (90-60 days prior):** 50% cancellation fee (TTGX retains 50% of booth fees).
 - **February 16, 2027 or later (within 60 days):** No refunds.
 
 ## 8. Exhibitor Check-In, Move-In, and Move-Out
 
 **Exhibit Hall Public Hours:**
 
-- Friday, April 16, 2027: 12:00 PM – 6:00 PM
-- Saturday, April 17, 2027: 10:00 AM – 6:00 PM
-- Sunday, April 18, 2027: 10:00 AM – 4:00 PM
+- Friday, April 16, 2027: 12:00 PM - 6:00 PM
+- Saturday, April 17, 2027: 10:00 AM - 6:00 PM
+- Sunday, April 18, 2027: 10:00 AM - 4:00 PM
 
 Exhibitors may enter one (1) hour before and remain one (1) hour after public Exhibit Hall hours.
 
-- **Move-in / Setup:** Friday, April 16, 2027, 6:00 AM – 12:00 PM. Check in by **10:00 AM** and be show-ready by **11:45 AM**. Unclaimed booths after 10:00 AM without prior arrangement may be reassigned without refund.
-- **Move-out / Teardown:** Sunday, April 18, 2027, 4:00 PM – 10:00 PM. **No teardown or packing may begin before 4:00 PM.**
+- **Move-in / Setup:** Friday, April 16, 2027, 6:00 AM - 12:00 PM. Check in by **10:00 AM** and be show-ready by **11:45 AM**. Unclaimed booths after 10:00 AM without prior arrangement may be reassigned without refund.
+- **Move-out / Teardown:** Sunday, April 18, 2027, 4:00 PM - 10:00 PM. **No teardown or packing may begin before 4:00 PM.**
 
 ## 9. Booth Staffing and Conduct in the Hall
 
