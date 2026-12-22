@@ -6,7 +6,7 @@ toc: false
 type: blog
 ---
 
-Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16–18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 2,000+ Game Library, and {{< exhibitor-count >}} confirmed exhibitors).
+Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16–18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 1,000+ Game Library, and {{< exhibitor-count >}} confirmed exhibitors).
 
 Join founding Year-1 Official Sponsors **Office Dog Games** and **Speedrobo Games**. Every official sponsor receives prominent placement on our website, social and newsletter shoutouts, priority booth selection within their deposit group, and a post-event Sponsor Impact summary.
 

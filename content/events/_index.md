@@ -1,15 +1,15 @@
 ---
 title: Events
 seoTitle: Twin Cities & Minneapolis Board Game Events (2027) | TTGX
-description: Scheduled board game events, Learn-to-Play sessions, tournaments, TTRPGs, 2,000+ game library rules, Tabletop.Events signup timeline (7 PM CT), and Event Host 32-player-hour badge refunds at TTGX 2027.
+description: Scheduled board game events, Learn-to-Play sessions, tournaments, TTRPGs, 1,000+ game library rules, Tabletop.Events signup timeline (7 PM CT), and Event Host 32-player-hour badge refunds at TTGX 2027.
 toc: false
 type: blog
 faqs:
   - q: Do scheduled board game events cost extra at TTGX?
-    a: Scheduled board game events are included with your TTGX badge by default, along with open gaming from the 2,000+ game library. Some events may charge a small pre-approved fee to cover take-home materials or kits.
+    a: Scheduled board game events are included with your TTGX badge by default, along with open gaming from the 1,000+ game library. Some events may charge a small pre-approved fee to cover take-home materials or kits.
   - q: What exact time does the TTGX 2027 event schedule publish and registration open?
     a: The 2027 schedule publishes February 17, 2027 at 7:00 PM CT. 3-Day All-In early event registration opens February 19, 2027 at 7:00 PM CT, and general event registration opens February 26, 2027 at 7:00 PM CT via Tabletop.Events.
-  - q: How does the 2,000+ Game Library work?
+  - q: How does the 1,000+ Game Library work?
     a: The library is open during all Open Play hours with no extra fee and no ID collateral. Just scan your TTGX badge to check out a game. There is no strict checkout time limit, but games must be returned before closing each night (no overnight checkout).
   - q: Can I attend TTGX board game events as a solo player or beginner?
     a: Yes! Learn-to-Play sessions teach rules from scratch, and open-play tables plus our Discord LFG channels make it easy for solo attendees and first-time visitors to join a game.
@@ -17,7 +17,7 @@ faqs:
     a: Event Hosts who run at least 32 eligible player-hours (max seats × hours) earn a post-convention refund up to a 3-Day Base badge ($50 plus applicable taxes and fees, with the 6% processing fee waived), automatically verified and issued within 30 days after the expo.
 ---
 
-Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [2,000+ game library](#game-library), Twin Cities Tabletop Games Expo (**TTGX**) hosts three days of **scheduled board game events** in Brooklyn Center, MN (**April 16–18, 2027**). Events are hosted by attendees, exhibitors, and local tabletop groups, and are included with admission by default.
+Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library](#game-library), Twin Cities Tabletop Games Expo (**TTGX**) hosts three days of **scheduled board game events** in Brooklyn Center, MN (**April 16–18, 2027**). Events are hosted by attendees, exhibitors, and local tabletop groups, and are included with admission by default.
 
 ## Event Types
 
@@ -30,12 +30,12 @@ Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [2,000+ game library
   {{< card title="Giveaways & Community Events" subtitle="Community-led tabletop activities and $1,500 in board game giveaway drawings." >}}
 {{< /cards >}}
 
-## 2,000+ Game Library {#game-library}
+## 1,000+ Game Library {#game-library}
 
-Every TTGX badge includes open-play tables and unlimited access to our **2,000+ game library** during all Open Play hours (**Fri 12 PM–12 AM**, **Sat 8 AM–12 AM**, **Sun 8 AM–4 PM**). Just scan your TTGX badge at the desk, with **no ID collateral required** and no strict hourly timer (just return games promptly and before closing each night; no overnight checkouts).
+Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM–12 AM**, **Sat 8 AM–12 AM**, **Sun 8 AM–4 PM**). Just scan your TTGX badge at the desk, with **no ID collateral required** and no strict hourly timer (just return games promptly and before closing each night; no overnight checkouts).
 
 {{< cards cols="1" >}}
-  {{< card title="Browse the 2,000+ Game Library" subtitle="Preview the full game library collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
+  {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the full game library collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
 {{< /cards >}}
 
 ## How Tabletop.Events Works {#how-to-register}
@@ -72,7 +72,7 @@ Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG for
 | **Early Close (Jan 22, 2027)** | Guarantees inclusion in the **Feb 17 schedule preview** & priority table assignment |
 | **Late Close (Mar 19, 2027)** | Scheduled space-available after the initial signup rush |
 | **Player No-Shows** | Protected: showing up prepared earns full scheduled player-hours regardless of turnout |
-| **Game Copies** | Plan to bring your own copy; best-effort holds from the 2,000+ library available on request |
+| **Game Copies** | Plan to bring your own copy; best-effort holds from the 1,000+ library available on request |
 | **Paid Materials & Safety Tools** | Paid kits allowed with advance approval (collected via TTE, disbursed post-con); TTRPG safety tools encouraged |
 
 {{< hextra/hero-button text="Submit an Event on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events" >}}

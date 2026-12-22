@@ -1,7 +1,7 @@
 ---
 title: First-Timer & Solo Gamer Guide
 seoTitle: First-Timer & Solo Gamer Guide - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: Everything you need for your first Twin Cities Tabletop Games Expo, including attending solo, Learn-to-Play sessions, the 2,000+ Game Library, Discord LFG, what to pack, and weekend tips.
+description: Everything you need for your first Twin Cities Tabletop Games Expo, including attending solo, Learn-to-Play sessions, the 1,000+ Game Library, Discord LFG, what to pack, and weekend tips.
 toc: false
 type: blog
 ---
@@ -13,7 +13,7 @@ First tabletop gaming convention, or thinking about coming solo? Plenty of Twin 
 {{< cards cols="2" >}}
   {{< card title="Learn-to-Play Events" subtitle="Hosts and publishers teach rules from scratch. Sign up Feb 26 at 7 PM CT (Feb 19 for All-In)." link="/events/" >}}
   {{< card title="Exhibit Hall Demos" subtitle="Walk up to any of our {exhibitor_count} Midwest & national publisher booths and ask for a quick hands-on demo." link="/exhibitors/" >}}
-  {{< card title="2,000+ Game Library" subtitle="Scan your badge (no ID collateral), grab a game, and find an open table." link="/events/#game-library" >}}
+  {{< card title="1,000+ Game Library" subtitle="Scan your badge (no ID collateral), grab a game, and find an open table." link="/events/#game-library" >}}
   {{< card title="Discord Community LFG" subtitle="Say hi, put together pickup games, and meet local gamers ahead of April." link="https://discord.gg/TGdS4Sff" >}}
 {{< /cards >}}
 

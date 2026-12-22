@@ -21,10 +21,10 @@ faqs:
 
 Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16–18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
 
-Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
+Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **1,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
 
 {{< cards cols="3" >}}
-  {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 2,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
+  {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 1,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
   {{< card title="Accessibility & Inclusion" subtitle="Free Companion/PCA badges, seated ADA check-in, and venue details." icon="heart" link="/accessibility/" >}}
   {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
 {{< /cards >}}
@@ -34,7 +34,7 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 | Area | Friday, Apr 16 | Saturday, Apr 17 | Sunday, Apr 18 |
 | :--- | :--- | :--- | :--- |
 | **Registration & Badge Pickup (Will Call)** | **10:00 AM** – 12:00 AM | 8:00 AM – 12:00 AM | 8:00 AM – 4:00 PM |
-| **Open Gaming & 2,000+ Game Library** | 12:00 PM – 12:00 AM | 8:00 AM – 12:00 AM | 8:00 AM – 4:00 PM |
+| **Open Gaming & 1,000+ Game Library** | 12:00 PM – 12:00 AM | 8:00 AM – 12:00 AM | 8:00 AM – 4:00 PM |
 | **Exhibit Hall** | 12:00 PM – 6:00 PM | 10:00 AM – 6:00 PM | 10:00 AM – 4:00 PM |
 
 Registration opens **2 hours early on Friday at 10:00 AM CT** so you can pick up your badge and merch before doors open at noon. Walk-up badges are available on-site (**card only; no cash**), subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.

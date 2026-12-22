@@ -44,9 +44,9 @@ Event Hosts must ensure event listings are accurate, including:
 - Required materials (if any) and any TTGX-approved materials fee.
 - **TTRPG Safety Tools:** Table safety tools (such as the X-Card or Lines & Veils) are **encouraged** for TTRPG sessions, though not required.
 
-### 2,000+ Game Library Copy Holds
+### 1,000+ Game Library Copy Holds
 
-Event Hosts should plan to **bring their own copy** of the game they are running. TTGX and our library partners support **best-effort holds** from the 2,000+ Game Library when requested in advance, but library copy availability cannot be guaranteed for scheduled events.
+Event Hosts should plan to **bring their own copy** of the game they are running. TTGX and our library partners support **best-effort holds** from the 1,000+ Game Library when requested in advance, but library copy availability cannot be guaranteed for scheduled events.
 
 ## 4. General Expectations for Event Hosts
 

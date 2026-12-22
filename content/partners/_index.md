@@ -26,6 +26,6 @@ Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request posters
 | :--- | :--- |
 | **Event & Dates** | Twin Cities Tabletop Games Expo (TTGX 2027) · **April 16–18, 2027** |
 | **Venue & Hotel** | Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430) · Free parking · Connected Embassy Suites at \$145/night |
-| **Highlights** | 13,000 sq ft Exhibit Hall with {{< exhibitor-count >}} publishers (*Chip Theory Games*, *Office Dog Games*, *Earthborne Games*, *Adam's Apple Games*, *Speedrobo Games*), **2,000+ Game Library**, Learn-to-Plays, tournaments, TTRPGs & \$1,500 in giveaways |
+| **Highlights** | 13,000 sq ft Exhibit Hall with {{< exhibitor-count >}} publishers (*Chip Theory Games*, *Office Dog Games*, *Earthborne Games*, *Adam's Apple Games*, *Speedrobo Games*), **1,000+ Game Library**, Learn-to-Plays, tournaments, TTRPGs & \$1,500 in giveaways |
 | **Admission** | Single-day badges from {{< badge-price "one_day" "amount" >}}; 3-Day Base {{< badge-price "three_day_base" >}} (incl. TTE fee; + MN tax; kids 6 & under free) |
 | **Produced By & Contact** | Trove Expo Group, LLC (Jeremy Geenen, Thomas Hagen & Trevor Kirchner) · [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) |
