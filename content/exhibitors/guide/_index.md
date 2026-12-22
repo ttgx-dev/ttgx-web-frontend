@@ -32,6 +32,6 @@ Welcome to **TTGX 2027**! This quick-reference operations guide covers what conf
 - **Wi-Fi & POS:** Free general venue Wi-Fi is provided; bring a cellular hotspot backup for POS devices. Wired drops are available by custom Heritage Center quote.
 - **Electrical:** 20A/120V drop (\$100 advance / \$150 on-site per published Heritage Center rates; current 2027 order form shared via exhibitor email).
 - **Advance Packages:** Accepted by Heritage Center up to **3 days prior** with advance notice and size (limited pallet space, ~1 pallet). Contact [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) for pallet drayage options.
-- **Display & Merch Rules:** Max height 10 ft; nothing taped or nailed to walls or floors; stickers are permitted for sale; no generative AI art, counterfeit goods, or weapons.
+- **Display & Merch Rules:** Max height 10 ft; nothing taped or nailed to walls or floors; stickers are permitted for sale; no generative AI images, counterfeit goods, or weapons.
 
 Read the complete [Exhibitor Rules & Policies](/policies/exhibitor-rules/) or view [Sponsorship Upgrades](/sponsors/).

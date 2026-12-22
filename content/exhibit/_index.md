@@ -35,6 +35,6 @@ Every **100 sq ft** of contracted booth space includes **one 8'×30" table**, **
 
 ## Mandatory Minnesota Form ST19 & Exhibitor Rules
 
-Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** prior to move-in. Please email your PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup copies are also available at Friday check-in). TTGX prohibits generative AI artwork and counterfeit or bootleg merchandise in the Exhibit Hall.
+Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** prior to move-in. Please email your PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup copies are also available at Friday check-in). TTGX prohibits generative AI images and counterfeit or bootleg merchandise in the Exhibit Hall.
 
 Read our [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accepted Exhibitor Ops Guide](/exhibitors/guide/), or printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing). Want extra visibility? Check out our [2027 Sponsorship Packages](/sponsors/) or email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).

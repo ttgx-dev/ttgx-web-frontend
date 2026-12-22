@@ -21,7 +21,7 @@ faqs:
 
 Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16–18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
 
-Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library powered by 2D Con** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
+Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **2,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
 
 {{< cards cols="3" >}}
   {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 2,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}

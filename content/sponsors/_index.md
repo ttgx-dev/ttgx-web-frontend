@@ -19,7 +19,7 @@ Join founding Year-1 Official Sponsors **Office Dog Games** and **Speedrobo Game
 
 ## À La Carte Sponsorship Options
 
-*Sponsors provide print-ready artwork assets, and TTGX handles production and placement. In line with our [Exhibitor Rules](/policies/exhibitor-rules/), all sponsor artwork must be human-created with no generative AI art.*
+*Sponsors provide print-ready artwork assets, and TTGX handles production and placement. In line with our [Exhibitor Rules](/policies/exhibitor-rules/), all sponsor artwork must be human-created with no generative AI images.*
 
 | Option | Price | Details & Availability |
 | :--- | :--- | :--- |

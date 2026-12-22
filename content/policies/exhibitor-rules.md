@@ -1,7 +1,7 @@
 ---
 title: Exhibitor Rules & Policies
 seoTitle: Exhibitor Rules & Policies - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: "Official Exhibitor Rules & Policies for Twin Cities Tabletop Games Expo (TTGX 2027): booth specs, move-in/move-out, cancellation schedule, AI art & counterfeit ban, and mandatory Minnesota Form ST19."
+description: "Official Exhibitor Rules & Policies for Twin Cities Tabletop Games Expo (TTGX 2027): booth specs, move-in/move-out, cancellation schedule, AI images & counterfeit ban, and mandatory Minnesota Form ST19."
 summary: Booth standards, move-in/teardown hours, refund deadlines, AI/counterfeit bans, and mandatory MN Form ST19 compliance.
 policyVersion: "1.2"
 effectiveDate: "August 10, 2026"
@@ -84,7 +84,7 @@ TTGX may use exhibitor-submitted name, logo, and bio to promote TTGX and the exh
 
 ## 14. Prohibited Items and Family-Friendly Standards
 
-- **Generative AI Artwork Ban:** Exhibitors may not sell, display, or promote products containing artwork created or materially developed using generative artificial intelligence (including underpainting, compositing, backgrounds, or individual visual elements, even if later painted over or modified).
+- **Generative AI Images Ban:** Exhibitors may not sell, display, or promote products containing images created or materially developed using generative artificial intelligence (including underpainting, compositing, backgrounds, or individual visual elements, even if later painted over or modified).
 - **No Counterfeit or Unauthorized Goods:** Exhibitors may not sell counterfeit, bootleg, pirated, or otherwise unauthorized merchandise.
 - **No Weapons:** Weapons, weapon replicas, and weapon-looking items may not be sold or displayed in the Exhibit Hall.
 - **Family-Friendly Standards:** Nudity, drug paraphernalia, graphic violence, and mature content are prohibited in booth displays, demos, and promotional materials.

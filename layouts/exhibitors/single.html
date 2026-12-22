@@ -145,9 +145,7 @@
             {{- end }}
           {{- end -}}
 
-          {{- $oneDay := index site.Data.badges "one_day" -}}
-          {{- $startPrice := strings.TrimPrefix "From " ($oneDay.price | default "$22.38") -}}
-          {{- $ctaBody := printf "Visit %s and %d+ other exhibitors %s in %s. Badges start at %s (incl. TTE fee; + tax), include our %s game library and scheduled board game events, and are refundable (minus a %s processing fee) through %s." $ex.title (sub (len $allExhibitors) 1) $event.dates $event.venue.area $startPrice $event.stats.libraryGames $event.refund.fee $event.refund.deadline -}}
+          {{- $ctaBody := printf "Visit %s and %d+ other exhibitors %s in %s, plus our %s game library, scheduled board game events, and free parking." $ex.title (sub (len $allExhibitors) 1) $event.dates $event.venue.area $event.stats.libraryGames -}}
           {{- partial "badge-cta.html" (dict
             "heading" (printf "Meet %s at %s" $ex.title $event.shortName)
             "body" $ctaBody
