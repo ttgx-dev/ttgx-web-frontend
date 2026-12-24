@@ -1,0 +1,92 @@
+{{- $event := site.Data.event -}}
+{{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $cols := .Get "cols" | default "3" -}}
+{{- $label := .Get "label" | default "Featured giveaway games" -}}
+{{- $highlightCurrent := eq (.Get "highlightCurrent") "true" -}}
+{{- $eagerCount := int (.Get "eagerCount" | default "0") -}}
+{{- $currentGiveaway := "" -}}
+{{- if and $highlightCurrent $event.earlyBird.active -}}
+  {{- $currentGiveaway = $event.earlyBird.currentGiveaway | default "" -}}
+{{- end -}}
+
+{{- $gridClass := "ttgx-prize-grid not-prose" -}}
+{{- if eq $cols "4" -}}
+  {{- $gridClass = printf "%s ttgx-prize-grid--cols-4" $gridClass -}}
+{{- else -}}
+  {{- $gridClass = printf "%s ttgx-prize-grid--cols-3" $gridClass -}}
+{{- end -}}
+
+{{- $items := slice -}}
+{{- range (split .Inner "\n") -}}
+  {{- $line := strings.TrimSpace . -}}
+  {{- if $line -}}
+    {{- $parts := split $line "|" -}}
+    {{- if lt (len $parts) 2 -}}
+      {{- errorf "game-showcase shortcode line %q must be 'exhibitor-slug | Game Title [| Meta]'" $line -}}
+    {{- end -}}
+    {{- $slug := strings.TrimSpace (index $parts 0) -}}
+    {{- $gameTitle := strings.TrimSpace (index $parts 1) -}}
+    {{- $meta := "" -}}
+    {{- if ge (len $parts) 3 -}}
+      {{- $meta = strings.TrimSpace (index $parts 2) -}}
+    {{- end -}}
+    {{- $exMatches := where $allExhibitors "slug" $slug -}}
+    {{- if not $exMatches -}}
+      {{- errorf "game-showcase shortcode references unknown exhibitor slug %q" $slug -}}
+    {{- end -}}
+    {{- $ex := index $exMatches 0 -}}
+    {{- $gameMatches := where ($ex.games | default (slice)) "title" $gameTitle -}}
+    {{- if not $gameMatches -}}
+      {{- errorf "game-showcase shortcode could not find game %q under exhibitor %q" $gameTitle $slug -}}
+    {{- end -}}
+    {{- $game := index $gameMatches 0 -}}
+    {{- $source := resources.Get $game.image -}}
+    {{- if not $source -}}
+      {{- errorf "game-showcase game %q references missing image %q" $game.title $game.image -}}
+    {{- end -}}
+    {{- $items = $items | append (dict
+      "exhibitor" $ex
+      "game" $game
+      "source" $source
+      "meta" $meta
+      "isCurrent" (and (ne $currentGiveaway "") (eq $game.title $currentGiveaway))
+    ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if not $items -}}
+  {{- errorf "game-showcase shortcode requires at least one game entry" -}}
+{{- end -}}
+
+<ul class="{{ $gridClass }}" aria-label="{{ $label }}">
+  {{- range $idx, $item := $items -}}
+    {{- $img400 := $item.source.Resize "400x q80 webp" | fingerprint -}}
+    {{- $img800 := $item.source.Resize "800x q80 webp" | fingerprint -}}
+    {{- $loading := cond (lt $idx $eagerCount) "eager" "lazy" -}}
+    <li class="ttgx-prize-card{{ if $item.isCurrent }} ttgx-prize-card--current{{ end }}">
+      <div class="ttgx-prize-card__media">
+        <img
+          src="{{ $img800.RelPermalink }}"
+          srcset="{{ $img400.RelPermalink }} 400w, {{ $img800.RelPermalink }} 800w"
+          sizes="{{ if eq $cols "4" }}(max-width: 520px) 100vw, (max-width: 900px) 50vw, 270px{{ else }}(max-width: 520px) 100vw, (max-width: 820px) 50vw, 360px{{ end }}"
+          alt=""
+          width="{{ $img800.Width }}"
+          height="{{ $img800.Height }}"
+          loading="{{ $loading }}"
+          decoding="async"
+          class="ttgx-prize-card__img"
+        />
+      </div>
+      <div class="ttgx-prize-card__body">
+        {{- if $item.isCurrent }}
+        <span class="ttgx-prize-card__badge">Current Draw</span>
+        {{- end }}
+        <a class="ttgx-prize-card__link ttgx-stretched-link" href="{{ $item.exhibitor.link }}">{{ $item.game.title }}</a>
+        <span class="ttgx-prize-card__publisher">{{ $item.exhibitor.title }}</span>
+        {{- with $item.meta }}
+        <span class="ttgx-prize-card__meta">{{ . }}</span>
+        {{- end }}
+      </div>
+    </li>
+  {{- end -}}
+</ul>
