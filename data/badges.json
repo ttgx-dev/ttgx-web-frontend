@@ -5,8 +5,8 @@
     "priceNumeric": 22.38,
     "regularPrice": "From $22.38",
     "regularPriceNumeric": 22.38,
-    "priceSubtext": "Fri/Sun $22.38 · Sat $33.07",
-    "feeBreakdown": "Incl. TTE fee ($20/$30 + fee) · + MN tax",
+    "priceSubtext": "Fri/Sun $22.38 | Sat $33.07",
+    "feeBreakdown": "$20/$30 + taxes & fees",
     "benefits": [
       "One-day admission",
       "Exhibit hall & 1,000+ game library",
@@ -44,8 +44,8 @@
     "priceNumeric": 54.46,
     "regularPrice": "$54.46",
     "regularPriceNumeric": 54.46,
-    "priceLabel": "Save $23 vs. 1-Day",
-    "feeBreakdown": "$50 badge + $4.46 TTE fee · + MN tax",
+    "priceLabel": "Save $23 vs 1-Day",
+    "feeBreakdown": "$50 badge + taxes & fees",
     "benefits": [
       "Full 3-day weekend admission",
       "Exhibit hall & 1,000+ game library",
@@ -84,8 +84,8 @@
     "regularPriceNumeric": 107.92,
     "originalPrice": "$107.92",
     "priceLabel": "Save $10 thru Dec 31",
-    "feeBreakdown": "$90 badge + $7.23 TTE fee · + MN tax",
-    "regularFeeBreakdown": "$100 badge + $7.92 TTE fee · + MN tax",
+    "feeBreakdown": "$90 badge + taxes & fees",
+    "regularFeeBreakdown": "$100 badge + taxes & fees",
     "benefits": [
       "**Everything in 3-Day Base**",
       "4 additional merch items (tote, dice bag, metal coin, enamel pin)",
@@ -141,8 +141,8 @@
     "regularPriceNumeric": 161.39,
     "originalPrice": "$161.39",
     "priceLabel": "Save $10 thru Dec 31",
-    "feeBreakdown": "$140 badge + $10.69 TTE fee · + MN tax",
-    "regularFeeBreakdown": "$150 badge + $11.39 TTE fee · + MN tax",
+    "feeBreakdown": "$140 badge + taxes & fees",
+    "regularFeeBreakdown": "$150 badge + taxes & fees",
     "benefits": [
       "**Everything in 3-Day Deluxe**",
       "Early event signup (Feb 19 at 7 PM CT)",
