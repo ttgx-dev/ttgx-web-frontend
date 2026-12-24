@@ -15,14 +15,14 @@
 {{- $activeClass := cond $active "hx:font-semibold ttgx-nav-link--active" "hx:text-gray-700 hx:hover:text-gray-900" -}}
 
 {{- if $item.HasChildren -}}
-{{- $menuId := printf "nav-menu-%s" ($item.Name | urlize) -}}
-<div class="ttgx-nav-disclosure hx:relative hx:hidden hx:md:inline-block">
+<div class="hx:relative hx:hidden hx:md:inline-block">
   <button
     data-state="closed"
     class="hextra-nav-menu-toggle hx:cursor-pointer hx:text-sm hx:relative hx:-ml-2 hx:whitespace-nowrap hx:p-2 hx:flex hx:items-center hx:gap-1 {{ $activeClass }}"
     type="button"
+    title="{{ or (T $item.Identifier) $item.Name | safeHTML }}"
     aria-expanded="false"
-    aria-controls="{{ $menuId }}"
+    aria-haspopup="menu"
   >
     {{- if $icon -}}
     <span class="hx:inline-flex hx:items-center">
@@ -35,8 +35,8 @@
     {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" "height=12 aria-hidden=\"true\" focusable=\"false\" class=\"ttgx-nav-chevron hx:transition-transform hx:duration-200 hx:ease-in-out\"") -}}
   </button>
   <ul
-    id="{{ $menuId }}"
-    class="hextra-nav-menu-items hx:hidden hx:z-20 hx:max-h-64 hx:overflow-auto hx:rounded-lg hx:border hx:border-gray-200 hx:bg-white hx:p-1 hx:text-sm hx:shadow-lg"
+    class="hextra-nav-menu-items hx:hidden hx:z-20 hx:min-w-32 hx:max-h-64 hx:overflow-auto hx:rounded-lg hx:border hx:border-gray-200 hx:bg-white hx:p-1 hx:text-sm hx:shadow-lg"
+    role="menu"
   >
     {{- range $item.Children -}}
     {{- $childLink := .URL -}}
@@ -47,11 +47,12 @@
       {{- end -}}
     {{- end -}}
     {{- $childActive := eq (strings.TrimSuffix "/" $currentPage.RelPermalink) (strings.TrimSuffix "/" $childLink) -}}
-    <li class="hextra-nav-menu-item hx:flex hx:flex-col">
+    <li role="none" class="hextra-nav-menu-item hx:flex hx:flex-col">
       <a
         href="{{ $childLink }}"
         {{ if $childActive }}aria-current="page"{{ end }}
         {{ if $childExternal }}target="_blank" rel="noopener"{{ end }}
+        role="menuitem"
         class="hx:text-gray-700 hx:hover:text-gray-900 hx:relative hx:cursor-pointer hx:whitespace-nowrap hx:rounded-sm hx:py-2 hx:transition-colors hx:ltr:pl-3 hx:ltr:pr-6 hx:rtl:pr-3 hx:rtl:pl-6 hx:flex hx:items-center hx:gap-1 hx:hover:bg-gray-100{{ if $childActive }} hx:font-semibold ttgx-nav-link--active{{ end }}"
       >
         {{- if and (eq .Params.type "link") .Params.icon -}}
