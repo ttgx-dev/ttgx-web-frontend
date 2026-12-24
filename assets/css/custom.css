@@ -1937,6 +1937,10 @@ a.hextra-card .hextra-card-icon {
 }
 
 @media (max-width: 767px) {
+    .hextra-sidebar-container.ttgx-mobile-nav-open {
+        transform: translate3d(0, 0, 0) !important;
+    }
+
     .ttgx-mobile-nav-cta {
         display: inline-flex;
     }

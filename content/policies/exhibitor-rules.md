@@ -3,8 +3,8 @@ title: Exhibitor Rules & Policies
 seoTitle: Exhibitor Rules & Policies - Twin Cities Tabletop Games Expo (TTGX 2027)
 description: "Official Exhibitor Rules & Policies for Twin Cities Tabletop Games Expo (TTGX 2027): booth specs, move-in/move-out, cancellation schedule, AI images & counterfeit ban, and mandatory Minnesota Form ST19."
 summary: Booth standards, move-in/teardown hours, refund deadlines, AI/counterfeit bans, and mandatory MN Form ST19 compliance.
-policyVersion: "1.2"
-effectiveDate: "August 10, 2026"
+policyVersion: "1.3"
+effectiveDate: "December 2026"
 weight: 50
 toc: false
 ---
@@ -39,15 +39,21 @@ Exhibitors receive **two (2) exhibitor badges per 100 sq. ft.** of contracted ex
 
 ## 6. Booth Assignment and Shared Booths
 
-Exhibitors select their booth location during the February 2027 booth selection event (with sponsors selecting first within their applicable deposit group). Exhibitors may not assign, sublet, or share any portion of their booth without prior written approval from Show Management requested at least 30 days prior to the event. All sharing parties must be disclosed and comply independently with these Policies.
+Exhibitors will select their booth location during a booth selection event, currently planned to take place in February 2027. Exhibitors who submit their deposit on or before June 1, 2026 will be entered into a random selection lottery within their booth type to determine selection order. Exhibitors who apply after June 1, 2026 will select booths within their booth type in the order deposits are received. Within each booth type, sponsors select first (ordered by sponsorship purchase date) within the applicable selection group (pre-June 1 lottery group or post-June 1 application-order group).
+
+Beginning with future TTGX events, booth selection order is expected to incorporate prior-year participation (including booth purchases, sponsorships, and TTGX scheduled events). TTGX will publish the applicable methodology prior to booth selection in future years.
+
+Exhibitors may not assign, sublet, or share any portion of their booth without prior written approval from Show Management. Shared booth requests must be submitted at least 30 days prior to the event. All parties sharing a booth must be disclosed to TTGX and must comply with these Policies independently.
 
 ## 7. Cancellation and Refunds
 
-All cancellations must be submitted in writing to [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Timing is based on the first official day of TTGX (Friday, April 16, 2027):
+All cancellations must be submitted to Show Management in writing by emailing organizers@ttgexpo.com. Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027).
 
-- **On or before January 15, 2027 (>90 days prior):** Refund issued minus any non-refundable processing fees.
-- **January 16 - February 15, 2027 (90-60 days prior):** 50% cancellation fee (TTGX retains 50% of booth fees).
-- **February 16, 2027 or later (within 60 days):** No refunds.
+* On or before January 15, 2027 (>90 days prior): refund issued minus any non-refundable processing fees, if applicable.
+* January 16, 2027 through February 15, 2027 (90-60 days prior): 50% cancellation fee (TTGX retains 50% of booth fees).
+* February 16, 2027 or later (within 60 days): no refunds.
+
+If an exhibitor fails to comply with TTGX policies or payment deadlines, Show Management may cancel the exhibitor’s participation without refund.
 
 ## 8. Exhibitor Check-In, Move-In, and Move-Out
 
@@ -64,15 +70,19 @@ Exhibitors may enter one (1) hour before and remain one (1) hour after public Ex
 
 ## 9. Booth Staffing and Conduct in the Hall
 
-Booths must be staffed during all public Exhibit Hall hours. All demos, sales, and giveaways must remain inside your contracted booth footprint without blocking aisles or interfering with neighbors.
+Exhibitors must have their booth staffed during all public Exhibit Hall hours. Exhibitors must keep all booth activity within their contracted footprint (including demos, sales conversations, giveaways, etc.). Exhibitors must not block aisles or interfere with neighboring exhibitors.
+
+Exhibitors and their staff are required to follow the TTGX Code of Conduct. Show Management reserves the right to remove individuals or close an exhibit for violations, with or without prior warning, depending on severity.
 
 ## 10. Display Standards and Signage
 
-No materials may be taped, nailed, stapled, or affixed to venue walls, doors, floors, ceilings, fixtures, or furniture. Maximum display height is 10 feet unless approved in writing; rear-facing surfaces visible to neighboring booths must have a clean, finished appearance. Overhead or hanging signage requires prior written approval from Show Management and the venue.
+No materials may be taped, nailed, stapled, or otherwise affixed to venue walls, doors, floors, ceilings, fixtures, or furniture. Nothing may obstruct exits, fire equipment, or walkways. All displays must be stable and safe.
+
+Maximum display height is 10 feet unless approved in writing by Show Management. Inline booths must keep taller elements toward the back of the booth; any rear-facing surfaces visible to neighboring booths must have a clean, finished appearance. Overhead or hanging signage is not permitted unless approved in writing by Show Management and the venue.
 
 ## 11. Audio, Lighting, and Demos
 
-Audio, special lighting, or amplified demonstrations require pre-approval from Show Management and must not create excessive noise, flashing effects, or hazards.
+Audio, special lighting, or amplified demonstrations require pre-approval from Show Management. Exhibitors must not create excessive noise, flashing effects, or hazards that disturb others. Show Management may require an exhibitor to modify or stop any audio/lighting/demo activity that is disruptive.
 
 ## 12. Marketing and Sales Rules
 
@@ -107,4 +117,13 @@ Violations may result in a warning, final warning, or immediate expulsion withou
 
 ## 19. Policy Updates
 
-TTGX may update these Policies as needed for operational, safety, venue, or legal requirements; material changes will be communicated to affected exhibitors.
+TTGX may update these Exhibitor Rules & Policies from time to time to address operational, safety, venue, legal, or convention-related needs. Material changes will be communicated to affected exhibitors. The version posted on TTGX’s official channels at the time of the event will govern, subject to any rights or remedies otherwise provided to exhibitors under these Policies.
+
+## Changelog
+
+| Version | Date | Changes |
+| :--- | :--- | :--- |
+| 1.0 | 1/19/2026 | Initial version |
+| 1.1 | 5/25/2026 | Added Section 13 (Exhibitor Promotion and Publicity), updated subsequent section numbering, clarified that deposits are due upon approval in Section 4, and clarified booth selection process in Section 6. |
+| 1.2 | 8/10/2026 | Added AI artwork and counterfeit product clauses to Section 14 (Prohibited Items and Family-Friendly Standards) and added Section 19 (Policy Updates) to address future changes to the rules. |
+| 1.3 | 12/2026 | Migrated to ttgexpo.com; added Minnesota Form ST19 submission workflow and deadline, cancellation email address (organizers@ttgexpo.com), and utility drop details. |

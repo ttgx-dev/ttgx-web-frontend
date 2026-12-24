@@ -10,7 +10,7 @@ faqs:
   - q: What are the Registration, convention, and exhibit hall hours?
     a: Friday badge pickup opens early at 10:00 AM CT. Open gaming and convention areas run Friday 12:00 PM - midnight, Saturday 8:00 AM - midnight, and Sunday 8:00 AM - 4:00 PM. The exhibit hall is open Friday 12:00 PM - 6:00 PM, Saturday 10:00 AM - 6:00 PM, and Sunday 10:00 AM - 4:00 PM.
   - q: Can I buy a badge at the door?
-    a: Yes, walk-up badges will be available at Registration (card only; no cash), subject to capacity and any tier limits.
+    a: Yes, walk-up badges will be available at Registration for both cash and credit/debit cards, subject to capacity and any tier limits.
   - q: Can kids and families attend TTGX?
     a: Yes. TTGX is an all-ages event. Children age 6 and under attend free with a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
   - q: What is the badge refund and transfer policy?
@@ -37,7 +37,7 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 | **Open Gaming & 1,000+ Game Library** | 12:00 PM - 12:00 AM | 8:00 AM - 12:00 AM | 8:00 AM - 4:00 PM |
 | **Exhibit Hall** | 12:00 PM - 6:00 PM | 10:00 AM - 6:00 PM | 10:00 AM - 4:00 PM |
 
-Registration opens **2 hours early on Friday at 10:00 AM CT** so you can pick up your badge and merch before doors open at noon. Walk-up badges are available on-site (**card only; no cash**), subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.
+Registration opens **2 hours early on Friday at 10:00 AM CT** so you can pick up your badge and merch before doors open at noon. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.
 
 ## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
 
@@ -60,7 +60,7 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ## Venue Logistics: Wi-Fi, Bags & Strollers
 
-**Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. Standard strollers are not permitted on the convention floor to keep aisles clear, with an **explicit exception for strollers used as medical or mobility devices**.
+**Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. **Standard strollers are allowed** at the convention.
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 

@@ -16,11 +16,19 @@ Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027) is committed to we
 | **ADA Check-In Lane** | **Free seated priority ADA pickup lane** at Registration (opens 10:00 AM Friday, 2 hrs before doors) |
 | **Venue & Aisles** | Heritage Center with step-free entrances, elevator, accessible restrooms/parking & 60"+ aisles |
 | **Metro Mobility Drop-Off** | Direct drop-off at the **main front entrance door** of the Heritage Center |
-| **Mobility Strollers** | Standard strollers are not permitted on the floor, with an **explicit exception for medical/mobility strollers** |
+| **Strollers** | **Standard strollers are allowed** at the convention |
 | **Connected Hotel ADA Rooms** | Embassy Suites (group code **CES90K**) offers ADA rooms. Call the front desk at **(763) 560-2700** after booking for specific features |
 | **Lactation & Changing Tables** | Both a private lactation/nursing room and baby changing tables are available on-site |
 | **Quiet / Sensory Space** | No dedicated quiet room for Year 1; lobby seating & unlimited re-entry to connected hotel rooms available |
 | **Service Animals** | ADA-recognized service animals welcome, with an outdoor relief area on venue grounds |
+
+## Request an Accommodation
+
+Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com?subject=Accessibility%20Request) with the subject line **"Accessibility Request"**, or submit the [TTGX Accessibility Request Form](https://docs.google.com/forms/d/120Lg5pmjPMuVhQHU7WgnLhxIlHkimaE3lpEwq8S1GP0/viewform).
+
+Please request ASL interpretation or live captioning by **March 17, 2027**. Late requests are accepted on a best-effort basis. Required ADA or accessibility accommodations do not carry an additional charge.
+
+For on-site assistance, visit Registration / HQ. See the [formal Accessibility Policy](/policies/accessibility/) for official terms.
 
 ## Medical, Allergy & Infant Food Needs
 

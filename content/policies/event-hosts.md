@@ -1,7 +1,7 @@
 ---
 title: Event Host Policies
 seoTitle: Event Host (GM) Policy & Badge Refund Rules - TTGX 2027
-description: "Official Event Host (GM) policies for Twin Cities Tabletop Games Expo (TTGX 2027): 32 player-hour badge refund rules, submission deadlines, library copy holds, paid materials events, and table guidelines."
+description: "Official Event Host (GM) policies for Twin Cities Tabletop Games Expo (TTGX 2027): 32 player-hour badge refund rules, submission deadlines, paid materials events, and table guidelines."
 summary: Rules for submitting and running events, early vs. late submission deadlines, and earning a 32-player-hour badge refund.
 policyVersion: "1.2"
 effectiveDate: "December 20, 2026"
@@ -43,10 +43,6 @@ Event Hosts must ensure event listings are accurate, including:
 - Appropriate **age and content rating tags** in Tabletop.Events.
 - Required materials (if any) and any TTGX-approved materials fee.
 - **TTRPG Safety Tools:** Table safety tools (such as the X-Card or Lines & Veils) are **encouraged** for TTRPG sessions, though not required.
-
-### 1,000+ Game Library Copy Holds
-
-Event Hosts should plan to **bring their own copy** of the game they are running. TTGX and our library partners support **best-effort holds** from the 1,000+ Game Library when requested in advance, but library copy availability cannot be guaranteed for scheduled events.
 
 ## 4. General Expectations for Event Hosts
 
@@ -109,8 +105,8 @@ Violations of this policy may result in warnings, removal of an event from the s
 
 ## Changelog
 
-| Version | Date | Summary of Changes |
+| Version | Date | Changes |
 | :--- | :--- | :--- |
-| 1.0 | July 13, 2026 | Initial version |
-| 1.1 | November 9, 2026 | Clarified badge purchase timing, refund process, and player-hour calculation |
-| 1.2 | December 20, 2026 | Published on ttgexpo.com; explicitly included taxes/fees + waived 6% fee on 32-player-hour refunds; documented Early vs. Late deadline benefits, best-effort Game Library holds, paid-materials disbursement, and age rating / safety tool guidance |
+| 1.0 | 7/13/2026 | Initial version |
+| 1.1 | 11/9/2026 | Clarified badge requirements in sections 3, 5, and 8, along with badge refund process in section 8 and player hour calculations in section 9. |
+| 1.2 | 12/2026 | Migrated to ttgexpo.com; clarified 32-player-hour refund details, early vs. late submission timelines, paid-materials event handling, and age/content ratings. |

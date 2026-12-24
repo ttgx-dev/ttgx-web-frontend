@@ -21,7 +21,7 @@ First tabletop gaming convention, or thinking about coming solo? Plenty of Twin 
 
 Registration opens early at **10:00 AM CT on Friday** (two hours before doors open at noon). Bring a photo ID or order confirmation to grab your badge and any included merch ahead of the crowd. If you need accommodations, Registration includes a **free seated ADA check-in lane**, and Companion/PCA badges are free ([Accessibility Guide](/accessibility/)).
 
-For a comfortable weekend, we recommend bringing a refillable water bottle (allowed inside), comfortable shoes and light layers, a tote or game bag for Exhibit Hall finds, a phone charger (free venue Wi-Fi is provided), and a payment card (walk-up badges are card-only).
+For a comfortable weekend, we recommend bringing a refillable water bottle (allowed inside), comfortable shoes and light layers, a tote or game bag for Exhibit Hall finds, a phone charger (free venue Wi-Fi is provided), and a payment method (walk-up badges accept both cash and credit/debit cards).
 
 ## Parking, Food & Plans Changing
 

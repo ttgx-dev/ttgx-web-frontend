@@ -12,11 +12,11 @@ If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS)
 
 We offer complimentary **3-Day Base press/creator badges** (up to 2 badges per outlet) for active tabletop/local creators (1,000+ followers/subscribers across YouTube, TikTok, Instagram, Bluesky, podcasts, or blogs) and assigned local press who publish at least **1 pre-convention mention** and **1 post-convention recap**.
 
-Accredited media and creators also receive early Exhibit Hall access during our **Friday 11:30 AM CT Press Preview** (30 minutes before public doors open). Apply by **March 15, 2027** by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your outlet/channel link, audience overview, and requested badge count (1 or 2).
+Apply by **March 15, 2027** by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your outlet/channel link, audience overview, and requested badge count (1 or 2).
 
 ## FLGS, Board Game Clubs & Peer Conventions
 
-Want to share TTGX with your store regulars or gaming group? We offer **free 11"×17" posters and flyers**, a **trackable 10% referral discount code** for your customers or club members, **1-2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
+Want to share TTGX with your store regulars or gaming group? We offer **free 11"×17" posters and 8.5"×11" flyers**, a **trackable 10% referral discount code** for your customers or club members, **1-2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
 
 Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request posters, a referral code, or a Community Table spot.
 

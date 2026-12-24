@@ -34,6 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (svg) svg.classList.remove("open");
         sidebarContainer.classList.add("hx:max-md:[transform:translate3d(0,-100%,0)]");
         sidebarContainer.classList.remove("hx:max-md:[transform:translate3d(0,0,0)]");
+        sidebarContainer.classList.remove("ttgx-mobile-nav-open");
         document.body.classList.remove("hx:overflow-hidden");
         menu.setAttribute("aria-expanded", "false");
       }
@@ -52,13 +53,14 @@ document.addEventListener("DOMContentLoaded", function () {
     const svg = menu.querySelector("svg");
     if (svg) svg.classList.toggle("open");
 
+    const open = isMenuOpen();
     sidebarContainer.classList.toggle("hx:max-md:[transform:translate3d(0,-100%,0)]");
     sidebarContainer.classList.toggle("hx:max-md:[transform:translate3d(0,0,0)]");
+    sidebarContainer.classList.toggle("ttgx-mobile-nav-open", open);
 
     document.body.classList.toggle("hx:overflow-hidden");
     document.body.classList.toggle("hx:md:overflow-auto");
 
-    const open = isMenuOpen();
     menu.setAttribute("aria-expanded", open ? "true" : "false");
     syncDrawerState();
 

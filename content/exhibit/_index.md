@@ -8,6 +8,8 @@ type: blog
 
 Get your board games, TTRPGs, and tabletop creations directly into the hands of Midwest gamers in our **13,000 sq ft Exhibit Hall** at the Heritage Center of Brooklyn Center (**April 16-18, 2027**), alongside {{< exhibitor-count >}} confirmed publishers, indie designers, and creators.
 
+> **Exhibit Hall applications for TTGX 2027 are currently waitlist-only. You may still submit an application to be placed on the waitlist in case space opens up.**
+
 {{< hextra/hero-button text="Apply to Exhibit on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
 
 ## 2027 Booth Sizes, Pricing & Inclusions
