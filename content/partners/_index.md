@@ -16,7 +16,7 @@ Apply by **March 15, 2027** by emailing [organizers@ttgexpo.com](mailto:organize
 
 ## FLGS, Board Game Clubs & Peer Conventions
 
-Want to share TTGX with your store regulars or gaming group? We offer **free 11"×17" posters and 8.5"×11" flyers**, a **trackable 10% referral discount code** for your customers or club members, **1-2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
+Want to share TTGX with your store regulars or gaming group? We offer **free 8.5"×11" flyers**, a **trackable $5 off referral discount code** for your customers or club members, **1-2 comped badges** for hosting a February/March Demo Night, **Community Table spots** in the Main Entrance / Prefunction area, and **mutual booth trades** with peer Midwest conventions.
 
 Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request posters, a referral code, or a Community Table spot.
 
