@@ -32,7 +32,7 @@ Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library
 
 ## 1,000+ Game Library {#game-library}
 
-Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just grab a game at the desk, with no strict hourly timer (just return games promptly and before closing each night; no overnight checkouts).
+Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just grab a game at the desk and return it before closing each night.
 
 {{< cards cols="1" >}}
   {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the full game library collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
@@ -43,9 +43,9 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 {{< phase-schedule-callout >}}
 
 1. **Create a free account and buy a badge:** Pick up your TTGX badge on Tabletop.Events so your account is ready before registration opens.
-2. **Preview and star events (Feb 17 at 7:00 PM CT):** Browse Learn-to-Plays, strategy games, tournaments, and TTRPGs and star your favorites.
+2. **Preview and star events:** Browse Learn-to-Plays, strategy games, tournaments, and TTRPGs and star your favorites.
 3. **Add your friends:** Link your gaming group using Tabletop.Events' Friends feature ahead of signup day so you can reserve seats together.
-4. **Reserve your seats:** Sign up at **7:00 PM CT** on **February 19** (3-Day All-In) or **February 26** (all badgeholders). Most events are free; only approved materials-kit events carry a fee.
+4. **Reserve your seats:** Sign up when registration goes live for your badge tier, as shown below. Most events are free; only approved materials-kit events carry a fee.
 
 ### Key 2027 Registration Dates (Central Time)
 
@@ -55,7 +55,7 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 | **3-Day All-In Early Registration** | **February 19, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-all-in-reg.ics) |
 | **General Event Registration Opens** | **February 26, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-general-reg.ics) |
 
-{{< newsletter heading="Get Notified When the Schedule Publishes" body="Join 700+ local gamers to get notified when the 2027 event schedule publishes on February 17 at 7:00 PM CT, plus exhibitor and giveaway updates." >}}
+{{< newsletter heading="Get Notified When the Schedule Publishes" body="Join 700+ local gamers for exhibitor and giveaway updates." >}}
 
 {{< badge-cta secondaryText="Browse Exhibitors" secondaryLink="/exhibitors/" >}}
 

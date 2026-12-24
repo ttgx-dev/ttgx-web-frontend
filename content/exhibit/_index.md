@@ -14,7 +14,7 @@ Get your board games, TTRPGs, and tabletop creations directly into the hands of 
 
 ## 2027 Booth Sizes, Pricing & Inclusions
 
-Every **100 sq ft** of contracted booth space includes **one 8'×30" table**, **two chairs**, **pipe & drape** (via Cenaiko Expo Inc.), and **two exhibitor badges** (extra exhibitor badges may be purchased at the standard 3-day price, up to 2× your included allotment).
+Contracted booth space includes **pipe & drape** (via Cenaiko Expo Inc.).
 
 | Booth Size | Price | Included Badges | Included Tables / Chairs |
 | :--- | :--- | :--- | :--- |

@@ -70,25 +70,25 @@ phases:
     bannerMessage: "[Early Bird saves $10 on Deluxe & All-In through Dec 31 + monthly giveaways →](/#badges)"
     mobileCtaText: Buy Badges
     mobileCtaLink: /#badges
-    scheduleCallout: "The 2027 event schedule publishes **February 17, 2027 at 7:00 PM CT**. All-In early event registration opens **February 19 at 7:00 PM CT**, and general event registration opens **February 26 at 7:00 PM CT** on Tabletop.Events."
+    scheduleCallout: "Preview the schedule and reserve seats through Tabletop.Events; key dates are below."
   regular_sales:
     bannerKey: regular-sales-jan-2027
     bannerMessage: "[2027 badges on sale now · Event schedule drops Feb 17 at 7 PM CT →](/#badges)"
     mobileCtaText: Buy Badges
     mobileCtaLink: /#badges
-    scheduleCallout: "The 2027 event schedule publishes **February 17, 2027 at 7:00 PM CT**. All-In early event registration opens **February 19 at 7:00 PM CT**, and general event registration opens **February 26 at 7:00 PM CT** on Tabletop.Events."
+    scheduleCallout: "Preview the schedule and reserve seats through Tabletop.Events; key dates are below."
   schedule_preview:
     bannerKey: schedule-preview-feb-2027
     bannerMessage: "[2027 event schedule is live! Preview events before signup →](/events/)"
     mobileCtaText: View Schedule
     mobileCtaLink: /events/
-    scheduleCallout: "The 2027 event schedule is live for preview! 3-Day All-In early event registration opens **February 19 at 7:00 PM CT**, and general event registration opens **February 26 at 7:00 PM CT**."
+    scheduleCallout: "The 2027 event schedule is live for preview. Reserve seats through Tabletop.Events; key dates are below."
   reg_early:
     bannerKey: reg-early-feb-2027
     bannerMessage: "[3-Day All-In early event registration is open! General signup Feb 26 at 7 PM CT →](/events/)"
     mobileCtaText: Buy Badges
     mobileCtaLink: /#badges
-    scheduleCallout: "Early event registration is open now for **3-Day All-In badgeholders**! General event registration opens to all badgeholders on **February 26 at 7:00 PM CT**."
+    scheduleCallout: "Early event registration is open now for **3-Day All-In badgeholders**. General registration details are below."
   reg_open:
     bannerKey: reg-open-feb-2027
     bannerMessage: "[Event registration is open! Hotel block closes Mar 17 at noon CT →](/events/)"

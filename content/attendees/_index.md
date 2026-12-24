@@ -37,15 +37,13 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 | **Open Gaming & 1,000+ Game Library** | 12:00 PM - 12:00 AM | 8:00 AM - 12:00 AM | 8:00 AM - 4:00 PM |
 | **Exhibit Hall** | 12:00 PM - 6:00 PM | 10:00 AM - 6:00 PM | 10:00 AM - 4:00 PM |
 
-Registration opens **2 hours early on Friday at 10:00 AM CT** so you can pick up your badge and merch before doors open at noon. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.
+Register early Friday to pick up your badge and merch before the convention opens. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.
 
 ## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
 
 {{< badge-pricing showPoliciesLink="false" >}}
 
-Included convention merch (3-Day Base, Deluxe, and All-In) is picked up on-site at **Registration** during any open convention hours through **Sunday, April 18 at 4:00 PM CT** (on-site pickup only; no shipping). **3-Day All-In** is capped at **100 badges** for 2027 and includes early event signup (**February 19 at 7:00 PM CT**), priority badge pickup, and our Supporter appreciation event (details TBA).
-
-Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and allow unlimited re-entry; lost badges can be replaced once for \$25 or 50% of original price, whichever is lower. Badges are refundable (minus a 6% fee) or transferable through **April 15, 2027 at 11:59 PM CT**, with an Illness Exception if you fall sick before badge pickup. See our full [Refund & Transfer Policy](/policies/refund/).
+Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and allow unlimited re-entry; lost badges can be replaced once for \$25 or 50% of original price, whichever is lower. See our full [Refund & Transfer Policy](/policies/refund/).
 
 ## Getting There, Parking & Connected Hotel
 

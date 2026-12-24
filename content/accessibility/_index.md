@@ -6,7 +6,7 @@ toc: false
 type: blog
 ---
 
-Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027) is committed to welcoming every tabletop gamer. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with **"Accessibility Request"** in the subject line, and we aim to reply within **2 business days**. Please submit **ASL interpretation or live captioning requests by March 17, 2027** (30 days prior).
+Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027) is committed to welcoming every tabletop gamer. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with **"Accessibility Request"** in the subject line, and we aim to reply within **2 business days**.
 
 ## At-a-Glance Accommodations
 

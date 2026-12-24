@@ -12,7 +12,7 @@
     <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}" data-early-bird-label="{{ $event.earlyBird.deadlineLabel }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
   </div>
   <p class="ttgx-early-callout__summary">
-    Save {{ $event.earlyBird.savings }}+ through {{ $event.earlyBird.deadlineLabel }} on <strong>3-Day Deluxe</strong> ({{ $deluxe.earlyBirdPrice | default $deluxe.price }} vs. {{ $deluxe.regularPrice }}) and <strong>3-Day All-In</strong> ({{ $allIn.earlyBirdPrice | default $allIn.price }} vs. {{ $allIn.regularPrice }}), get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
+    Save {{ $event.earlyBird.savings }}+ on <strong>3-Day Deluxe</strong> and <strong>3-Day All-In</strong>, get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
   </p>
 </aside>
 {{- end }}
