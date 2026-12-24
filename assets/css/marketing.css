@@ -1,0 +1,580 @@
+/* ==========================================================================
+   Marketing & Homepage (Hero, Perks, Pricing, Merch Strip, CTAs, Newsletter, FAQ)
+   ========================================================================== */
+.ttgx-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    justify-content: center;
+    margin: 1.35rem 0 1.5rem;
+}
+
+.ttgx-hero-btn {
+    margin-top: 0.75rem;
+}
+
+.ttgx-checkout-note {
+    color: var(--ttgx-text-muted);
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0.75rem 0 0;
+}
+
+/* Venue perks bar */
+.ttgx-perks {
+    background: var(--ttgx-bg-tint);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-md);
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 2rem 0;
+    padding: 1rem;
+}
+
+.ttgx-perks > div {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 4rem;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.ttgx-perks strong {
+    color: var(--ttgx-brand-primary);
+    font-size: 1.05rem;
+}
+
+.ttgx-perks span {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Badge pricing grid */
+.ttgx-pricing-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.25rem 0;
+}
+
+@media (min-width: 960px) {
+    .ttgx-pricing-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+.ttgx-price-card {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 1.15rem;
+    position: relative;
+}
+
+.ttgx-price-card:focus-within {
+    border-color: var(--ttgx-brand-primary);
+}
+
+.ttgx-price-card--featured {
+    border: 2px solid var(--ttgx-brand-primary);
+    box-shadow: var(--ttgx-shadow-featured);
+}
+
+.ttgx-price-card__header {
+    align-items: center;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
+    justify-content: space-between;
+}
+
+.ttgx-price-card h3 {
+    font-size: 1.08rem;
+    line-height: 1.2;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.ttgx-featured-tag {
+    border-radius: 0.375rem;
+    font-size: 0.66rem;
+    font-weight: 800;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
+    padding: 0.2rem 0.48rem;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.ttgx-price-block {
+    margin: 0.55rem 0 0.5rem;
+}
+
+.ttgx-price {
+    align-items: baseline;
+    color: var(--ttgx-brand-primary);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.08;
+    margin: 0 0 0.3rem;
+}
+
+.ttgx-price__current {
+    display: inline-flex;
+    align-items: baseline;
+    font-family: var(--ttgx-font-subtitle);
+    font-weight: 800;
+}
+
+.ttgx-price__prefix {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.92rem;
+    font-weight: 700;
+    margin-right: 0.25rem;
+}
+
+.ttgx-price__dollars {
+    font-size: 2rem;
+    letter-spacing: -0.02em;
+}
+
+.ttgx-price__cents {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-left: 0.02em;
+    position: relative;
+    top: -0.58em;
+}
+
+.ttgx-price__was {
+    color: var(--ttgx-text-muted);
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.ttgx-price__was del {
+    color: var(--ttgx-text-muted);
+    font-size: inherit;
+    margin-right: 0;
+}
+
+.ttgx-price-subtext,
+.ttgx-price-label {
+    align-self: flex-start;
+    border-radius: 0.375rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 0.7rem;
+    padding: 0.22rem 0.5rem;
+    white-space: nowrap;
+}
+
+.ttgx-price-subtext {
+    background: var(--ttgx-bg-subtle);
+    border: 1px solid var(--ttgx-border-subtle);
+    color: var(--ttgx-text-secondary);
+}
+
+.ttgx-price-breakdown {
+    color: var(--ttgx-text-muted);
+    font-size: 0.74rem;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.ttgx-badge-benefits {
+    border-top: 1px solid var(--ttgx-border-subtle);
+    font-size: 0.88rem;
+    line-height: 1.4;
+    list-style: none;
+    margin: 0.25rem 0 0;
+    padding: 0.75rem 0 0;
+}
+
+.ttgx-badge-benefits li {
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+.ttgx-badge-benefits li::before {
+    color: var(--ttgx-brand-primary);
+    content: "✓";
+    font-weight: 800;
+    left: 0;
+    position: absolute;
+}
+
+.ttgx-badge-benefits li + li {
+    margin-top: 0.45rem;
+}
+
+.ttgx-price-card__action {
+    margin-top: auto;
+    padding-top: 1.1rem;
+}
+
+.ttgx-price-card__button {
+    background: var(--ttgx-brand-primary);
+    border-radius: var(--ttgx-radius-sm);
+    color: var(--ttgx-brand-ink-on-primary) !important;
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 700;
+    padding: 0.7rem 0.85rem;
+    text-align: center;
+    text-decoration: none !important;
+    transition: background-color 150ms ease;
+}
+
+.ttgx-price-card__button:hover,
+.ttgx-price-card:hover .ttgx-price-card__button {
+    background: var(--ttgx-brand-primary-hover);
+}
+
+/* Shared horizontal Included Convention Merch strip */
+.ttgx-merch-strip {
+    background: var(--ttgx-bg-subtle);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-md);
+    margin: 1.25rem 0;
+    padding: 1.15rem 1.25rem;
+}
+
+.ttgx-merch-strip__header {
+    margin-bottom: 0.9rem;
+}
+
+.ttgx-merch-strip__header h3 {
+    font-size: 1.08rem;
+    margin: 0 0 0.2rem;
+}
+
+.ttgx-merch-strip__header p {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.ttgx-merch-strip__grid {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.ttgx-merch-strip__item {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-sm);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0.65rem;
+    text-align: center;
+}
+
+.ttgx-merch-strip__item img {
+    aspect-ratio: 1;
+    display: block;
+    max-width: 6.5rem;
+    object-fit: contain;
+    width: 100%;
+}
+
+.ttgx-merch-strip__item figcaption {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    margin-top: 0.45rem;
+}
+
+.ttgx-merch-strip__label {
+    color: var(--ttgx-text-primary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.ttgx-merch-strip__tier {
+    border-radius: var(--ttgx-radius-pill);
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.14rem 0.48rem;
+}
+
+.ttgx-merch-strip__note {
+    color: var(--ttgx-text-muted);
+    font-size: 0.82rem;
+    line-height: 1.45;
+    margin: 0.85rem 0 0;
+}
+
+/* Badge CTA banner & horizontal Feature CTA card */
+.ttgx-badge-cta {
+    align-items: center;
+    background: var(--ttgx-bg-tint);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-md);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
+    justify-content: space-between;
+    margin: 2.25rem 0 1rem;
+    padding: 1.25rem 1.5rem;
+}
+
+.ttgx-badge-cta__content {
+    flex: 1 1 20rem;
+}
+
+.ttgx-badge-cta__content h2 {
+    color: var(--ttgx-brand-primary);
+    font-size: 1.35rem;
+    margin: 0 0 0.35rem;
+}
+
+.ttgx-badge-cta__content p {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.ttgx-badge-cta__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.ttgx-feature-cta-card {
+    align-items: center;
+    border-top: 3px solid var(--ttgx-brand-primary);
+    color: inherit;
+    display: flex;
+    gap: 1.5rem;
+    margin: 1.25rem 0 2rem;
+    overflow: hidden;
+    padding: 1rem;
+    text-decoration: none;
+}
+
+.ttgx-feature-cta-card__media {
+    border-radius: var(--ttgx-radius-sm);
+    flex: 0 0 260px;
+    height: 168px;
+    overflow: hidden;
+}
+
+.ttgx-feature-cta-card__media img {
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.ttgx-feature-cta-card__body {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 0.4rem;
+    min-width: 0;
+}
+
+.ttgx-feature-cta-card__title {
+    color: var(--ttgx-brand-primary);
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.ttgx-feature-cta-card__subtitle {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.ttgx-feature-cta-card__action {
+    color: var(--ttgx-brand-primary);
+    font-size: 0.92rem;
+    font-weight: 700;
+    margin-top: 0.35rem;
+}
+
+/* Newsletter embed box */
+.ttgx-newsletter {
+    border-top: 4px solid var(--ttgx-brand-primary);
+    margin: 2.5rem 0;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+}
+
+.ttgx-newsletter h2 {
+    margin-top: 0;
+}
+
+.ttgx-newsletter__body {
+    color: var(--ttgx-text-secondary);
+    margin: 0 auto 1rem;
+    max-width: 58ch;
+}
+
+.ttgx-newsletter iframe {
+    border: 0;
+    display: block;
+    height: 280px;
+    min-height: 260px;
+    margin: 0 auto;
+    max-width: 100%;
+    overflow: visible;
+    padding: 0;
+    width: 540px;
+}
+
+.ttgx-newsletter__privacy {
+    color: var(--ttgx-text-muted);
+    font-size: 0.82rem;
+    margin: 0.75rem auto 0;
+    max-width: 56ch;
+}
+
+.ttgx-newsletter__privacy a {
+    color: var(--ttgx-brand-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+/* FAQ accordion */
+.ttgx-faq {
+    display: grid;
+    gap: 0.65rem;
+    margin: 1rem 0 2rem;
+}
+
+.ttgx-faq__item {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-md);
+    padding: 0.85rem 1.1rem;
+}
+
+.ttgx-faq__question {
+    align-items: center;
+    color: var(--ttgx-brand-primary);
+    cursor: pointer;
+    display: flex;
+    font-weight: 700;
+    gap: 0.45rem;
+    list-style: none;
+    min-height: 2.25rem;
+    user-select: none;
+}
+
+.ttgx-faq__question::-webkit-details-marker {
+    display: none;
+}
+
+.ttgx-faq__question::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23006283'%3E%3Cpath fill-rule='evenodd' d='M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z' clip-rule='evenodd'/%3E%3C/svg%3E");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 1.2em 1.2em;
+    content: "";
+    display: inline-block;
+    flex-shrink: 0;
+    height: 1.2em;
+    padding: 0;
+    transition: transform 150ms ease;
+    vertical-align: middle;
+    width: 1.2em;
+}
+
+.ttgx-faq__item[open] > .ttgx-faq__question::before {
+    transform: rotate(90deg);
+}
+
+.ttgx-faq__answer {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0.6rem 0 0;
+}
+
+@media (max-width: 900px) {
+    .ttgx-merch-strip__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 767px) {
+    .ttgx-feature-cta-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+
+    .ttgx-feature-cta-card__media {
+        flex: none;
+        height: 180px;
+        width: 100%;
+    }
+
+    .ttgx-pricing-grid,
+    .ttgx-perks {
+        grid-template-columns: 1fr;
+    }
+
+    .ttgx-perks {
+        gap: 0.25rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .ttgx-newsletter {
+        padding: 1rem 0.75rem;
+    }
+
+    .ttgx-newsletter iframe {
+        height: 360px;
+        min-height: 360px;
+        width: 100%;
+    }
+
+    .ttgx-badge-cta {
+        padding: 1.1rem 1rem;
+    }
+
+    .ttgx-badge-cta__actions {
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .ttgx-badge-cta__actions .ttgx-button-primary,
+    .ttgx-badge-cta__actions .ttgx-button-secondary {
+        flex: 1 1 auto;
+        font-size: 0.9rem;
+        padding: 0.62rem 0.75rem;
+        text-align: center;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 520px) {
+    .ttgx-merch-strip__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .ttgx-hero-actions .ttgx-button-primary,
+    .ttgx-hero-actions .ttgx-button-secondary {
+        text-align: center;
+        width: 100%;
+    }
+}
