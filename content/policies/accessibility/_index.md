@@ -19,6 +19,8 @@ Required ADA and other accessibility accommodations are provided without an addi
 
 Requests for ASL interpretation or live captioning must be submitted by **March 17, 2027**. Requests submitted after the deadline are accepted on a best-effort basis and cannot be guaranteed.
 
+Convention programming and materials are primarily provided in English. Attendees requiring language assistance unrelated to a disability are encouraged to contact TTGX to discuss available options.
+
 ## 3. Late Requests
 
 TTGX accepts accommodation requests after stated deadlines on a best-effort basis, subject to venue availability and operational feasibility.

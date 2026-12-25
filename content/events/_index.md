@@ -72,7 +72,7 @@ Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG for
 | **Early Close (Jan 22, 2027)** | Guarantees inclusion in the **Feb 17 schedule preview** & priority table assignment |
 | **Late Close (Mar 19, 2027)** | Scheduled space-available after the initial signup rush |
 | **Player No-Shows** | Protected: showing up prepared earns full scheduled player-hours regardless of turnout |
-| **Game Copies** | Plan to bring your own copy; best-effort holds from the 1,000+ library available on request |
+| **Game Copies** | Plan to bring your own copy |
 | **Paid Materials & Safety Tools** | Paid kits allowed with advance approval (collected via TTE, disbursed post-con); TTRPG safety tools encouraged |
 
 {{< hextra/hero-button text="Submit an Event on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events" >}}
