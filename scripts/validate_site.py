@@ -192,17 +192,18 @@ def validate_badges() -> None:
                     err(f"{octx}.validThrough ({valid_through}) has expired!")
 
 
-def validate_exhibitors() -> int:
+def validate_exhibitors() -> tuple[int, int]:
     if not EXHIBITORS_DIR.is_dir():
         err("Missing assets/exhibitors/ directory")
-        return 0
+        return 0, 0
 
     yaml_files = sorted(EXHIBITORS_DIR.glob("*/exhibitor.yaml"))
     if not yaml_files:
         err("No assets/exhibitors/*/exhibitor.yaml files found")
-        return 0
+        return 0, 0
 
     seen_slugs: set[str] = set()
+    sponsor_only_count = 0
     required_keys = ("slug", "title", "link", "image", "description", "websiteLabel", "website", "bio")
 
     for yaml_path in yaml_files:
@@ -211,10 +212,14 @@ def validate_exhibitors() -> int:
         text = yaml_path.read_text(encoding="utf-8")
 
         scalars: dict[str, str] = {}
-        for key in required_keys + ("youtube",):
+        for key in required_keys + ("youtube", "exhibiting"):
             m = re.search(rf"(?m)^{re.escape(key)}:\s*(.+)$", text)
             if m:
                 scalars[key] = unquote_yaml(m.group(1))
+
+        is_sponsor_only = scalars.get("exhibiting", "").lower() == "false"
+        if is_sponsor_only:
+            sponsor_only_count += 1
 
         for key in required_keys:
             if not scalars.get(key):
@@ -272,7 +277,8 @@ def validate_exhibitors() -> int:
             if "http://" in line and not line.strip().startswith("#"):
                 err(f"{ctx}:{idx}: cleartext http:// URL found")
 
-    return len(seen_slugs)
+    exhibitor_count = len(seen_slugs) - sponsor_only_count
+    return exhibitor_count, sponsor_only_count
 
 
 def validate_assets() -> None:
@@ -312,11 +318,14 @@ def validate_stale_counts(exhibitor_count: int) -> None:
 def main() -> int:
     validate_event_yaml()
     validate_badges()
-    exhibitor_count = validate_exhibitors()
+    exhibitor_count, sponsor_only_count = validate_exhibitors()
     validate_assets()
     validate_stale_counts(exhibitor_count)
 
-    print(f"TTGX site validation complete ({exhibitor_count} exhibitors checked).")
+    if sponsor_only_count:
+        print(f"TTGX site validation complete ({exhibitor_count} exhibitors checked, {sponsor_only_count} sponsor-only).")
+    else:
+        print(f"TTGX site validation complete ({exhibitor_count} exhibitors checked).")
     if warnings:
         print(f"\nWarnings ({len(warnings)}):")
         for item in warnings:

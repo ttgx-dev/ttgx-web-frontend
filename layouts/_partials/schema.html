@@ -1,5 +1,6 @@
 {{- $eventData := site.Data.event -}}
 {{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $allParticipants := partial "exhibitors/all.html" (dict "includeSponsorsOnly" true) -}}
 {{- $exhibitorCount := len $allExhibitors -}}
 {{- $isEarlyBird := and (eq $eventData.phase "early_bird") $eventData.earlyBird.active -}}
 {{- $graph := slice -}}
@@ -72,7 +73,7 @@
   {{- end -}}
   {{- $sponsors := slice -}}
   {{- range $slug := $eventData.sponsors -}}
-    {{- range (where $allExhibitors "slug" $slug) -}}
+    {{- range (where $allParticipants "slug" $slug) -}}
       {{- $sponsors = $sponsors | append (dict "@type" "Organization" "name" .title "url" (.link | absURL)) -}}
     {{- end -}}
   {{- end -}}

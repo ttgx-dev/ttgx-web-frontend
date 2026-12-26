@@ -1,0 +1,50 @@
+slug: "leder-games"
+title: "Leder Games"
+link: "/exhibitors/details/leder-games/"
+image: "exhibitors/leder-games/logo.png"
+exhibiting: false
+eventNote: "Leder Games is an Official Sponsor of TTGX 2027 (Attendee Tote Bag Sponsor) and will be at the expo running scheduled events rather than staffing a booth in the Exhibit Hall."
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+description: "Leder Games is a Saint Paul, Minnesota board game publisher known for Root, Ahoy, and their new racing game Kart. Official Sponsor and scheduled event host at TTGX 2027."
+websiteLabel: "Visit the Leder Games website"
+website: "https://ledergames.com/"
+bio: |
+  Since 2014, Leder Games has been building immersive designs that put players first. In 2016 we released Vast: The Crystal Caverns, a ground-breaking asymmetric strategy game. In 2018, we released [Root](https://ledergames.com/products/root-a-game-of-woodland-might-and-right), which has won numerous international gaming awards for both its design and production. Since then, we have released many acclaimed games, including [Vast: The Mysterious Manor](https://ledergames.com/products/vast-the-mysterious-manor), [Fort](https://ledergames.com/products/fort), and [Ahoy](https://ledergames.com/products/ahoy).
+
+  At Leder Games we believe games bring people together. We strive to create games that reward repeat play and create fun, engaging experiences that bring players of all kinds to the table. Game design, art direction, illustration, and product design are all handled holistically from the start of every project until its completion.
+
+  This creative spirit extends to the structure of the company. The vast majority of our staff are employed full-time and have benefits. Everyone is enfranchised in the success of all of our games, both old and new. We pay our interns too.
+
+  This means we might be a little slower at making games than your average game company, but we work hard to treat our titles with the utmost care and create games that can stand the test of time.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/LederGames"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/ledergames/"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@ledergamesmedia"
+    icon: "youtube"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/leder.games"
+    icon: "bluesky"
+  - title: "Discord"
+    link: "https://discord.gg/T7RsV88Qbw"
+    icon: "discord"
+gamesTitle: "Featured Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Root"
+    link: "https://boardgamegeek.com/boardgame/237182/root"
+    image: "exhibitors/leder-games/leder-games-root.jpg"
+  - title: "Kart"
+    link: "https://boardgamegeek.com/boardgame/475307/kart"
+    image: "exhibitors/leder-games/leder-games-kart.jpg"
+  - title: "Ahoy"
+    link: "https://boardgamegeek.com/boardgame/359402/ahoy"
+    image: "exhibitors/leder-games/leder-games-ahoy.jpg"

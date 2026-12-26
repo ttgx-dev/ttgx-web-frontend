@@ -6,18 +6,22 @@
   {{- end -}}
 
   {{- /* Build enriched SEO title featuring top games when available */ -}}
-  {{- $seoTitle := printf "%s - TTGX 2027 Exhibitor | Twin Cities Tabletop Games Expo" $ex.title -}}
+  {{- $isSponsorOnly := eq $ex.exhibiting false -}}
+  {{- $roleLabel := cond $isSponsorOnly "Official Sponsor" "Exhibitor" -}}
+  {{- $roleShort := cond $isSponsorOnly "Sponsor" "Exhibitor" -}}
+  {{- $seoTitle := printf "%s - TTGX 2027 %s | Twin Cities Tabletop Games Expo" $ex.title $roleLabel -}}
   {{- with $ex.games -}}
     {{- $gameNames := slice -}}
     {{- range first 2 . -}}
       {{- $gameNames = $gameNames | append .title -}}
     {{- end -}}
     {{- if gt (len $gameNames) 0 -}}
-      {{- $candidate := printf "%s (%s) - TTGX 2027" $ex.title (delimit $gameNames ", ") -}}
+      {{- $suffix := cond $isSponsorOnly (printf " - TTGX 2027 %s" $roleShort) " - TTGX 2027" -}}
+      {{- $candidate := printf "%s (%s)%s" $ex.title (delimit $gameNames ", ") $suffix -}}
       {{- if le (len $candidate) 68 -}}
         {{- $seoTitle = $candidate -}}
       {{- else -}}
-        {{- $seoTitle = printf "%s (%s) - TTGX 2027" $ex.title (index $gameNames 0) -}}
+        {{- $seoTitle = printf "%s (%s)%s" $ex.title (index $gameNames 0) $suffix -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}

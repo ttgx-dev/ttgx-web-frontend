@@ -1,5 +1,5 @@
 {{- $event := site.Data.event -}}
-{{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $allExhibitors := partial "exhibitors/all.html" (dict "includeSponsorsOnly" true) -}}
 {{- $cols := .Get "cols" | default "3" -}}
 {{- $label := .Get "label" | default "Featured giveaway games" -}}
 {{- $highlightCurrent := eq (.Get "highlightCurrent") "true" -}}

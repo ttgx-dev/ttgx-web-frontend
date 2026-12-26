@@ -17,7 +17,7 @@ faqs:
     a: Event Hosts who run at least 32 eligible player-hours (max seats × hours) earn a post-convention refund up to a 3-Day Base badge ($50 plus applicable taxes and fees, with the 6% processing fee waived), automatically verified and issued within 30 days after the expo.
 ---
 
-Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library](#game-library), Twin Cities Tabletop Games Expo (**TTGX**) hosts three days of **scheduled board game events** in Brooklyn Center, MN (**April 16-18, 2027**). Events are hosted by attendees, exhibitors, and local tabletop groups, and are included with admission by default.
+Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library](#game-library), Twin Cities Tabletop Games Expo (**TTGX**) hosts three days of **scheduled board game events** in Brooklyn Center, MN (**April 16-18, 2027**). Events are hosted by attendees, exhibitors, official sponsors like [Leder Games](/exhibitors/details/leder-games/), and local tabletop groups, and are included with admission by default.
 
 ## Event Types
 

@@ -18,7 +18,7 @@
 .ttgx-exhibitor-mosaic--sponsors {
     background: linear-gradient(135deg, var(--ttgx-accent-gold-bg), var(--ttgx-bg-surface));
     border: 1px solid var(--ttgx-accent-gold-border);
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
     padding: 1rem;
 }
@@ -425,6 +425,10 @@
         gap: 0.55rem;
         padding: 0.55rem;
     }
+
+    .ttgx-exhibitor-mosaic--sponsors {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 520px) {
@@ -442,10 +446,6 @@
     .ttgx-exhibitor-mosaic {
         gap: 0.45rem;
         padding: 0.45rem;
-    }
-
-    .ttgx-exhibitor-mosaic--sponsors {
-        grid-template-columns: 1fr;
     }
 }
 

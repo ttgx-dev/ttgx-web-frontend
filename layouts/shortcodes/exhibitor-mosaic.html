@@ -1,5 +1,6 @@
 {{- $event := site.Data.event -}}
 {{- $allExhibitors := partial "exhibitors/all.html" . -}}
+{{- $allParticipants := partial "exhibitors/all.html" (dict "includeSponsorsOnly" true) -}}
 {{- $exhibitors := $allExhibitors -}}
 {{- $sponsorSlugs := $event.sponsors | default (slice) -}}
 {{- with .Get "sponsors" -}}
@@ -24,7 +25,7 @@
   {{- $exhibitors = slice -}}
   {{- range $slugs -}}
     {{- $slug := . -}}
-    {{- $matches := where $allExhibitors "slug" $slug -}}
+    {{- $matches := where $allParticipants "slug" $slug -}}
     {{- if not $matches -}}
       {{- errorf "exhibitor-mosaic shortcode references unknown exhibitor slug %q" $slug -}}
     {{- end -}}

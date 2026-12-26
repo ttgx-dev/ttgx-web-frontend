@@ -9,11 +9,11 @@ Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors*
 
 ## Official Sponsors
 
-{{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="2" >}}
+{{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="3" >}}
 
-## All Exhibitors & Publishers
+## All Exhibitors
 
-{{< exhibitor-mosaic captions="true" excludeSponsors="true" filterable="true" eagerCount="4" >}}
+{{< exhibitor-mosaic captions="true" filterable="true" eagerCount="4" >}}
 
 {{< callout >}}
   More exhibitors coming soon!

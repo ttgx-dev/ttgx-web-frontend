@@ -10,6 +10,8 @@
   {{- $currentEdition := int ($event.edition | default 2027) -}}
   {{- $editions := $ex.editions | default (slice $currentEdition) -}}
   {{- $isPastExhibitor := not (in $editions $currentEdition) -}}
+  {{- $isSponsorOnly := eq $ex.exhibiting false -}}
+  {{- $isSponsor := in ($event.sponsors | default (slice)) $ex.slug -}}
   <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
     <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--article ttgx-page-sheet--exhibitor hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
@@ -23,7 +25,7 @@
           {{- if $isPastExhibitor }}
           <div class="ttgx-callout ttgx-callout--info" role="note">
             <div class="ttgx-callout__body">
-              <p><strong>Past Exhibitor Archive:</strong> {{ $ex.title }} exhibited at an earlier edition of TTGX. <a href="/exhibitors/">View the current {{ $currentEdition }} exhibitor lineup</a>.</p>
+              <p><strong>Past {{ if $isSponsorOnly }}Sponsor{{ else }}Exhibitor{{ end }} Archive:</strong> {{ $ex.title }} {{ if $isSponsorOnly }}sponsored{{ else }}exhibited at{{ end }} an earlier edition of TTGX. <a href="/exhibitors/">View the current {{ $currentEdition }} exhibitor lineup</a>.</p>
             </div>
           </div>
           {{- end }}
@@ -41,12 +43,19 @@
             </div>
 
             <p class="ttgx-exhibitor-meta">
-              Exhibiting at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}
-              {{- with $ex.booth }} | Booth {{ . }}{{ end -}}
+              {{- if $isSponsorOnly -}}
+                Official Sponsor &amp; Scheduled Event Host at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}
+              {{- else if $isSponsor -}}
+                Official Sponsor &amp; Exhibitor at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}
+                {{- with $ex.booth }} | Booth {{ . }}{{ end -}}
+              {{- else -}}
+                Exhibiting at {{ $event.name }} | {{ $event.dates }} | {{ $event.venue.area }}
+                {{- with $ex.booth }} | Booth {{ . }}{{ end -}}
+              {{- end -}}
             </p>
 
             {{- with $ex.categories }}
-            <ul class="ttgx-exhibitor-cats" aria-label="Exhibitor categories">
+            <ul class="ttgx-exhibitor-cats" aria-label="{{ if $isSponsorOnly }}Sponsor categories{{ else }}Exhibitor categories{{ end }}">
               {{- range . }}
               <li><a href="/exhibitors/?category={{ . | urlize }}">{{ . }}</a></li>
               {{- end }}
@@ -55,6 +64,14 @@
 
             <p class="ttgx-exhibitor-website"><a class="ttgx-button-secondary" href="{{ $ex.website }}" target="_blank" rel="noopener">{{ $ex.websiteLabel }}<span class="hx:sr-only"> (opens in a new tab)</span></a></p>
           </div>
+
+          {{- if or $isSponsorOnly $ex.eventNote }}
+          <div class="ttgx-callout ttgx-callout--info" role="note">
+            <div class="ttgx-callout__body">
+              <p><strong>Official Sponsor &amp; Event Host:</strong> {{ $ex.eventNote | default (printf "%s is an Official Sponsor of %s %d and will be running scheduled events rather than staffing a booth in the Exhibit Hall." $ex.title $event.shortName $currentEdition) }} <a href="/events/">View scheduled event info</a>.</p>
+            </div>
+          </div>
+          {{- end }}
 
           <div class="ttgx-exhibitor-description">
             {{ .Content }}
@@ -145,14 +162,23 @@
             {{- end }}
           {{- end -}}
 
+          {{- $ctaHeading := printf "Meet %s at %s" $ex.title $event.shortName -}}
           {{- $ctaBody := printf "Visit %s and %d+ other exhibitors %s in %s, plus our %s game library, scheduled board game events, and free parking." $ex.title (sub (len $allExhibitors) 1) $event.dates $event.venue.area $event.stats.libraryGames -}}
+          {{- $ctaSecondaryText := "All Exhibitors" -}}
+          {{- $ctaSecondaryLink := "/exhibitors/" -}}
+          {{- if $isSponsorOnly -}}
+            {{- $ctaHeading = printf "Play with %s at %s" $ex.title $event.shortName -}}
+            {{- $ctaBody = printf "Join %s's scheduled events and explore %d+ exhibitors %s in %s, plus our %s game library and free parking." $ex.title (len $allExhibitors) $event.dates $event.venue.area $event.stats.libraryGames -}}
+            {{- $ctaSecondaryText = "Explore Events" -}}
+            {{- $ctaSecondaryLink = "/events/" -}}
+          {{- end -}}
           {{- partial "badge-cta.html" (dict
-            "heading" (printf "Meet %s at %s" $ex.title $event.shortName)
+            "heading" $ctaHeading
             "body" $ctaBody
             "ctaText" "Buy Badges"
             "ctaLink" "/#badges"
-            "secondaryText" "All Exhibitors"
-            "secondaryLink" "/exhibitors/"
+            "secondaryText" $ctaSecondaryText
+            "secondaryLink" $ctaSecondaryLink
             "ariaLabel" "Get your TTGX badge"
           ) -}}
         </div>
