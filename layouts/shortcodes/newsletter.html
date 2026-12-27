@@ -5,12 +5,34 @@
 <section class="ttgx-newsletter" aria-labelledby="{{ $id }}">
   <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
   <p class="ttgx-newsletter__body">{{ $body }}</p>
-  <iframe
-    title="{{ $heading }}"
-    loading="lazy"
-    src="{{ $event.links.newsletterEmbed }}"
-    sandbox="allow-forms allow-scripts allow-same-origin"
-    referrerpolicy="no-referrer"
-  ></iframe>
+  <form
+    class="ttgx-newsletter__form"
+    method="POST"
+    action="{{ $event.links.newsletterAction }}"
+    target="_blank"
+    novalidate
+  >
+    <label class="ttgx-newsletter__label" for="{{ $id }}-email">Email address</label>
+    <div class="ttgx-newsletter__row">
+      <input
+        class="ttgx-newsletter__input"
+        type="email"
+        id="{{ $id }}-email"
+        name="EMAIL"
+        autocomplete="email"
+        inputmode="email"
+        placeholder="you@example.com"
+        required
+      >
+      <button class="ttgx-button-primary ttgx-newsletter__submit" type="submit">Subscribe</button>
+    </div>
+    <div class="ttgx-newsletter__hp" aria-hidden="true">
+      <label for="{{ $id }}-hp">Leave this field empty</label>
+      <input type="text" id="{{ $id }}-hp" name="email_address_check" value="" tabindex="-1" autocomplete="off">
+    </div>
+    <input type="hidden" name="locale" value="en">
+    <input type="hidden" name="html_type" value="simple">
+    <p class="ttgx-newsletter__status" role="status" aria-live="polite"></p>
+  </form>
   <p class="ttgx-newsletter__privacy">For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
 </section>

@@ -56,6 +56,8 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
   {{< card title="Get Driving Directions" subtitle="Heritage Center of Brooklyn Center · 6155 Earle Brown Dr, Brooklyn Center, MN 55430." icon="location-marker" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
 {{< /cards >}}
 
+{{< venue-gallery >}}
+
 ## Venue Logistics: Wi-Fi, Bags & Strollers
 
 **Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. **Standard strollers are allowed** at the convention.
@@ -64,7 +66,7 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and we are planning **rotating food trucks in the parking lot** for evening dining. No on-site convention breakfast is served. Embassy Suites guests get free made-to-order breakfast, and coffee and bagel shops are 2-4 minutes away. Re-entry with your badge is always allowed.
 
-Refillable water bottles are welcome. General outside food is restricted by the venue; if you have diabetes, severe food allergies, medical dietary needs, or infant formula/food requirements, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time so we can coordinate clearly with Heritage Center staff.
+Refillable water bottles are welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted** - email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 
 ### Nearby Restaurants, Coffee & Groceries
 
@@ -72,18 +74,17 @@ Refillable water bottles are welcome. General outside food is restricted by the 
 
 | Spot | Distance | Notes |
 | :--- | :--- | :--- |
-| **6300 Restaurant & Lounge** | Connected (Embassy Suites) | Sit-down American fare, flatbreads, steaks & lounge drinks |
-| **Einstein Bros. Bagels / Starbucks / Dunkin'** | 2-4 min drive (~10-15 min walk) | Morning coffee, bagels & quick breakfast runs (Shingle Creek Crossing) |
-| **Pollo Campero** | 2-4 min drive (~12 min walk) | Grilled/fried chicken, empanadas & plantains |
-| **Captain Crab** | 2-4 min drive (~12 min walk) | Cajun seafood boils & po'boys |
-| **Brothers Taqueria** | 2-4 min drive (~12 min walk) | Street tacos, fajitas & Mexican fare |
-| **Panda Express** | 2-4 min drive (~12 min walk) | Fast Chinese-American bowls & plates |
+| **6300 Restaurant & Lounge** | Connected (Embassy Suites) | Sit-down American fare, flatbreads, steaks & lounge drinks (dinner daily 5-10 PM) |
+| **Einstein Bros. Bagels / Starbucks / Dunkin'** | 2-4 min drive (~10-15 min walk) | Morning coffee, bagels & quick breakfast runs (daily 7 AM-2 PM) |
+| **Pollo Campero** | 2-4 min drive (~12 min walk) | Grilled/fried chicken, empanadas & plantains (daily 10 AM-10 PM) |
+| **Captain Crab** | 2-4 min drive (~12 min walk) | Cajun seafood boils & po'boys (until 11 PM Fri/Sat, 10 PM Sun) |
+| **Brothers Taqueria** | 2-4 min drive (~12 min walk) | Street tacos, fajitas & Mexican fare (late-night until 3 AM Fri/Sat, 11 PM Sun) |
+| **Panda Express** | 2-4 min drive (~12 min walk) | Fast Chinese-American bowls & plates (daily until 9 PM) |
 | **IHOP** | 3-4 min drive (Xerxes Ave N) | Breakfast all day, burgers & late-evening comfort food |
 | **Que Viet Village House III** | 5-8 min drive | Iconic Twin Cities Vietnamese (giant egg roll on a stick) |
 | **BB's Live Fire Grille** | 5-8 min drive | Local bar & grill, steaks & seafood |
 | **Dos Hermanos Grill** | 5-8 min drive | Mexican favorites & margaritas |
 | **Jambo Africa Restaurant** | 5-8 min drive | Kenyan & Liberian cuisine |
-| **Rose Garden Asian Bistro & Bar** | 5-8 min drive | Thai, Chinese & Japanese |
 | **Cub Foods & Sun Foods SuperMarket** | 3-5 min drive | Full grocery stores & deli for hotel-room snacks |
 
 ## Accessibility, Families & Service Animals

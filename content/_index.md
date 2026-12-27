@@ -52,9 +52,9 @@ Interested in exhibiting or sponsoring? [Apply through Tabletop.Events](https://
 
 ## Organized by Local Gaming & Event Veterans
 
-Meet the organizers on our [About Us](/about-us/) page.
+*TTGX is independently produced by Trove Expo Group, LLC. Our founders have been active organizers and contributors in Minnesota's tabletop and tech communities, including Minnestar, Protospiel MN, and 2D Con.* Meet the organizers on our [About Us](/about-us/) page.
 
-{{< organizer-credentials >}}
+{{< organizer-credentials internal="true" >}}
 
 ## Frequently Asked Questions
 

@@ -97,7 +97,7 @@ menu:
 params:
   title: Twin Cities Tabletop Games Expo
   images:
-    - /images/social-card.webp
+    - /images/social-card.jpg
   banner:
     key: early-bird-dec-2026
     message: '[Early Bird saves $10 through Dec 31 + monthly giveaways →](/#badges)'

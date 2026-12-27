@@ -33,6 +33,14 @@
 <script src="{{ $yt.RelPermalink }}"{{ with $yt.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
 {{- end -}}
 
+{{- with resources.Get "js/newsletter.js" -}}
+  {{- $nl := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $nl = $nl | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $nl.RelPermalink }}"{{ with $nl.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+
 {{- if eq .RelPermalink "/exhibitors/" -}}
 {{- with resources.Get "js/exhibitor-filter.js" -}}
   {{- $ef := . -}}

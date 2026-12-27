@@ -9,7 +9,7 @@
 {{- $eventId := printf "%s#event" $homeUrl -}}
 {{- $websiteId := printf "%s#website" $homeUrl -}}
 {{- $logoUrl := "android-chrome-512x512.png" | absURL -}}
-{{- $socialImage := (index site.Params.images 0 | default "/images/social-card.webp") | absURL -}}
+{{- $socialImage := (index site.Params.images 0 | default "/images/social-card.jpg") | absURL -}}
 
 {{- $organizer := dict
   "@type" "Organization"

@@ -425,16 +425,110 @@
     max-width: 58ch;
 }
 
-.ttgx-newsletter iframe {
-    border: 0;
-    display: block;
-    height: 280px;
-    min-height: 260px;
+.ttgx-newsletter__form {
     margin: 0 auto;
-    max-width: 100%;
-    overflow: visible;
-    padding: 0;
-    width: 540px;
+    max-width: 34rem;
+    text-align: left;
+}
+
+.ttgx-newsletter__label {
+    color: var(--ttgx-text-primary);
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+.ttgx-newsletter__row {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.ttgx-newsletter__input {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-sm);
+    color: var(--ttgx-text-primary);
+    flex: 1 1 auto;
+    font: inherit;
+    min-height: 2.85rem;
+    min-width: 0;
+    padding: 0.55rem 0.8rem;
+}
+
+.ttgx-newsletter__input:focus-visible {
+    border-color: var(--ttgx-brand-primary);
+    outline: var(--ttgx-focus-outline);
+    outline-offset: 2px;
+}
+
+.ttgx-newsletter__submit {
+    cursor: pointer;
+    flex: 0 0 auto;
+    min-height: 2.85rem;
+    padding: 0.55rem 1.25rem;
+    white-space: nowrap;
+}
+
+.ttgx-newsletter__submit:disabled {
+    cursor: wait;
+    opacity: 0.72;
+}
+
+.ttgx-newsletter__hp {
+    height: 1px;
+    left: -9999px;
+    overflow: hidden;
+    position: absolute;
+    width: 1px;
+}
+
+.ttgx-newsletter__status {
+    font-size: 0.88rem;
+    font-weight: 600;
+    line-height: 1.45;
+    margin: 0.55rem 0 0;
+    min-height: 1.25rem;
+}
+
+.ttgx-newsletter__status.is-success {
+    color: var(--ttgx-status-success);
+}
+
+.ttgx-newsletter__status.is-error {
+    color: #991b1b;
+}
+
+/* Venue photo gallery */
+.ttgx-venue-gallery {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 1.25rem 0 1.5rem;
+}
+
+.ttgx-venue-gallery__card {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-md);
+    box-shadow: var(--ttgx-shadow-card);
+    margin: 0;
+    overflow: hidden;
+}
+
+.ttgx-venue-gallery__card img {
+    aspect-ratio: 16 / 10;
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.ttgx-venue-gallery__caption {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.85rem;
+    line-height: 1.4;
+    padding: 0.65rem 0.85rem;
 }
 
 .ttgx-newsletter__privacy {
@@ -526,7 +620,8 @@
     }
 
     .ttgx-pricing-grid,
-    .ttgx-perks {
+    .ttgx-perks,
+    .ttgx-venue-gallery {
         grid-template-columns: 1fr;
     }
 
@@ -537,13 +632,7 @@
 
 @media (max-width: 640px) {
     .ttgx-newsletter {
-        padding: 1rem 0.75rem;
-    }
-
-    .ttgx-newsletter iframe {
-        height: 360px;
-        min-height: 360px;
-        width: 100%;
+        padding: 1rem 0.85rem;
     }
 
     .ttgx-badge-cta {
@@ -568,6 +657,14 @@
 @media (max-width: 520px) {
     .ttgx-merch-strip__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ttgx-newsletter__row {
+        flex-direction: column;
+    }
+
+    .ttgx-newsletter__submit {
+        width: 100%;
     }
 }
 

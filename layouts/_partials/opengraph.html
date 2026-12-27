@@ -11,8 +11,18 @@
 {{- with .Site.Params.title }}
 <meta property="og:site_name" content="{{ . }}" />
 {{- end }}
-{{- with $.Params.images -}}
-  {{- range first 6 . }}
+{{- $exOgCard := false -}}
+{{- if and (strings.HasPrefix .RelPermalink "/exhibitors/details/") .Params.exhibitor -}}
+  {{- $exOgCard = partial "exhibitors/og-card.html" . -}}
+{{- end -}}
+{{- if $exOgCard -}}
+<meta property="og:image" content="{{ $exOgCard.Permalink }}" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="{{ $exOgCard.Width }}" />
+<meta property="og:image:height" content="{{ $exOgCard.Height }}" />
+<meta property="og:image:alt" content="{{ .Params.exhibitor.title }} at Twin Cities Tabletop Games Expo 2027" />
+{{- else if $.Params.images -}}
+  {{- range first 6 $.Params.images }}
     {{- with $.Resources.GetMatch . }}
 <meta property="og:image" content="{{ .Permalink }}" />
     {{- else }}
@@ -30,7 +40,10 @@
       {{- $image = relURL (strings.TrimPrefix "/" $image) -}}
     {{- end -}}
 <meta property="og:image" content="{{ $image | absURL }}" />
-<meta property="og:image:alt" content="Twin Cities Tabletop Games Expo - Minnesota Board Game Events" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Twin Cities Tabletop Games Expo - April 16-18, 2027 in Brooklyn Center, MN" />
   {{- end }}
 {{- end }}
 {{- if and .IsPage (eq .Section "news") }}

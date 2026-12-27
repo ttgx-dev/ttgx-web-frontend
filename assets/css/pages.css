@@ -197,6 +197,84 @@
     margin: 0;
 }
 
+/* Organizer credentials logo strip */
+.ttgx-logo-strip {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    list-style: none;
+    margin: 1.25rem 0 2rem;
+    padding: 0;
+}
+
+.ttgx-logo-strip__item {
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.ttgx-logo-strip__tile {
+    background: var(--ttgx-bg-surface);
+    border: 1px solid var(--ttgx-border-subtle);
+    border-radius: var(--ttgx-radius-md);
+    box-shadow: var(--ttgx-shadow-card);
+    color: var(--ttgx-text-primary);
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    overflow: hidden;
+    text-decoration: none;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.ttgx-logo-strip__tile:hover {
+    border-color: var(--ttgx-brand-primary);
+    box-shadow: var(--ttgx-shadow-card-hover);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .ttgx-logo-strip__tile {
+        transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+    }
+
+    .ttgx-logo-strip__tile:hover {
+        transform: translateY(-2px);
+    }
+}
+
+.ttgx-logo-strip__tile:focus-visible {
+    outline: var(--ttgx-focus-outline);
+    outline-offset: 2px;
+}
+
+.ttgx-logo-strip__stage {
+    align-items: center;
+    aspect-ratio: 16 / 10;
+    background: var(--ttgx-bg-logo-stage);
+    display: flex;
+    justify-content: center;
+    padding: 0.9rem;
+    width: 100%;
+}
+
+.ttgx-logo-strip__stage img {
+    height: auto;
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    width: auto;
+}
+
+.ttgx-logo-strip__name {
+    border-top: 1px solid var(--ttgx-border-subtle);
+    color: var(--ttgx-brand-primary);
+    font-size: 0.88rem;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 0.6rem 0.75rem;
+    text-align: center;
+}
+
 /* Branded 404 Page */
 .ttgx-not-found {
     margin: 2rem auto;
@@ -239,5 +317,9 @@
     .ttgx-organizer-grid,
     .ttgx-schedule__controls {
         grid-template-columns: 1fr;
+    }
+
+    .ttgx-logo-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
