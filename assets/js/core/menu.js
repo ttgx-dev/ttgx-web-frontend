@@ -131,4 +131,15 @@ document.addEventListener('DOMContentLoaded', function () {
       }
     });
   });
+
+  // Reset mobile drawer scroll-lock/inert state when leaving or restoring via bfcache
+  function resetMenuOnLeaveOrRestore() {
+    if (isMenuOpen()) {
+      toggleMenu({ restoreFocus: false });
+    }
+  }
+  window.addEventListener('pagehide', resetMenuOnLeaveOrRestore);
+  window.addEventListener('pageshow', (e) => {
+    if (e.persisted) resetMenuOnLeaveOrRestore();
+  });
 });

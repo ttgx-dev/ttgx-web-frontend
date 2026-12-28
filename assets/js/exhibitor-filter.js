@@ -71,7 +71,7 @@
         } else {
           url.searchParams.set("category", activeSlug);
         }
-        window.history.replaceState(null, "", url.toString());
+        window.history.replaceState(window.history.state, "", url.toString());
       } catch (_) {}
     }
   }
