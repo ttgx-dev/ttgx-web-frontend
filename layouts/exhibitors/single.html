@@ -14,7 +14,7 @@
   {{- $isSponsor := in ($event.sponsors | default (slice)) $ex.slug -}}
   <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--article ttgx-page-sheet--exhibitor hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
+    <main id="content" class="ttgx-page-sheet ttgx-page-sheet--article ttgx-page-sheet--exhibitor hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-8 hx:px-6 hx:pt-4 hx:md:px-12">
       <article class="ttgx-article">
         {{ partial "breadcrumb.html" (dict "page" . "enable" true) }}
         <div class="ttgx-exhibitor-title-row">

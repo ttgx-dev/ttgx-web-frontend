@@ -1,7 +1,7 @@
 {{ define "main" }}
   <div class="hx:mx-auto hx:flex hx:w-full ttgx-layout-shell">
     {{ partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-    <main id="content" tabindex="-1" class="ttgx-page-sheet ttgx-page-sheet--404 hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-12 hx:px-6 hx:pt-8 hx:md:px-12">
+    <main id="content" class="ttgx-page-sheet ttgx-page-sheet--404 hx:w-full hx:break-words hx:min-h-[calc(100vh-var(--navbar-height))] hx:min-w-0 hx:mx-auto hx:pb-12 hx:px-6 hx:pt-8 hx:md:px-12">
       <section class="ttgx-not-found" aria-labelledby="ttgx-404-title">
         <p class="ttgx-not-found__code">404</p>
         <h1 id="ttgx-404-title" class="ttgx-page-title">That table isn't on the map</h1>
