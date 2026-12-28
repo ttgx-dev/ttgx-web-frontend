@@ -1,7 +1,7 @@
 ---
 title: Convention Policies & Legal Information
-seoTitle: Policies & Rules - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: "Official policies for Twin Cities Tabletop Games Expo (TTGX 2027): Code of Conduct, General Attendee Policies, Refund & Transfer Policy, Event Host Policy, Exhibitor Rules, Terms of Use, Privacy Policy, and Sweepstakes Rules."
+seoTitle: Policies & Rules - TTGX 2027
+description: "Official TTGX 2027 policies: Code of Conduct, Attendee Policies, Refund & Transfer, Event Host, Exhibitor Rules, Accessibility, Terms, Privacy, and Sweepstakes."
 toc: false
 ---
 

@@ -1,5 +1,5 @@
 {{- $desc := "" -}}
-{{- with .Description | plainify | htmlUnescape -}}
+{{- with (.Description | default .Params.description) | plainify | htmlUnescape -}}
   {{- $desc = . -}}
 {{- else -}}
   {{- if .IsHome -}}
@@ -7,7 +7,8 @@
       {{- $desc = . -}}
     {{- end -}}
   {{- else -}}
-    {{- $desc = .Summary | plainify | htmlUnescape | chomp -}}
+    {{- $desc = .Summary | plainify | htmlUnescape | replaceRE `(?i)\s*\(opens in a new tab\)` "" | chomp -}}
   {{- end -}}
 {{- end -}}
-{{- partial "utils/expand-tokens.html" ($desc | strings.TrimSpace) -}}
+{{- $desc = $desc | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- partial "utils/expand-tokens.html" $desc -}}

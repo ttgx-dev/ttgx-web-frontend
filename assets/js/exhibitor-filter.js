@@ -5,8 +5,14 @@
 
   const buttons = Array.from(filterWrap.querySelectorAll("[data-filter-category]"));
   const statusEl = filterWrap.querySelector("[data-filter-status]");
+  const sponsorNoteEl = filterWrap.querySelector("[data-sponsor-only-note]");
   const items = Array.from(grid.querySelectorAll("[data-categories]"));
   const validSlugs = new Set(buttons.map(function (b) { return b.getAttribute("data-filter-category"); }));
+  let sponsorOnlyList = [];
+  try {
+    const raw = filterWrap.getAttribute("data-sponsor-only");
+    if (raw) sponsorOnlyList = JSON.parse(raw);
+  } catch (_) {}
 
   function applyFilter(slug, syncUrl) {
     const activeSlug = validSlugs.has(slug) ? slug : "all";
@@ -31,6 +37,30 @@
       statusEl.textContent = activeSlug === "all"
         ? "Showing all " + shown + " exhibitors."
         : "Showing " + shown + " exhibitors in " + activeLabel + ".";
+    }
+
+    if (sponsorNoteEl) {
+      const matchingSponsors = activeSlug === "all"
+        ? []
+        : sponsorOnlyList.filter(function (s) {
+            return Array.isArray(s.categories) && s.categories.includes(activeSlug);
+          });
+      if (matchingSponsors.length > 0) {
+        sponsorNoteEl.replaceChildren();
+        sponsorNoteEl.appendChild(document.createTextNode("Also at TTGX (Events Only, No Booth): "));
+        matchingSponsors.forEach(function (s, idx) {
+          if (idx > 0) sponsorNoteEl.appendChild(document.createTextNode(", "));
+          const link = document.createElement("a");
+          link.href = s.link;
+          link.textContent = s.title;
+          sponsorNoteEl.appendChild(link);
+        });
+        sponsorNoteEl.appendChild(document.createTextNode("."));
+        sponsorNoteEl.hidden = false;
+      } else {
+        sponsorNoteEl.replaceChildren();
+        sponsorNoteEl.hidden = true;
+      }
     }
 
     if (syncUrl && window.history && typeof window.history.replaceState === "function") {

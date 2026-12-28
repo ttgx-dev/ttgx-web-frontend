@@ -1,7 +1,7 @@
 ---
 title: Events
-seoTitle: Twin Cities & Minneapolis Board Game Events (2027) | TTGX
-description: Scheduled board game events, Learn-to-Play sessions, tournaments, TTRPGs, 1,000+ game library rules, Tabletop.Events signup timeline (7 PM CT), and Event Host 32-player-hour badge refunds at TTGX 2027.
+seoTitle: Board Game Events & Schedule (2027) | TTGX
+description: "Scheduled board game events, Learn-to-Plays, tournaments, TTRPGs, 1,000+ game library, 7 PM CT signup dates, and 32-player-hour GM refunds at TTGX 2027."
 toc: false
 type: blog
 faqs:
@@ -55,7 +55,7 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 | **3-Day All-In Early Registration** | **February 19, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-all-in-reg.ics) |
 | **General Event Registration Opens** | **February 26, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-general-reg.ics) |
 
-{{< newsletter heading="Get Notified When the Schedule Publishes" body="Join 700+ local gamers for exhibitor and giveaway updates." >}}
+{{< newsletter heading="Stay Updated on TTGX" body="Sign up for our monthly newsletter for convention news and reminders ahead of event registration." >}}
 
 {{< badge-cta secondaryText="Browse Exhibitors" secondaryLink="/exhibitors/" >}}
 
@@ -69,7 +69,7 @@ Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG for
 
 | Topic | TTGX 2027 Rule |
 | :--- | :--- |
-| **Early Close (Jan 22, 2027)** | Guarantees inclusion in the **Feb 17 schedule preview** & priority table assignment |
+| **Early Close (Jan 22, 2027)** | Guarantees inclusion in the **Feb 17 schedule preview** & priority table assignment (submissions after Jan 22 remain open until Mar 19, scheduled space-available) |
 | **Late Close (Mar 19, 2027)** | Scheduled space-available after the initial signup rush |
 | **Player No-Shows** | Protected: showing up prepared earns full scheduled player-hours regardless of turnout |
 | **Game Copies** | Plan to bring your own copy |

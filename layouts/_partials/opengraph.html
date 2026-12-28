@@ -32,6 +32,9 @@
       {{- end -}}
 <meta property="og:image" content="{{ $image | absURL }}" />
     {{- end }}
+    {{- with $.Params.ogImageAlt }}
+<meta property="og:image:alt" content="{{ . }}" />
+    {{- end }}
   {{- end }}
 {{- else -}}
   {{- with $.Site.Params.images }}

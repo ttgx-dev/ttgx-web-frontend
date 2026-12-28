@@ -64,3 +64,5 @@ If you haven't been to a Minnesota board game convention before, don't stress ab
 {{< faq-list >}}
 
 {{< badge-cta heading="Join Us at TTGX" secondaryText="Explore TTGX Events" secondaryLink="/events/" >}}
+
+{{< newsletter heading="TTGX Newsletter" body="Planning to visit Twin Cities Tabletop Games Expo in April 2027? Sign up for our monthly email with convention news and updates." >}}

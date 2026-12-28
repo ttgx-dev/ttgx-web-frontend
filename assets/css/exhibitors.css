@@ -120,7 +120,7 @@
 
 .ttgx-exhibitor-filter__btn {
     background: var(--ttgx-bg-surface);
-    border: 1px solid var(--ttgx-border-strong);
+    border: 1px solid var(--ttgx-border-control);
     border-radius: var(--ttgx-radius-pill);
     color: var(--ttgx-text-primary);
     cursor: pointer;
@@ -148,6 +148,23 @@
     font-size: 0.85rem;
     margin: 0.55rem 0 0;
     min-height: 1.25rem;
+}
+
+.ttgx-exhibitor-filter__note {
+    background: var(--ttgx-accent-gold-bg);
+    border: 1px solid var(--ttgx-accent-gold-border);
+    border-radius: var(--ttgx-radius-sm);
+    color: var(--ttgx-text-primary);
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin: 0.5rem 0 0;
+    padding: 0.5rem 0.75rem;
+}
+
+.ttgx-exhibitor-filter__note a {
+    color: var(--ttgx-brand-primary);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
 }
 
 /* Exhibitor detail hero & category pills */
@@ -210,10 +227,12 @@
 
 .ttgx-exhibitor-cats a {
     border-radius: var(--ttgx-radius-pill);
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
     font-size: 0.78rem;
     font-weight: 700;
-    padding: 0.25rem 0.7rem;
+    min-height: 1.75rem;
+    padding: 0.25rem 0.75rem;
     text-decoration: none;
 }
 
@@ -229,7 +248,7 @@
     background: linear-gradient(135deg, #102a36, #004b66);
     border: 1px solid var(--ttgx-border-strong);
     border-radius: var(--ttgx-radius-md);
-    margin: 1.5rem 0;
+    margin: 1.5rem auto;
     max-width: 48rem;
     overflow: hidden;
     position: relative;
@@ -258,6 +277,8 @@
 
 .ttgx-youtube-facade__play-bg {
     fill: var(--ttgx-brand-primary);
+    stroke: #ffffff;
+    stroke-width: 2px;
     transition: fill 150ms ease;
 }
 
@@ -319,6 +340,15 @@
     max-width: 100%;
     object-fit: contain !important;
     width: auto !important;
+}
+
+/* Exhibitor social cards (balance 2/4-item grids without inline style= vars) */
+.hextra-cards.ttgx-social-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.hextra-cards.ttgx-social-cards--2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
 }
 
 /* Exhibitor game cards (uniform 3-col width even for 1- or 2-game exhibitors) */
@@ -384,8 +414,14 @@
     text-decoration: none;
 }
 
-.ttgx-prize-card:hover .ttgx-prize-card__link {
+.ttgx-prize-card:hover .ttgx-prize-card__link,
+.ttgx-prize-card:focus-within .ttgx-prize-card__link {
     color: var(--ttgx-brand-primary);
+}
+
+.ttgx-prize-card:focus-within {
+    border-color: var(--ttgx-brand-primary);
+    box-shadow: var(--ttgx-shadow-card-hover);
 }
 
 .ttgx-prize-card__publisher {
@@ -432,6 +468,8 @@
 }
 
 @media (max-width: 520px) {
+    .hextra-cards.ttgx-social-cards,
+    .hextra-cards.ttgx-social-cards--2,
     .hextra-cards.ttgx-game-cards {
         grid-template-columns: 1fr !important;
     }
@@ -469,5 +507,10 @@
     .ttgx-prize-card--current,
     .ttgx-prize-card__badge {
         border: 1px solid CanvasText;
+    }
+
+    .ttgx-exhibitor-filter__btn.is-active {
+        border: 2px solid Highlight;
+        outline: 1px solid Highlight;
     }
 }

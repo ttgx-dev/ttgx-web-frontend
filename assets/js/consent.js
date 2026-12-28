@@ -162,16 +162,14 @@
 
     memoryAttribution = record;
     window.__ttgxAttribution = record;
-    if (!hasGlobalPrivacyControl()) {
-      try {
-        window.sessionStorage.setItem(attributionSessionKey, JSON.stringify(record));
-      } catch (_) {}
-    }
     return record;
   }
 
   function promoteAttributionToLocalStorage() {
     if (!memoryAttribution) return;
+    try {
+      window.sessionStorage.setItem(attributionSessionKey, JSON.stringify(memoryAttribution));
+    } catch (_) {}
     try {
       window.localStorage.setItem(attributionLocalKey, JSON.stringify(memoryAttribution));
     } catch (_) {}
@@ -479,9 +477,17 @@
     });
   }
 
+  function setPageInertForModal(isInert) {
+    document.querySelectorAll(".hextra-banner, .hextra-nav-container, main, footer").forEach(function (el) {
+      el.inert = isInert;
+    });
+  }
+
   function hideBanner() {
     banner.hidden = true;
     banner.removeAttribute("aria-modal");
+    document.documentElement.classList.remove("ttgx-consent-open");
+    setPageInertForModal(false);
     if (settingsLink) settingsLink.setAttribute("aria-expanded", "false");
   }
 
@@ -567,10 +573,13 @@
     }
 
     banner.hidden = false;
+    document.documentElement.classList.add("ttgx-consent-open");
     if (openedFromSettings) {
       banner.setAttribute("aria-modal", "true");
+      setPageInertForModal(true);
     } else {
       banner.removeAttribute("aria-modal");
+      setPageInertForModal(false);
       announceStatus("Your privacy choices dialog is open.");
     }
     if (settingsLink) settingsLink.setAttribute("aria-expanded", "true");
@@ -681,6 +690,9 @@
     }
 
     window.ttgxAnalyticsConsent = false;
+    try {
+      window.sessionStorage.removeItem(attributionSessionKey);
+    } catch (_) {}
     renderBanner(region ? "opt-in" : "checking-failed");
   }
 

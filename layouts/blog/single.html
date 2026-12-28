@@ -33,7 +33,7 @@
                     {{ end -}}
                     <img src="{{ $image | safeURL }}" alt="{{ $author.name }}" class="hx:inline-block hx:h-4 hx:w-4 hx:rounded-full" {{ if $lazyLoading }}loading="lazy"{{ end }} />
                   {{ end -}}
-                  <div class="hx:group-hover:underline">{{ $author.name }}</div>
+                  <div class="hx:group-hover:underline">{{ $author.name }}{{ if $author.link }}<span class="hx:sr-only"> (opens in a new tab)</span>{{ end }}</div>
                 </a>
               {{- else -}}
                 {{- if $i }}<span class="hx:mr-1">,</span>{{ end -}}<span class="hx:mx-1">{{ $author }}</span>

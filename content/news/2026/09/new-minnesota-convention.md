@@ -33,7 +33,7 @@ These events are all fantastic and have been staples of the board game scene for
 In my opinion there are a few compelling reasons why someone should come to TTGX when these larger events are an option:
 - Access to small and mid-sized publishers with amazing games that typically aren't at the larger events
 - It's a less crowded experience, making it easier to avoid massive groups of people
-- Significantly less expensive to attend for those in the Midwest United States, starting at [$20 for a day or $50 for the weekend](/#badges), with scheduled events included by default
+- Significantly less expensive to attend for those in the Midwest United States, starting at [$22.38 for a day or $54.46 for the weekend (incl. TTE fee; + MN tax)](/#badges), with scheduled events included by default
 
 Even if you go to the larger events, if you live in the Midwest TTGX is going to be a good bang for your buck.
 

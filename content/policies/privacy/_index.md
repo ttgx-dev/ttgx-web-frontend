@@ -1,10 +1,10 @@
 ---
 title: Privacy Policy
 seoTitle: Privacy Policy - Twin Cities Tabletop Games Expo (TTGX)
-description: How Trove Expo Group, LLC collects, uses, shares, and protects personal information on ttgexpo.com, including analytics, cookies, Global Privacy Control, and Minnesota privacy rights.
+description: "How Trove Expo Group, LLC handles personal data on ttgexpo.com: analytics, cookies, Global Privacy Control, and Minnesota privacy rights."
 summary: Data collection, service providers (Tabletop.Events, Brevo, GTM, Meta, Metricool, Cloud Run), cookies, GPC, and MN privacy rights.
 policyVersion: "2.0"
-effectiveDate: "December 20, 2026"
+effectiveDate: "December 27, 2026"
 noindex: true
 sitemap:
   disable: true
@@ -25,7 +25,7 @@ Depending on how you interact with TTGX, we may collect or receive:
 - **Registration & Participation Data:** Name, email address, badge tier, order/receipt ID, event submissions, exhibitor/staff applications, and sweepstakes entries submitted via Tabletop.Events, Google Forms, or email.
 - **Newsletter Data:** Email address and subscription preferences submitted via Brevo.
 - **Accessibility Accommodation Data:** Voluntarily provided accommodation details needed to coordinate ADA/accessibility support (never used for advertising or marketing).
-- **Optional Website Analytics & Campaign Measurement Data:** When optional analytics are enabled, page views, campaign UTM parameters, click IDs (`fbclid`, `gclid`), browser/cookie identifiers (`_ga`, `_fbp`, `_fbc`), and outbound badge-checkout clicks.
+- **Optional Website Analytics & Campaign Measurement Data:** When optional analytics are enabled, page views, campaign UTM parameters, click IDs (`fbclid`, `gclid`, `gbraid`, `wbraid`), browser/cookie identifiers (`_ga`, `_fbp`, `_fbc`), and outbound badge-checkout clicks.
 
 ## 3. Service Providers & Measurement Tools
 
@@ -48,14 +48,14 @@ We work with the following categories of service providers:
 | :--- | :--- | :--- | :--- |
 | `ttgx-analytics-consent` | `localStorage` | Remembers your privacy preference (`granted`, `denied`, or `default-on`) | Until cleared or changed |
 | `ttgx-privacy-region-v2` | `localStorage` | Caches whether your region uses opt-in or opt-out defaults | 24 hours |
-| `ttgx-attribution-v1` / `ttgx-attribution-session` | `localStorage` / `sessionStorage` | Stores campaign UTMs / click IDs for checkout attribution (purged on opt-out or GPC) | 30 days (when consented) |
+| `ttgx-attribution-v1` / `ttgx-attribution-session` | `localStorage` / `sessionStorage` | Stores campaign UTMs / click IDs (`fbclid`, `gclid`, `gbraid`, `wbraid`) for checkout attribution only when optional tracking is permitted (purged on opt-out or GPC) | 30 days / session (when consented) |
 | `_ga`, `_ga_*` | First-party cookie | Google Analytics 4 visit & session measurement | Up to 14 months (cleared on opt-out) |
 | `_fbp`, `_fbc` | First-party cookie | Meta Pixel campaign measurement | Up to 90 days (cleared on opt-out) |
 
 ## 5. Your Privacy Choices & Global Privacy Control (GPC)
 
 - **Global Privacy Control (GPC):** We honor the browser **Global Privacy Control (`navigator.globalPrivacyControl`)** signal automatically. When GPC is enabled, optional analytics, Meta Pixel, Metricool, and conversion correlation remain completely off without setting tracking cookies.
-- **Opt-Out / Opt-In Controls:** You can turn optional tracking off or change your choice at any time using the **Your Privacy Choices** button in the website footer. Turning off optional tracking revokes Google Consent Mode v2 and Meta Pixel consent, clears `_ga`/`_fbp`/`_fbc` cookies and stored attribution data, and stops outbound checkout correlation.
+- **Opt-Out / Opt-In Controls:** You can turn optional tracking off or change your choice at any time using the **Your Privacy Choices** button in the website footer. Turning off optional tracking revokes Google Consent Mode v2 and Meta Pixel consent, stops loading Metricool on subsequent page views, clears first-party `_ga`/`_fbp`/`_fbc` cookies and stored attribution data, and stops outbound checkout correlation (third-party cookies set on external domains must be cleared in your browser settings).
 - **No Monetary Sale:** We do not sell personal information for monetary compensation. Under certain state privacy laws, sharing online identifiers with advertising measurement partners (such as Meta) may be considered "targeted advertising" or "sharing"; you may opt out anytime via **Your Privacy Choices** or GPC.
 
 ## 6. Marketing Communications

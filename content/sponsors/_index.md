@@ -1,14 +1,16 @@
 ---
 title: Sponsor TTGX 2027
-seoTitle: Sponsor TTGX 2027 - Packages & À La Carte Options | Twin Cities Tabletop Games Expo
-description: Partner with Twin Cities Tabletop Games Expo (April 16-18, 2027) in Brooklyn Center, MN. Modular sponsorship packages ($1,000-$2,000), à la carte signage ($100-$1,500), and in-kind demo opportunities.
+seoTitle: Sponsor TTGX 2027 - Packages & Options
+description: "Sponsor Twin Cities Tabletop Games Expo (Apr 16-18, 2027) in Brooklyn Center, MN. Bundles ($1,000-$2,000), à la carte signage ($100-$1,500), and demo events."
 toc: false
 type: blog
 ---
 
-Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16-18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 1,000+ Game Library, and {{< exhibitor-count >}} confirmed exhibitors).
+Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16-18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue fire-code capacity, 13,000 sq ft Exhibit Hall, 1,000+ Game Library, {{< event "stats.newsletterSubscribers" >}} newsletter subscribers, and {{< exhibitor-count >}} confirmed exhibitors).
 
-Join founding Year-1 Official Sponsors **Office Dog Games**, **Speedrobo Games**, and **Leder Games**. Every official sponsor receives prominent placement on our website, social and newsletter shoutouts, and priority booth selection within their deposit group.
+Join founding Year-1 Official Sponsors [**Office Dog Games**](/exhibitors/details/office-dog-games/), [**Speedrobo Games**](/exhibitors/details/speedrobo-games/), and [**Leder Games**](/exhibitors/details/leder-games/). Every official sponsor receives prominent placement on our website, social and newsletter shoutouts, and priority booth selection within their deposit group. Planning a sponsored launch event or tournament? Submit by **January 22, 2027** (Early Host Close) for guaranteed inclusion in the February 17 schedule preview.
+
+{{< venue-gallery >}}
 
 ## Bundled Sponsorship Packages
 
@@ -17,7 +19,7 @@ Join founding Year-1 Official Sponsors **Office Dog Games**, **Speedrobo Games**
 | **The Big Turnout** | **\$1,000** | \$250 off | \$1,000 mix of physical media (table tents, window decals, pole banners, photo-ops, room banners) + **5 additional badges** |
 | **The Front to Back** | **\$2,000** | \$250 off | **2 full-page ads** (inside front & outside back cover of the official event booklet) + **5 additional badges** |
 
-## À La Carte Sponsorship Options
+## À La Carte Sponsorship Options {#a-la-carte-sponsorship-options}
 
 *Sponsors provide print-ready artwork assets, and TTGX handles production and placement. In line with our [Exhibitor Rules](/policies/exhibitor-rules/), all sponsor artwork must be human-created with no generative AI images.*
 
@@ -29,7 +31,7 @@ Join founding Year-1 Official Sponsors **Office Dog Games**, **Speedrobo Games**
 | **Photo-Op Cutout Display (up to ~96")** | **\$250** | Standee / photo-op display in high-traffic areas |
 | **Room Banner (48"×96")** | **\$500** | Per banner in Demo, Events, TTRPG, or Free Play rooms *(4 available)* |
 | **Free Beverage Sponsor** | **\$1,500** | 300 × 12oz branded concession drinks + prominent signage |
-| **Lanyard Sponsor** | **Sold Out** | Claimed by Office Dog |
+| **Lanyard Sponsor** | **Sold Out** | Claimed by Office Dog Games |
 | **Attendee Tote Bag Sponsor** | **Sold Out** | Claimed by Leder Games |
 
 ## In-Kind Donations, Sponsored Events & Co-Marketing

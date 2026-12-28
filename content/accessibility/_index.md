@@ -1,7 +1,7 @@
 ---
 title: Accessibility & Inclusion
-seoTitle: Accessibility & Inclusion Guide - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: Accessibility accommodations, free Companion/PCA badges, seated ADA check-in, mobility & aisle clearances, Metro Mobility drop-off, ASL requests, lactation rooms, and service animal details for TTGX 2027.
+seoTitle: Accessibility & Inclusion Guide - TTGX 2027
+description: "TTGX 2027 accessibility: free Companion/PCA badges, seated ADA check-in, 60\"+ aisles, Metro Mobility drop-off, ASL requests, lactation rooms, and service animals."
 toc: false
 type: blog
 ---

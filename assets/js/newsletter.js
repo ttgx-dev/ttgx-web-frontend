@@ -35,6 +35,12 @@
     }
   }
 
+  // Provisional copy while posting directly to Brevo via mode: "no-cors".
+  // Deferred to A-09: switch to real status verification and re-enable trackLead()
+  // once the Cloud Run Brevo proxy returns verifiable 2xx/4xx/5xx JSON.
+  var provisionalSuccessMessage =
+    "Check your inbox (and spam folder) for a confirmation email to finish signing up.";
+
   function bindForm(form) {
     if (form.dataset.ttgxBound === "true") return;
     form.dataset.ttgxBound = "true";
@@ -44,59 +50,82 @@
     var button = form.querySelector('button[type="submit"]');
     var status = form.querySelector(".ttgx-newsletter__status");
     var originalLabel = button ? button.textContent : "Subscribe";
+    var isSubmitting = false;
+
+    if (input) {
+      input.addEventListener("input", function () {
+        if (input.hasAttribute("aria-invalid")) {
+          input.removeAttribute("aria-invalid");
+        }
+      });
+    }
 
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      if (!input) return;
+      if (!input || isSubmitting) return;
 
       var value = input.value.trim();
       if (!value || !input.checkValidity() || !emailPattern.test(value)) {
+        input.setAttribute("aria-invalid", "true");
         setStatus(status, "Please enter a valid email address.", "error");
         input.focus();
         return;
       }
 
+      input.removeAttribute("aria-invalid");
+
       if (hp && hp.value) {
         form.reset();
-        setStatus(
-          status,
-          "Thanks for subscribing! Watch your inbox for TTGX updates and giveaway alerts.",
-          "success",
-        );
+        setStatus(status, provisionalSuccessMessage, "success");
         return;
       }
 
+      isSubmitting = true;
       if (button) {
-        button.disabled = true;
-        button.textContent = "Subscribing...";
+        button.setAttribute("aria-disabled", "true");
+        button.classList.add("is-busy");
+        button.textContent = "Sending...";
       }
       setStatus(status, "", "");
 
+      var controller = typeof AbortController === "function" ? new AbortController() : null;
+      var timeoutId = controller
+        ? window.setTimeout(function () {
+            controller.abort();
+          }, 10000)
+        : null;
+
       var params = new URLSearchParams(new FormData(form));
-      fetch(form.action, {
+      var fetchOptions = {
         method: "POST",
         mode: "no-cors",
         body: params,
-      })
+      };
+      if (controller) {
+        fetchOptions.signal = controller.signal;
+      }
+
+      fetch(form.action, fetchOptions)
         .then(function () {
           form.reset();
-          setStatus(
-            status,
-            "Thanks for subscribing! Watch your inbox for TTGX updates and giveaway alerts.",
-            "success",
-          );
-          trackLead();
+          setStatus(status, provisionalSuccessMessage, "success");
+          // Do not call trackLead() on opaque no-cors responses (re-enable in A-09).
         })
-        .catch(function () {
-          setStatus(
-            status,
-            "Something went wrong. Please try again in a moment.",
-            "error",
-          );
+        .catch(function (err) {
+          var message =
+            err && err.name === "AbortError"
+              ? "That timed out. Please check your connection and try again."
+              : "Something went wrong. Please try again in a moment.";
+          setStatus(status, message, "error");
         })
         .finally(function () {
+          if (timeoutId !== null) {
+            window.clearTimeout(timeoutId);
+          }
+          isSubmitting = false;
           if (button) {
-            button.disabled = false;
+            button.removeAttribute("aria-disabled");
+            button.classList.remove("is-busy");
             button.textContent = originalLabel;
           }
         });

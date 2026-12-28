@@ -4,7 +4,7 @@ seoTitle: Accessibility Policy - Twin Cities Tabletop Games Expo (TTGX 2027)
 description: "Formal accessibility and accommodation policy for Twin Cities Tabletop Games Expo (TTGX 2027)."
 summary: Official accommodation requests, language assistance, late request handling, and on-site accessibility support.
 policyVersion: "1.0"
-effectiveDate: "December 2026"
+effectiveDate: "December 27, 2026"
 weight: 25
 toc: false
 ---
@@ -19,7 +19,7 @@ Required ADA and other accessibility accommodations are provided without an addi
 
 Requests for ASL interpretation or live captioning must be submitted by **March 17, 2027**. Requests submitted after the deadline are accepted on a best-effort basis and cannot be guaranteed.
 
-Convention programming and materials are primarily provided in English. Attendees requiring language assistance unrelated to a disability are encouraged to contact TTGX to discuss available options.
+Convention programming and materials are primarily provided in English. Attendees requiring language assistance unrelated to a disability are encouraged to contact TTGX (see Section 1) to discuss available options.
 
 ## 3. Late Requests
 
@@ -34,3 +34,7 @@ On-site accessibility assistance is available at Registration / HQ. A free seate
 Standard strollers are allowed at the convention.
 
 For practical venue logistics and on-site guidance, see the [Accommodations Guide](/accessibility/).
+
+## Changelog
+
+- **v1.0 (December 27, 2026):** Added English-language assistance notice and Section 1 cross-reference.

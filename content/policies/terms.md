@@ -13,7 +13,7 @@ toc: false
 
 Welcome to **ttgexpo.com**, operated by **Trove Expo Group, LLC** ("TTGX," "we," "us," or "our"). By accessing or using this website, you agree to these Website Terms of Use and our [Privacy Policy](/policies/privacy/). If you do not agree, please do not use this website.
 
-Convention attendance, badge purchases, event hosting, and exhibiting are additionally governed by our [General Attendee Policies](/policies/attendee-policies/), [Code of Conduct](/policies/code-of-conduct/), [Refund & Transfer Policy](/policies/refund/), [Event Host Policies](/policies/event-hosts/), and [Exhibitor Rules & Policies](/policies/exhibitor-rules/).
+Convention attendance, badge purchases, event hosting, giveaways, accessibility accommodations, and exhibiting are additionally governed by our [General Attendee Policies](/policies/attendee-policies/), [Code of Conduct](/policies/code-of-conduct/), [Refund & Transfer Policy](/policies/refund/), [Event Host Policies](/policies/event-hosts/), [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accessibility Policy](/policies/accessibility/), and [Sweepstakes Official Rules](/policies/sweepstakes/).
 
 ## 2. Acceptable Use
 

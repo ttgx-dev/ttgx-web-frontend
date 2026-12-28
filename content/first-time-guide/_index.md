@@ -1,7 +1,7 @@
 ---
 title: First-Timer & Solo Gamer Guide
-seoTitle: First-Timer & Solo Gamer Guide - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: Everything you need for your first Twin Cities Tabletop Games Expo, including attending solo, Learn-to-Play sessions, the 1,000+ Game Library, Discord LFG, what to pack, and weekend tips.
+seoTitle: First-Timer & Solo Gamer Guide - TTGX 2027
+description: "New to TTGX? Tips for first-time and solo gamers: Learn-to-Play events, the 1,000+ Game Library, Discord LFG, what to pack, and weekend planning."
 toc: false
 type: blog
 ---

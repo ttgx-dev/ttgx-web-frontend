@@ -1,7 +1,7 @@
 ---
 title: Exhibit at TTGX 2027
-seoTitle: Exhibit at TTGX 2027 - Booth Pricing, Specs & Load-In | Twin Cities Tabletop Games Expo
-description: Exhibit at Twin Cities Tabletop Games Expo (April 16-18, 2027) in Brooklyn Center, MN. Transparent booth pricing ($250-$900), ground-level load-in, inclusions, and mandatory MN Form ST19 info.
+seoTitle: Exhibit at TTGX 2027 - Booths & Load-In
+description: "Exhibit at TTGX 2027 (Apr 16-18) in Brooklyn Center, MN: booth pricing ($250-$900), ground-level load-in, inclusions, and mandatory MN Form ST19 details."
 toc: false
 type: blog
 ---
@@ -11,6 +11,8 @@ Get your board games, TTRPGs, and tabletop creations directly into the hands of 
 > **Exhibit Hall applications for TTGX 2027 are currently waitlist-only. You may still submit an application to be placed on the waitlist in case space opens up.**
 
 {{< hextra/hero-button text="Apply to Exhibit on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
+
+Still want visibility at TTGX 2027 while booths are waitlisted? Explore our open [Sponsorship Packages & À La Carte Options](/sponsors/) for signage, event sponsorships, and newsletter reach.
 
 ## 2027 Booth Sizes, Pricing & Inclusions
 

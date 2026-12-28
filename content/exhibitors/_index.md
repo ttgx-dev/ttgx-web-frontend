@@ -1,6 +1,6 @@
 ---
 title: Exhibitors
-seoTitle: Board Game Exhibitors & Publishers (2027) | Twin Cities Tabletop Games Expo
+seoTitle: Board Game Exhibitors & Publishers - TTGX 2027
 description: Explore {exhibitor_count} exhibitors, board game publishers, indie designers, and tabletop creators at Twin Cities Tabletop Games Expo in Brooklyn Center, MN.
 toc: false
 ---
@@ -16,7 +16,7 @@ Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors*
 {{< exhibitor-mosaic captions="true" filterable="true" eagerCount="4" >}}
 
 {{< callout >}}
-  More exhibitors coming soon!
+  More exhibitors coming soon! [Sign up for our monthly newsletter](/#newsletter) to keep up with TTGX news.
 {{< /callout >}}
 
 {{< badge-cta heading="See Your Favorite Exhibitors in Person" secondaryText="Explore Events" secondaryLink="/events/" >}}

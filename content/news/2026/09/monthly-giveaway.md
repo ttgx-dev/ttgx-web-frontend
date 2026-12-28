@@ -1,7 +1,7 @@
 ---
 title: "Monthly & Convention Board Game Giveaways"
 seoTitle: "$1,500 Board Game Giveaways - Twin Cities Tabletop Games Expo"
-description: "Win from $1,500 in board games through the TTGX monthly and convention-wide sweepstakes, featuring Luthier, Lunar Rush, Planet Unknown, Root, Sprocketforge, and more."
+description: "Win $1,500 in board games via the TTGX monthly and convention-wide sweepstakes: Luthier, Lunar Rush, Planet Unknown, Root, Sprocketforge, and more."
 date: 2026-09-07
 draft: false
 toc: false
@@ -65,6 +65,8 @@ athenium-games | Insight: The Elements
 
 {{< badge-cta heading="Explore TTGX 2027 Badges" body="Planning to attend April 16-18, 2027? Badgeholders are automatically entered into the 27 convention-wide prizes and all remaining monthly drawings, or you can enter for free below with no purchase necessary." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
+{{< newsletter heading="TTGX Newsletter" body="Want to keep up with TTGX news and convention updates? We send a monthly email covering what's new as April approaches." disclaimer="Signing up for the newsletter does not enter the sweepstakes. Use the free entry form below to enter." >}}
+
 ## Official Rules & Free Entry
 
-*No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). Prizes are picked up at TTGX (April 16-18, 2027) with complimentary pickup access. Enter without purchasing via the [free online entry form](https://click.ttgexpo.com/sweep) and review the [2026-2027 Sweepstakes Official Rules](/policies/sweepstakes/).*
+*No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). Prizes are picked up at TTGX (April 16-18, 2027; must claim by 3:00 PM CT Sunday, Apr 18) with complimentary pickup access. Enter without purchasing via the [free online entry form](https://click.ttgexpo.com/sweep) and review the [2026-2027 Sweepstakes Official Rules](/policies/sweepstakes/).*

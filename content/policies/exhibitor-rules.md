@@ -1,7 +1,7 @@
 ---
 title: Exhibitor Rules & Policies
 seoTitle: Exhibitor Rules & Policies - Twin Cities Tabletop Games Expo (TTGX 2027)
-description: "Official Exhibitor Rules & Policies for Twin Cities Tabletop Games Expo (TTGX 2027): booth specs, move-in/move-out, cancellation schedule, AI images & counterfeit ban, and mandatory Minnesota Form ST19."
+description: "TTGX 2027 Exhibitor Rules: booth specs, move-in/out, cancellation schedule, human-art & anti-counterfeit policy, and mandatory Minnesota Form ST19."
 summary: Booth standards, move-in/teardown hours, refund deadlines, AI/counterfeit bans, and mandatory MN Form ST19 compliance.
 policyVersion: "1.3"
 effectiveDate: "December 2026"

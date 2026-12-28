@@ -1,7 +1,7 @@
 ---
 title: Refund & Transfer Policy
 seoTitle: Refund, Illness Exception & Badge Transfer Policy - TTGX 2027
-description: Consolidated refund, illness exception, badge transfer, upgrade, lost badge, paid-event ticket, and merchandise refund policy for Twin Cities Tabletop Games Expo (TTGX 2027).
+description: "TTGX 2027 refunds, illness exception, badge transfers, upgrades, lost badges, paid-event tickets, and merchandise refund policy."
 summary: Badge refunds through April 15 at 11:59 PM CT (minus 6% fee), illness exception, transfers, upgrades, and lost badges.
 policyVersion: "1.1"
 effectiveDate: "December 20, 2026"

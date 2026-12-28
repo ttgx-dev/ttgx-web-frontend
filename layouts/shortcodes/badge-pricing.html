@@ -12,7 +12,16 @@
     <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}" data-early-bird-label="{{ $event.earlyBird.deadlineLabel }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
   </div>
   <p class="ttgx-early-callout__summary">
-    Save {{ $event.earlyBird.savings }}+ on <strong>3-Day Deluxe</strong> and <strong>3-Day All-In</strong>, get automatic entry into {{ $event.earlyBird.currentGiveawayMonth }}'s <em>{{ $event.earlyBird.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }} with All-In.
+    Save {{ $event.earlyBird.savings }}+ on <strong>3-Day Deluxe</strong> and <strong>3-Day All-In</strong>, get automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup with All-In.
+  </p>
+</aside>
+{{- else if and $event.giveaway.active (or (eq $event.phase "regular_sales") (eq $event.phase "schedule_preview")) }}
+<aside class="ttgx-early-callout" aria-labelledby="ttgx-early-callout-heading">
+  <div class="ttgx-early-callout__header">
+    <h3 id="ttgx-early-callout-heading">{{ $event.giveaway.currentGiveawayMonth }} Giveaway &amp; Early Signup</h3>
+  </div>
+  <p class="ttgx-early-callout__summary">
+    Every badge purchase includes automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), plus <strong>3-Day All-In</strong> unlocks early event registration on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }}.
   </p>
 </aside>
 {{- end }}
@@ -139,4 +148,4 @@
 
 <p class="ttgx-checkout-note" id="ttgx-pricing-disclaimer"><strong>All-in badge pricing:</strong> Displayed single-badge totals include mandatory Tabletop.Events convenience fees; Minnesota sales tax is added at checkout. Checkout is hosted securely via Tabletop.Events, where your free account also lets you preview the schedule and register for events.</p>
 
-<p class="ttgx-checkout-note"><strong>Giveaway Short Rules:</strong> No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. residents 18+. See <a href="/policies/sweepstakes/">Official Rules</a> and <a href="/news/2026/09/monthly-giveaway/">free entry details</a>.</p>
+<p class="ttgx-checkout-note"><strong>Giveaway Short Rules:</strong> No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). See <a href="/policies/sweepstakes/">Official Rules</a> and <a href="/news/2026/09/monthly-giveaway/">free entry details</a>.</p>

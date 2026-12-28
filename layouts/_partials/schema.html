@@ -47,17 +47,14 @@
     {{- $badge := index site.Data.badges . -}}
     {{- if $badge -}}
       {{- range $badge.schemaOffers -}}
-        {{- $offerPrice := .price -}}
-        {{- $offerName := .name -}}
-        {{- if and (not $isEarlyBird) $badge.regularPriceNumeric (ne $badge.regularPriceNumeric .price) -}}
-          {{- $offerPrice = $badge.regularPriceNumeric -}}
-          {{- $offerName = replace $offerName " - Early Bird" "" -}}
+        {{- if and (not $isEarlyBird) .validThrough -}}
+          {{- continue -}}
         {{- end -}}
         {{- $offer := dict
           "@type" "Offer"
-          "name" $offerName
+          "name" .name
           "url" .url
-          "price" $offerPrice
+          "price" .price
           "priceCurrency" "USD"
           "availability" "https://schema.org/InStock"
         -}}
@@ -187,7 +184,7 @@
     {{- if gt (len $gameItems) 0 -}}
       {{- $graph = $graph | append (dict
         "@type" "ItemList"
-        "name" (printf "Games by %s at TTGX 2027" $ex.title)
+        "name" (printf "Games by %s at TTGX %v" $ex.title ($eventData.edition | default 2027))
         "itemListElement" $gameItems
       ) -}}
     {{- end -}}
@@ -219,7 +216,7 @@
 {{- if and (not .IsHome) (not .Params.noindex) -}}
   {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $homeUrl) -}}
   {{- $pos := 2 -}}
-  {{- if strings.HasPrefix .RelPermalink "/exhibitors/details/" -}}
+  {{- if or (strings.HasPrefix .RelPermalink "/exhibitors/details/") (eq .RelPermalink "/exhibitors/guide/") -}}
     {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Exhibitors" "item" ("/exhibitors/" | absURL)) -}}
     {{- $pos = add $pos 1 -}}
   {{- else if and (eq .Section "news") (ne .RelPermalink "/news/") -}}

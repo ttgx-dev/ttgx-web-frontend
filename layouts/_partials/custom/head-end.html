@@ -17,6 +17,7 @@
 <link rel="preload" as="font" type="font/woff2" href="/fonts/league-spartan-latin.woff2" crossorigin>
 <meta name="facebook-domain-verification" content="bxmqbu5pndme8h7aghfzyz5y1onjo4" />
 
+{{- if and (eq site.Data.event.phase "early_bird") site.Data.event.earlyBird.active -}}
 {{- with resources.Get "js/early-bird.js" -}}
   {{- $eb := . -}}
   {{- if hugo.IsProduction -}}
@@ -24,7 +25,9 @@
   {{- end -}}
 <script src="{{ $eb.RelPermalink }}"{{ with $eb.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
 {{- end -}}
+{{- end -}}
 
+{{- if and .Params.exhibitor .Params.exhibitor.youtube -}}
 {{- with resources.Get "js/youtube-facade.js" -}}
   {{- $yt := . -}}
   {{- if hugo.IsProduction -}}
@@ -32,13 +35,16 @@
   {{- end -}}
 <script src="{{ $yt.RelPermalink }}"{{ with $yt.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
 {{- end -}}
+{{- end -}}
 
+{{- if .HasShortcode "newsletter" -}}
 {{- with resources.Get "js/newsletter.js" -}}
   {{- $nl := . -}}
   {{- if hugo.IsProduction -}}
     {{- $nl = $nl | minify | fingerprint -}}
   {{- end -}}
 <script src="{{ $nl.RelPermalink }}"{{ with $nl.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
 {{- end -}}
 
 {{- if eq .RelPermalink "/exhibitors/" -}}

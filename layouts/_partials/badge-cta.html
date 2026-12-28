@@ -1,6 +1,6 @@
 {{- $event := site.Data.event -}}
 {{- $exhibitorCount := len (partial "exhibitors/all.html" .) -}}
-{{- $defaultBody := printf "%s in %s. %d+ exhibitors, a %s game library, scheduled board game events, and free parking." $event.dates $event.venue.area $exhibitorCount $event.stats.libraryGames -}}
+{{- $defaultBody := printf "Join us %s in %s for %d+ exhibitors, a %s game library, scheduled events, and free parking." $event.dates $event.venue.area $exhibitorCount $event.stats.libraryGames -}}
 {{- $heading := .heading | default "Get Your Badge" -}}
 {{- $body := .body | default $defaultBody -}}
 {{- $ctaText := .ctaText | default "Buy Badges" -}}

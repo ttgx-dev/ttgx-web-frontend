@@ -61,7 +61,17 @@
   (dict "slug" "party-casual" "label" "Party & Casual")
   (dict "slug" "art-accessories" "label" "Art & Accessories")
 -}}
-<div class="ttgx-exhibitor-filter not-prose" data-exhibitor-filter>
+{{- $sponsorOnlyMeta := slice -}}
+{{- range $allParticipants -}}
+  {{- if eq .exhibiting false -}}
+    {{- $sCats := slice -}}
+    {{- range (.categories | default (slice)) -}}
+      {{- $sCats = $sCats | append (. | urlize) -}}
+    {{- end -}}
+    {{- $sponsorOnlyMeta = $sponsorOnlyMeta | append (dict "title" .title "link" .link "categories" $sCats) -}}
+  {{- end -}}
+{{- end }}
+<div class="ttgx-exhibitor-filter not-prose" data-exhibitor-filter{{ with $sponsorOnlyMeta }} data-sponsor-only="{{ . | jsonify }}"{{ end }}>
   <div class="ttgx-exhibitor-filter__bar" role="toolbar" aria-label="Filter exhibitors by category">
     {{- range $idx, $cat := $categoryOptions }}
     <button
@@ -73,6 +83,7 @@
     {{- end }}
   </div>
   <p class="ttgx-exhibitor-filter__status" aria-live="polite" data-filter-status></p>
+  <p class="ttgx-exhibitor-filter__note" data-sponsor-only-note hidden></p>
 </div>
 {{- end }}
 

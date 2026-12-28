@@ -5,8 +5,8 @@
 {{- $highlightCurrent := eq (.Get "highlightCurrent") "true" -}}
 {{- $eagerCount := int (.Get "eagerCount" | default "0") -}}
 {{- $currentGiveaway := "" -}}
-{{- if and $highlightCurrent $event.earlyBird.active -}}
-  {{- $currentGiveaway = $event.earlyBird.currentGiveaway | default "" -}}
+{{- if and $highlightCurrent $event.giveaway.active -}}
+  {{- $currentGiveaway = $event.giveaway.currentGiveaway | default "" -}}
 {{- end -}}
 
 {{- $gridClass := "ttgx-prize-grid not-prose" -}}
@@ -81,7 +81,7 @@
         {{- if $item.isCurrent }}
         <span class="ttgx-prize-card__badge">Current Draw</span>
         {{- end }}
-        <a class="ttgx-prize-card__link ttgx-stretched-link" href="{{ $item.exhibitor.link }}">{{ $item.game.title }}</a>
+        <a class="ttgx-prize-card__link ttgx-stretched-link" href="{{ $item.exhibitor.link }}">{{ $item.game.title }}<span class="hx:sr-only"> ({{ $item.exhibitor.title }})</span></a>
         <span class="ttgx-prize-card__publisher">{{ $item.exhibitor.title }}</span>
         {{- with $item.meta }}
         <span class="ttgx-prize-card__meta">{{ . }}</span>

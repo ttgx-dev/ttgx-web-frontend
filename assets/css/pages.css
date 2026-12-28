@@ -102,7 +102,7 @@
 .ttgx-schedule__field input,
 .ttgx-schedule__field select {
     background: var(--ttgx-bg-surface);
-    border: 1px solid var(--ttgx-border-strong);
+    border: 1px solid var(--ttgx-border-control);
     border-radius: var(--ttgx-radius-sm);
     color: var(--ttgx-text-primary);
     font: inherit;
@@ -135,7 +135,7 @@
 .ttgx-social-pill {
     align-items: center;
     background: var(--ttgx-bg-surface);
-    border: 1px solid var(--ttgx-border-strong);
+    border: 1px solid var(--ttgx-border-control);
     border-radius: var(--ttgx-radius-pill);
     color: var(--ttgx-brand-primary);
     display: inline-flex;
@@ -258,6 +258,7 @@
 }
 
 .ttgx-logo-strip__stage img {
+    border-radius: var(--ttgx-radius-sm);
     height: auto;
     max-height: 100%;
     max-width: 100%;

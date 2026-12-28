@@ -1,10 +1,10 @@
 ---
 title: Event Host Policies
 seoTitle: Event Host (GM) Policy & Badge Refund Rules - TTGX 2027
-description: "Official Event Host (GM) policies for Twin Cities Tabletop Games Expo (TTGX 2027): 32 player-hour badge refund rules, submission deadlines, paid materials events, and table guidelines."
+description: "TTGX 2027 Event Host (GM) policies: 32 player-hour badge refunds, submission deadlines, paid materials events, and table guidelines."
 summary: Rules for submitting and running events, early vs. late submission deadlines, and earning a 32-player-hour badge refund.
 policyVersion: "1.2"
-effectiveDate: "December 20, 2026"
+effectiveDate: "December 24, 2026"
 aliases:
   - /policies/event-host/
 weight: 40

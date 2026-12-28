@@ -16,6 +16,7 @@
     {{- else -}}
       {{- $twImage = (cond (hasPrefix $first "/") (relURL (strings.TrimPrefix "/" $first)) $first) | absURL -}}
     {{- end -}}
+    {{- $twAlt = $.Params.ogImageAlt | default "" -}}
   {{- else -}}
     {{- with $.Site.Params.images -}}
       {{- $first := index . 0 -}}

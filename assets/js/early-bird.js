@@ -35,6 +35,10 @@
       el.hidden = true;
     });
 
+    document.querySelectorAll('[data-banner-key="early-bird-dec-2026"]').forEach(function (el) {
+      el.hidden = true;
+    });
+
     document.querySelectorAll("[data-regular-price]").forEach(function (el) {
       const regPrice = el.getAttribute("data-regular-price");
       if (regPrice) renderFormattedPrice(el, regPrice);
@@ -66,6 +70,16 @@
         anyExpired = true;
       } else {
         el.textContent = label;
+      }
+    });
+
+    document.querySelectorAll("[data-early-bird-banner-deadline]").forEach(function (el) {
+      const deadlineStr = el.getAttribute("data-early-bird-banner-deadline");
+      if (!deadlineStr) return;
+      const deadline = new Date(deadlineStr);
+      if (!Number.isNaN(deadline.getTime()) && deadline.getTime() <= Date.now()) {
+        el.hidden = true;
+        anyExpired = true;
       }
     });
 

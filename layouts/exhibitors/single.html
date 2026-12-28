@@ -104,7 +104,8 @@
             <a href="#social-media" class="subheading-anchor" aria-label="Permalink to Social Media"></a>
           </h2>
             {{- with $ex.socials }}
-          <div class="hextra-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+              {{- $socialClass := cond (or (eq (len .) 2) (eq (len .) 4)) "hextra-cards ttgx-social-cards ttgx-social-cards--2 hx:mt-4 hx:gap-4 hx:grid not-prose" "hextra-cards ttgx-social-cards hx:mt-4 hx:gap-4 hx:grid not-prose" -}}
+          <div class="{{ $socialClass }}">
               {{- range . }}
                 {{- partial "shortcodes/card" (dict "link" .link "title" .title "icon" .icon) -}}
               {{- end }}
@@ -125,7 +126,7 @@
           <p>{{ . }}</p>
             {{- end }}
             {{- with $ex.games }}
-          <div class="hextra-cards ttgx-game-cards hx:mt-4 hx:gap-4 hx:grid not-prose" style="--hextra-cards-grid-cols: 3;">
+          <div class="hextra-cards ttgx-game-cards hx:mt-4 hx:gap-4 hx:grid not-prose">
               {{- range . }}
                 {{- $game := . -}}
                 {{- $source := resources.Get $game.image -}}

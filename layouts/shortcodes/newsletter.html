@@ -1,8 +1,13 @@
 {{- $event := site.Data.event -}}
-{{- $heading := .Get "heading" | default "Get the Schedule Drop First" -}}
-{{- $body := .Get "body" | default (printf "Join %s local gamers getting the February 17 event schedule announcement first, plus new exhibitor reveals and monthly board game giveaway alerts." $event.stats.newsletterSubscribers) -}}
-{{- $id := printf "ttgx-newsletter-%s" (anchorize $heading) -}}
-<section class="ttgx-newsletter" aria-labelledby="{{ $id }}">
+{{- $heading := .Get "heading" | default "TTGX Newsletter" -}}
+{{- $body := .Get "body" | default (printf "We send a monthly email with TTGX news and updates as we get closer to April. Join %s local gamers on the list." $event.stats.newsletterSubscribers) -}}
+{{- $disclaimer := .Get "disclaimer" | default "" -}}
+{{- $id := printf "ttgx-newsletter-%s-%d" (anchorize $heading) .Ordinal -}}
+{{- $sectionId := "newsletter" -}}
+{{- if and .IsNamedParams (isset .Params "id") -}}
+  {{- $sectionId = .Get "id" -}}
+{{- end -}}
+<section class="ttgx-newsletter"{{ with $sectionId }} id="{{ . }}"{{ end }} aria-labelledby="{{ $id }}">
   <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
   <p class="ttgx-newsletter__body">{{ $body }}</p>
   <form
@@ -22,6 +27,7 @@
         autocomplete="email"
         inputmode="email"
         placeholder="you@example.com"
+        aria-describedby="{{ $id }}-status"
         required
       >
       <button class="ttgx-button-primary ttgx-newsletter__submit" type="submit">Subscribe</button>
@@ -32,7 +38,13 @@
     </div>
     <input type="hidden" name="locale" value="en">
     <input type="hidden" name="html_type" value="simple">
-    <p class="ttgx-newsletter__status" role="status" aria-live="polite"></p>
+    <p class="ttgx-newsletter__status" id="{{ $id }}-status" role="status" aria-live="polite"></p>
   </form>
-  <p class="ttgx-newsletter__privacy">For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
+  {{- with $disclaimer }}
+  <p class="ttgx-newsletter__disclaimer">{{ . }}</p>
+  {{- end }}
+  <noscript>
+    <p class="ttgx-newsletter__noscript">With JavaScript off, submitting opens confirmation in a new tab.</p>
+  </noscript>
+  <p class="ttgx-newsletter__privacy">Sent by Trove Expo Group, LLC (TTGX). For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
 </section>
