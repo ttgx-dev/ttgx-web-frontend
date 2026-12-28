@@ -14,7 +14,7 @@ Welcome to **TTGX 2027**! This quick-reference operations guide covers what conf
 | **Booth Selection Event** | **February 2027** *(date emailed)* | Select your booth location within your booth type (sponsors select first within deposit group) |
 | **Shared Booth Requests Due** | **March 17, 2027** *(30 days prior)* | Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) for written approval of any booth-sharing partner |
 | **Minnesota Form ST19 Due** | **March 15, 2027** | Email completed MN Form ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) *(required before setup)* |
-| **Hotel Block Cutoff (CES90K)** | **March 17, 2027 · 12:00 PM CT** | Reserve connected Embassy Suites at \$145/night + tax (zero resort fee, free breakfast/parking). *Flying or driving far? Consider arriving **Thursday, April 15** ahead of Friday 6:00 AM move-in.* |
+| **Hotel Block Cutoff (CES90K)** | **March 17, 2027 · 12:00 PM CT** | Reserve connected Embassy Suites at \$145/night (taxes included, zero resort fee, free breakfast/parking). *Flying or driving far? Consider arriving **Thursday, April 15** ahead of Friday 6:00 AM move-in.* |
 | **Move-In & Setup** | **Friday, April 16 · 6:00 AM - 12:00 PM** | Check in by **10:00 AM**; show-ready by **11:45 AM** |
 | **Move-Out & Teardown** | **Sunday, April 18 · 4:00 PM - 10:00 PM** | No packing or teardown before **4:00 PM** |
 

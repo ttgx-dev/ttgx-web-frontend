@@ -7,7 +7,7 @@ toc: false
 description: Join us April 16-18, 2027 in Brooklyn Center, MN for board game events, {exhibitor_count} exhibitors, a 1,000+ game library, and open play. Badges start at $22.38.
 faqs:
   - q: Where and when is Twin Cities Tabletop Games Expo (TTGX)?
-    a: TTGX takes place April 16-18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block at $145/night plus tax (zero resort fee) with free parking and free made-to-order breakfast.
+    a: TTGX takes place April 16-18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block at $145/night (taxes included, zero resort fee) with free parking and free made-to-order breakfast.
   - q: How much do badges cost, and what is included?
     a: Displayed single-badge prices include mandatory Tabletop.Events convenience fees (MN sales tax added at checkout). 1-Day badges are $22.38 for Friday or Sunday and $33.07 for Saturday. 3-Day Base is $54.46 and includes a collectible meeple set. 3-Day Deluxe is $97.23 Early Bird ($107.92 regular) with 4 additional merch items. 3-Day All-In is $150.69 Early Bird ($161.39 regular) with early event signup and priority pickup. Every badge includes the exhibit hall, the 1,000+ game library, and scheduled board game events.
   - q: Are badges refundable or transferable if my plans change?

@@ -16,7 +16,7 @@ faqs:
   - q: What is the badge refund and transfer policy?
     a: Badges are refundable (minus a 6% processing fee) and transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick prior to badge pickup.
   - q: Is there a hotel connected to the venue and does it charge a resort fee?
-    a: Yes. The Embassy Suites by Hilton Minneapolis North is connected to the Heritage Center with a TTGX room block at $145/night plus 14.53% tax, zero resort or facility fees, free parking, and complimentary made-to-order breakfast. Book before March 17, 2027 at 12:00 PM CT using code CES90K.
+    a: Yes. The Embassy Suites by Hilton Minneapolis North is connected to the Heritage Center with a TTGX room block at $145/night (taxes included), zero resort or facility fees, free parking, and complimentary made-to-order breakfast. Book before March 17, 2027 at 12:00 PM CT using code CES90K.
 ---
 
 Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16-18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
@@ -49,7 +49,7 @@ Bring a photo ID or order confirmation to pick up your badge. Badges must be wor
 
 The Heritage Center sits right off I-94/I-694, roughly **25 minutes from MSP Airport**, with **free uncovered parking** in the lots around the main entrance. Metro Transit stops at Brooklyn Center Transit Center Gate I a few blocks away (~12-minute walk from nearby stops), and **Metro Mobility drops off directly at the main front entrance**.
 
-The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night + 14.53% tax** with **\$0 resort/facility fee**, **free parking**, and **free cooked-to-order breakfast**. Book using group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation; Thursday/Sunday shoulder nights available at standard hotel rates). For specific ADA room features (such as roll-in showers), call the hotel front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is also directly across the street.
+The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night (taxes included)** with **\$0 resort/facility fee**, **free parking**, and **free cooked-to-order breakfast**. Book using group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation; Thursday/Sunday shoulder nights available at standard hotel rates). For specific ADA room features (such as roll-in showers), call the hotel front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is also directly across the street.
 
 {{< cards cols="2" >}}
   {{< card title="Book Embassy Suites ($145/night)" subtitle="Group code CES90K · Book by March 17, 2027 at noon CT · Zero resort fee." icon="office-building" link="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" >}}

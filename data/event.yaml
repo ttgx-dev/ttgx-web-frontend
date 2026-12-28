@@ -27,7 +27,7 @@ venue:
 hotel:
   name: Embassy Suites by Hilton Minneapolis North
   rate: "$145/night"
-  taxRate: "14.53%"
+  taxRate: "Included"
   resortFee: "None ($0)"
   groupCode: CES90K
   cutoffDate: March 17, 2027
