@@ -14,7 +14,7 @@ faqs:
   - q: Can kids and families attend TTGX?
     a: Yes. TTGX is an all-ages event. Children age 6 and under attend free with a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
   - q: What is the badge refund and transfer policy?
-    a: Badges are refundable (minus a 6% processing fee) and transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick prior to badge pickup.
+    a: Badges and pre-ordered merch are refundable with no refund fee (initial Tabletop.Events fees are non-refundable), and badges are transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick prior to badge pickup.
   - q: Is there a hotel connected to the venue and does it charge a resort fee?
     a: Yes. The Embassy Suites by Hilton Minneapolis North is connected to the Heritage Center with a TTGX room block at $145/night (taxes included), zero resort or facility fees, free parking, and complimentary made-to-order breakfast. Book before March 17, 2027 at 12:00 PM CT using code CES90K.
 ---

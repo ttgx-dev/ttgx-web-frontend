@@ -3,8 +3,8 @@ title: Exhibitor Rules & Policies
 seoTitle: Exhibitor Rules & Policies - Twin Cities Tabletop Games Expo (TTGX 2027)
 description: "TTGX 2027 Exhibitor Rules: booth specs, move-in/out, cancellation schedule, human-art & anti-counterfeit policy, and mandatory Minnesota Form ST19."
 summary: Booth standards, move-in/teardown hours, refund deadlines, AI/counterfeit bans, and mandatory MN Form ST19 compliance.
-policyVersion: "1.3"
-effectiveDate: "December 2026"
+policyVersion: "1.4"
+effectiveDate: "December 29, 2026"
 weight: 50
 toc: false
 ---
@@ -47,10 +47,10 @@ Exhibitors may not assign, sublet, or share any portion of their booth without p
 
 ## 7. Cancellation and Refunds
 
-All cancellations must be submitted to Show Management in writing by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027).
+All cancellations must be submitted to Show Management in writing by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027). Eligible booth refunds carry **no TTGX refund fee**, though **Tabletop.Events (TTE) fees paid at initial checkout are non-refundable**.
 
-* On or before January 15, 2027 (>90 days prior): refund issued minus any non-refundable processing fees, if applicable.
-* January 16, 2027 through February 15, 2027 (90-60 days prior): 50% cancellation fee (TTGX retains 50% of booth fees).
+* On or before January 15, 2027 (>90 days prior): full booth fee refunded with no TTGX refund fee (initial Tabletop.Events fees are non-refundable).
+* January 16, 2027 through February 15, 2027 (90-60 days prior): 50% cancellation fee (TTGX retains 50% of booth fees; initial Tabletop.Events fees are non-refundable).
 * February 16, 2027 or later (within 60 days): no refunds.
 
 If an exhibitor fails to comply with TTGX policies or payment deadlines, Show Management may cancel the exhibitor’s participation without refund.
@@ -127,3 +127,4 @@ TTGX may update these Exhibitor Rules & Policies from time to time to address op
 | 1.1 | 5/25/2026 | Added Section 13 (Exhibitor Promotion and Publicity), updated subsequent section numbering, clarified that deposits are due upon approval in Section 4, and clarified booth selection process in Section 6. |
 | 1.2 | 8/10/2026 | Added AI artwork and counterfeit product clauses to Section 14 (Prohibited Items and Family-Friendly Standards) and added Section 19 (Policy Updates) to address future changes to the rules. |
 | 1.3 | 12/2026 | Migrated to ttgexpo.com; added Minnesota Form ST19 submission workflow and deadline, cancellation email address (organizers@ttgexpo.com), and utility drop details. |
+| 1.4 | 12/29/2026 | Clarified in Section 7 that eligible booth refunds carry no TTGX refund fee and that initial Tabletop.Events fees are non-refundable. |

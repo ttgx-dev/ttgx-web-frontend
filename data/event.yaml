@@ -37,7 +37,7 @@ hotel:
 refund:
   deadline: April 15, 2027
   deadlineTime: "11:59 PM CT"
-  fee: 6%
+  nonRefundableNote: "initial Tabletop.Events fees are non-refundable"
 
 earlyBird:
   active: true
