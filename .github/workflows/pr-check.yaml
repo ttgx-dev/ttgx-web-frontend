@@ -84,7 +84,7 @@ jobs:
           ! grep -R -q 'www\.youtube\.com/embed' public
 
       - name: Check internal links (offline)
-        uses: lycheeverse/lychee-action@a8c4c7cb88f0c7386610c35eb25108e448569cb0 # v2.7.0
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --offline --root-dir "${{ github.workspace }}/public" --no-progress "public/**/*.html"
           fail: true
