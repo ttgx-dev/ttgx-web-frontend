@@ -27,13 +27,13 @@ TTGX accepts accommodation requests after stated deadlines on a best-effort basi
 
 ## 4. On-Site Assistance
 
-On-site accessibility assistance is available at Registration / HQ. A free seated ADA check-in lane and Companion / Personal Care Assistant badge support are available to eligible attendees.
+On-site accessibility assistance is available at Registration. A free seated ADA check-in lane and Companion / Personal Care Assistant badge support are available to eligible attendees.
 
 ## 5. Strollers
 
 Standard strollers are allowed at the convention.
 
-For practical venue logistics and on-site guidance, see the [Accommodations Guide](/accessibility/).
+For practical venue logistics and on-site guidance, see the [Accessibility & Inclusion Guide](/accessibility/).
 
 ## Changelog
 

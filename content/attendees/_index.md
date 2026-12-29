@@ -21,11 +21,11 @@ faqs:
 
 Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16-18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
 
-Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our **1,000+ game library** (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and **\$1,500 in board game giveaways**.
+Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library) (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
 {{< cards cols="3" >}}
   {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 1,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
-  {{< card title="Accessibility & Inclusion" subtitle="Free Companion/PCA badges, seated ADA check-in, and venue details." icon="heart" link="/accessibility/" >}}
+  {{< card title="Accessibility & Inclusion" subtitle="Free Companion/PCA badges, seated ADA check-in, and our inclusion standards." icon="heart" link="/accessibility/" >}}
   {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
 {{< /cards >}}
 
@@ -37,7 +37,7 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 | **Open Gaming & 1,000+ Game Library** | 12:00 PM - 12:00 AM | 8:00 AM - 12:00 AM | 8:00 AM - 4:00 PM |
 | **Exhibit Hall** | 12:00 PM - 6:00 PM | 10:00 AM - 6:00 PM | 10:00 AM - 4:00 PM |
 
-Register early Friday to pick up your badge and merch before the convention opens. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity, and Registration also serves as our Info Desk and Lost & Found all weekend.
+Register early Friday to pick up your badge and merch before the convention opens. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity.
 
 ## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
 
@@ -60,32 +60,34 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ## Venue Logistics: Wi-Fi, Bags & Strollers
 
-**Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. **Standard strollers are allowed** at the convention.
+**Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. **Standard strollers are allowed** at the convention. For **Lost & Found**, check in at Registration during convention hours.
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 
-Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and **food trucks are planned in the parking lot to supplement breakfast, lunch, dinner, and evening dining** (lineup TBA - targeting **2 savory trucks and 1 sweets/drinks truck**). Embassy Suites guests also get free made-to-order breakfast, and coffee and bagel shops are 2-4 minutes away. Re-entry with your badge is always allowed.
+Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and **food trucks are planned in the parking lot to supplement breakfast, lunch, dinner, and evening dining** (lineup TBA - targeting **2 savory trucks and 1 sweets/drinks truck**). Embassy Suites guests also get free made-to-order breakfast, and coffee and bagel shops are 3-5 minutes away. Re-entry with your badge is always allowed.
 
-Refillable water bottles are welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted** - email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
+Refillable water bottles are welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 
 ### Nearby Restaurants, Coffee & Groceries
 
-*Restaurant hours can change, so double-check before heading over.*
+*Drive and walk times are approximate from the Heritage Center, ordered from closest to farthest. Hours can change, so double-check before heading over.*
 
-| Spot | Distance | Notes |
-| :--- | :--- | :--- |
-| **6300 Restaurant & Lounge** | Connected (Embassy Suites) | Sit-down American fare, flatbreads, steaks & lounge drinks (dinner daily 5-10 PM) |
-| **Einstein Bros. Bagels / Starbucks / Dunkin'** | 2-4 min drive (~10-15 min walk) | Morning coffee, bagels & quick breakfast runs (daily 7 AM-2 PM) |
-| **Pollo Campero** | 2-4 min drive (~12 min walk) | Grilled/fried chicken, empanadas & plantains (daily 10 AM-10 PM) |
-| **Captain Crab** | 2-4 min drive (~12 min walk) | Cajun seafood boils & po'boys (until 11 PM Fri/Sat, 10 PM Sun) |
-| **Brothers Taqueria** | 2-4 min drive (~12 min walk) | Street tacos, fajitas & Mexican fare (late-night until 3 AM Fri/Sat, 11 PM Sun) |
-| **Panda Express** | 2-4 min drive (~12 min walk) | Fast Chinese-American bowls & plates (daily until 9 PM) |
-| **IHOP** | 3-4 min drive (Xerxes Ave N) | Breakfast all day, burgers & late-evening comfort food |
-| **Que Viet Village House III** | 5-8 min drive | Iconic Twin Cities Vietnamese (giant egg roll on a stick) |
-| **BB's Live Fire Grille** | 5-8 min drive | Local bar & grill, steaks & seafood |
-| **Dos Hermanos Grill** | 5-8 min drive | Mexican favorites & margaritas |
-| **Jambo Africa Restaurant** | 5-8 min drive | Kenyan & Liberian cuisine |
-| **Cub Foods & Sun Foods SuperMarket** | 3-5 min drive | Full grocery stores & deli for hotel-room snacks |
+| Spot | Drive | Walk | Notes |
+| :--- | :--- | :--- | :--- |
+| **6300 Restaurant & Lounge** | On-site (connected) | ~2 min (indoors) | American sit-down: flatbreads, steaks, lounge drinks (dinner) |
+| **Brothers Taqueria** | ~2 min | ~10 min | Mexican fast-casual: street tacos, fajitas (open late) |
+| **Einstein Bros. Bagels** | ~3 min | ~18 min | Bagels and coffee: breakfast sandwiches, bagels, coffee (breakfast & lunch) |
+| **Jambo Africa Restaurant** | ~3 min | ~18 min | African sit-down: Kenyan and Liberian dishes |
+| **BB's Live Fire Grille** | ~4 min | ~22 min | Grill and bar: wood-fired steaks, seafood, drinks |
+| **Panda Express** | ~4 min | ~22 min | Chinese-American fast-casual: bowls, plates, takeout |
+| **Captain Crab** | ~4 min | ~25 min | Cajun seafood: seafood boils, po'boys |
+| **Dos Hermanos Grill** | ~4 min | ~25 min | Mexican sit-down: classic Mexican dishes, margaritas |
+| **IHOP** | ~4 min | ~26 min | Diner: all-day breakfast, burgers, comfort food |
+| **Pollo Campero** | ~4 min | ~26 min | Chicken fast-casual: grilled or fried chicken, empanadas, plantains |
+| **Que Viet Village House III** | ~5 min | ~28 min | Vietnamese: classic dishes, giant egg rolls on a stick |
+| **Starbucks** | ~5 min | ~30 min | Coffee shop: espresso drinks, coffee, light breakfast |
+| **Sun Foods SuperMarket** | ~5 min | ~30 min | Grocery and deli: full supermarket, hot deli, snacks |
+| **Cub Foods** | ~5 min | ~32 min | Grocery store: full supermarket, bakery, grab-and-go items |
 
 ## Accessibility, Families & Service Animals {#accessibility-and-family-information}
 

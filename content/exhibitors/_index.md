@@ -23,6 +23,6 @@ Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors*
 
 ## Exhibit or Sponsor at TTGX
 
-See full booth sizes, pricing (\$250-\$900), load-in hours, and Minnesota Form ST19 details on our [Exhibit at TTGX](/exhibit/) page, or explore [2027 Sponsorship Packages](/sponsors/). Prefer a printable summary? [Download our Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing).
+See full booth sizes, pricing (\$250-\$900), load-in hours, and Minnesota Form ST19 details on our [Exhibit at TTGX](/exhibit/) page, or explore [2027 Sponsorship Packages](/sponsors/). A printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing) is also available.
 
 {{< feature-cta-card title="Join the Exhibitor Waitlist" subtitle="2027 Exhibit Hall booths are currently waitlist-only. Submit an application through Tabletop.Events to join the waitlist." image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" cta="Join Waitlist on Tabletop.Events" >}}
