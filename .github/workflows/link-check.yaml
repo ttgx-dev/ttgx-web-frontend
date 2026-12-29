@@ -44,7 +44,7 @@ jobs:
         run: hugo --panicOnWarning --gc --minify --environment production --baseURL "https://ttgexpo.com/"
 
       - name: Check external links
-        uses: lycheeverse/lychee-action@a8c4c7cb88f0c7386610c35eb25108e448569cb0 # v2.7.0
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: --verbose --no-progress --max-retries 2 --timeout 20 --root-dir "${{ github.workspace }}/public" --exclude "https://www.facebook.com" --exclude "https://www.instagram.com" --exclude "https://x.com" --exclude "https://www.hilton.com" "public/**/*.html"
           fail: true
