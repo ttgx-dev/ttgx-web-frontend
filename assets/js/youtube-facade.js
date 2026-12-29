@@ -11,7 +11,7 @@
     iframe.className = "ttgx-youtube-facade__iframe";
     iframe.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(videoId) + "?autoplay=1&rel=0";
     iframe.title = title;
-    iframe.allow = "encrypted-media; picture-in-picture; fullscreen";
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     iframe.setAttribute("sandbox", "allow-scripts allow-same-origin allow-presentation allow-popups");
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
     iframe.allowFullscreen = true;

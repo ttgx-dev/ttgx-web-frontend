@@ -478,7 +478,7 @@
   }
 
   function setPageInertForModal(isInert) {
-    document.querySelectorAll(".hextra-banner, .hextra-nav-container, main, footer").forEach(function (el) {
+    document.querySelectorAll(".ttgx-skip-link, .hextra-banner, .ttgx-incident-banner, .hextra-nav-container, main, footer").forEach(function (el) {
       el.inert = isInert;
     });
   }

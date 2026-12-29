@@ -42,7 +42,7 @@ Minnesota and the Midwest are packed with great tabletop publishers, designers, 
 
 {{< exhibitor-mosaic featured="true" captions="true" showAllButton="true" >}}
 
-Interested in exhibiting or sponsoring? [Apply through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
+Interested in exhibiting or sponsoring? [Join the exhibitor waitlist](/exhibit/) or explore [2027 sponsorship packages](/sponsors/).
 
 ## Choose Your Badge {#badges}
 

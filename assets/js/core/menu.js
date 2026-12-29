@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   function setBackgroundInert(isInert) {
-    document.querySelectorAll('main, footer, .hextra-banner').forEach((el) => {
+    document.querySelectorAll('main, footer, .hextra-banner, .ttgx-incident-banner').forEach((el) => {
       el.inert = isInert;
     });
   }

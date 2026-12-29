@@ -8,15 +8,15 @@
 
 {{- $icon = strings.TrimSpace $icon -}}
 {{- $attrs := .attributes | default "" -}}
-{{- if not (strings.Contains $icon "aria-hidden=") -}}
-  {{- if not (strings.Contains $attrs "aria-hidden=") -}}
-    {{- $attrs = printf `%s aria-hidden="true"` $attrs -}}
-  {{- end -}}
+{{- if strings.Contains $icon "aria-hidden=" -}}
+  {{- $attrs = replaceRE `\s*aria-hidden=(?:"[^"]*"|'[^']*'|[^\s]+)` "" $attrs -}}
+{{- else if not (strings.Contains $attrs "aria-hidden=") -}}
+  {{- $attrs = printf `%s aria-hidden="true"` $attrs -}}
 {{- end -}}
-{{- if not (strings.Contains $icon "focusable=") -}}
-  {{- if not (strings.Contains $attrs "focusable=") -}}
-    {{- $attrs = printf `%s focusable="false"` $attrs -}}
-  {{- end -}}
+{{- if strings.Contains $icon "focusable=" -}}
+  {{- $attrs = replaceRE `\s*focusable=(?:"[^"]*"|'[^']*'|[^\s]+)` "" $attrs -}}
+{{- else if not (strings.Contains $attrs "focusable=") -}}
+  {{- $attrs = printf `%s focusable="false"` $attrs -}}
 {{- end -}}
 {{- $attrs = strings.TrimSpace $attrs -}}
 

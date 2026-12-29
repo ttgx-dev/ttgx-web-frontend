@@ -12,8 +12,10 @@
   {{- $seoTitle := printf "%s - TTGX 2027 %s | Twin Cities Tabletop Games Expo" $ex.title $roleLabel -}}
   {{- with $ex.games -}}
     {{- $gameNames := slice -}}
-    {{- range first 2 . -}}
-      {{- $gameNames = $gameNames | append .title -}}
+    {{- range . -}}
+      {{- if and (lt (len $gameNames) 2) (ne (lower .title) (lower $ex.title)) -}}
+        {{- $gameNames = $gameNames | append .title -}}
+      {{- end -}}
     {{- end -}}
     {{- if gt (len $gameNames) 0 -}}
       {{- $suffix := cond $isSponsorOnly (printf " - TTGX 2027 %s" $roleShort) " - TTGX 2027" -}}

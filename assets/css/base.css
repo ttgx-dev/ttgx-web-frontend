@@ -11,10 +11,6 @@ html {
     scroll-margin-top: 0 !important;
 }
 
-#badges {
-    scroll-margin-top: 6rem;
-}
-
 body {
     background-color: var(--ttgx-bg-canvas);
     color: var(--ttgx-text-primary);

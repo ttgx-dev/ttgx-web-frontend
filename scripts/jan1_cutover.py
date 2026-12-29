@@ -45,8 +45,11 @@ def update_event_yaml() -> None:
         block = match.group(0)
         block, g_n = re.subn(r"(?m)^(\s+currentGiveaway:)\s*Sprocketforge\s*$", r"\1 Planet Unknown", block)
         block, m_n = re.subn(r"(?m)^(\s+currentGiveawayMonth:)\s*December\s*$", r"\1 January", block)
-        assert g_n == 1 and m_n == 1, (
-            f"Expected Sprocketforge/December in giveaway block (got {g_n}, {m_n})"
+        block, ng_n = re.subn(r"(?m)^(\s+nextGiveaway:)\s*Planet Unknown\s*$", r"\1 Lunar Rush", block)
+        block, nm_n = re.subn(r"(?m)^(\s+nextGiveawayMonth:)\s*January\s*$", r"\1 February", block)
+        assert g_n == 1 and m_n == 1 and ng_n == 1 and nm_n == 1, (
+            f"Expected Sprocketforge/December -> Planet Unknown/January in giveaway block "
+            f"(got {g_n}, {m_n}, {ng_n}, {nm_n})"
         )
         return block
 

@@ -47,7 +47,7 @@ Exhibitors may not assign, sublet, or share any portion of their booth without p
 
 ## 7. Cancellation and Refunds
 
-All cancellations must be submitted to Show Management in writing by emailing organizers@ttgexpo.com. Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027).
+All cancellations must be submitted to Show Management in writing by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027).
 
 * On or before January 15, 2027 (>90 days prior): refund issued minus any non-refundable processing fees, if applicable.
 * January 16, 2027 through February 15, 2027 (90-60 days prior): 50% cancellation fee (TTGX retains 50% of booth fees).

@@ -93,7 +93,7 @@
   {{- if hugo.IsProduction -}}
   {{- $scripts = $scripts | minify | fingerprint -}}
   {{- end -}}
-  <script src="{{ $scripts.RelPermalink }}" integrity="{{ $scripts.Data.Integrity }}"></script>
+  <script src="{{ $scripts.RelPermalink }}"{{ with $scripts.Data.Integrity }} integrity="{{ . }}"{{ end }}></script>
 
   <!-- Math engine -->
   {{ $noop := .WordCount -}}

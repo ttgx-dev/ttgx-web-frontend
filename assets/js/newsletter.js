@@ -72,6 +72,7 @@
         return;
       }
 
+      input.value = value;
       input.removeAttribute("aria-invalid");
 
       if (hp && hp.value) {

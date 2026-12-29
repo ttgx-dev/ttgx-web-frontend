@@ -25,7 +25,7 @@ socials:
     link: "https://www.tiktok.com/@testyourconnection"
     icon: "link"
 gamesTitle: "Featured Games"
-gamesIntro: "Click the game to visit its official website."
+gamesIntro: "Select the game to visit its official website."
 games:
   - title: "Test Your Connection"
     link: "https://testyourconnection.com/"

@@ -37,6 +37,8 @@
 
     document.querySelectorAll('[data-banner-key="early-bird-dec-2026"]').forEach(function (el) {
       el.hidden = true;
+      document.documentElement.classList.add("hextra-banner-hidden");
+      document.documentElement.style.setProperty("--hextra-banner-height", "0px");
     });
 
     document.querySelectorAll("[data-regular-price]").forEach(function (el) {
