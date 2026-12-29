@@ -1,0 +1,50 @@
+{{- $event := site.Data.event -}}
+{{- $heading := .Get "heading" | default "TTGX Newsletter" -}}
+{{- $body := .Get "body" | default (printf "We send a monthly email with TTGX news and updates as we get closer to April. Join %s local gamers on the list." $event.stats.newsletterSubscribers) -}}
+{{- $disclaimer := .Get "disclaimer" | default "" -}}
+{{- $id := printf "ttgx-newsletter-%s-%d" (anchorize $heading) .Ordinal -}}
+{{- $sectionId := "newsletter" -}}
+{{- if and .IsNamedParams (isset .Params "id") -}}
+  {{- $sectionId = .Get "id" -}}
+{{- end -}}
+<section class="ttgx-newsletter"{{ with $sectionId }} id="{{ . }}"{{ end }} aria-labelledby="{{ $id }}">
+  <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
+  <p class="ttgx-newsletter__body">{{ $body }}</p>
+  <form
+    class="ttgx-newsletter__form"
+    method="POST"
+    action="{{ $event.links.newsletterAction }}"
+    target="_blank"
+    novalidate
+  >
+    <label class="ttgx-newsletter__label" for="{{ $id }}-email">Email address</label>
+    <div class="ttgx-newsletter__row">
+      <input
+        class="ttgx-newsletter__input"
+        type="email"
+        id="{{ $id }}-email"
+        name="EMAIL"
+        autocomplete="email"
+        inputmode="email"
+        placeholder="you@example.com"
+        aria-describedby="{{ $id }}-status"
+        required
+      >
+      <button class="ttgx-button-primary ttgx-newsletter__submit" type="submit">Subscribe</button>
+    </div>
+    <div class="ttgx-newsletter__hp" aria-hidden="true">
+      <label for="{{ $id }}-hp">Leave this field empty</label>
+      <input type="text" id="{{ $id }}-hp" name="email_address_check" value="" tabindex="-1" autocomplete="off">
+    </div>
+    <input type="hidden" name="locale" value="en">
+    <input type="hidden" name="html_type" value="simple">
+    <p class="ttgx-newsletter__status" id="{{ $id }}-status" role="status" aria-live="polite"></p>
+  </form>
+  {{- with $disclaimer }}
+  <p class="ttgx-newsletter__disclaimer">{{ . }}</p>
+  {{- end }}
+  <noscript>
+    <p class="ttgx-newsletter__noscript">With JavaScript off, submitting opens the signup status page in a new tab.</p>
+  </noscript>
+  <p class="ttgx-newsletter__privacy">Sent by Trove Expo Group, LLC (TTGX). For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
+</section>

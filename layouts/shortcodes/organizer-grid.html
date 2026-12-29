@@ -1,0 +1,24 @@
+{{- $organizers := slice
+  (dict "name" "Jeremy Geenen" "image" "images/jeremy.webp" "bio" "Strategic Retail Analytics by day. Part-owner of publisher Sophisticated Cerberus Games.")
+  (dict "name" "Thomas Hagen" "image" "images/thomas.webp" "bio" "Software Engineer by day. Volunteer director for Minnestar, a local technology and business non-profit. Hobbyist board game designer.")
+  (dict "name" "Trevor Kirchner" "image" "images/trevor.webp" "bio" "Software Engineer by day. Volunteer for 2D Con's Indie Island & Protospiel MN. Board game and video game designer.")
+-}}
+<ul class="ttgx-organizer-grid not-prose" aria-label="TTGX Organizers">
+  {{- range $organizers }}
+    {{- $img := $.Page.Resources.Get .image -}}
+    {{- $src := "" -}}
+    {{- $w := 152 -}}
+    {{- $h := 152 -}}
+    {{- with $img -}}
+      {{- $processed := .Fill "304x304 Top webp q85" | fingerprint -}}
+      {{- $src = $processed.RelPermalink -}}
+    {{- end -}}
+  <li class="ttgx-organizer-card">
+    {{- if $src }}
+    <img class="ttgx-organizer-card__avatar" src="{{ $src }}" alt="" width="{{ $w }}" height="{{ $h }}" loading="lazy" decoding="async">
+    {{- end }}
+    <h3 class="ttgx-organizer-card__name">{{ .name }}</h3>
+    <p class="ttgx-organizer-card__bio">{{ .bio }}</p>
+  </li>
+  {{- end }}
+</ul>

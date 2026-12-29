@@ -1,0 +1,42 @@
+slug: "chip-theory-games"
+title: "Chip Theory Games"
+link: "/exhibitors/details/chip-theory-games/"
+image: "exhibitors/chip-theory-games/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+description: "Innovative, premium-quality games that combine deep strategy, immersive storytelling, and exceptional craftsmanship."
+websiteLabel: "Visit the Chip Theory Games website"
+website: "https://chiptheorygames.com"
+bio: |
+  Chip Theory Games (CTG) is a renowned board game company known for its innovative, premium-quality games that combine deep strategy, immersive storytelling, and exceptional craftsmanship. With a focus on producing unique titles featuring heavy-duty components like poker chips and neoprene mats, CTG delivers experiences that stand out in the tabletop industry. Games like Too Many Bones and Cloudspire have garnered critical acclaim for their blend of complexity, replayability, and strategic depth, making them a go-to for avid gamers seeking something truly special. At CTG, each game is designed to push the boundaries of traditional gaming and elevate the player experience.
+socials:
+  - title: "Discord"
+    link: "https://discord.com/invite/5XtJNGfgB5"
+    icon: "discord"
+  - title: "Facebook"
+    link: "https://www.facebook.com/ChipTheoryGames/"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/chiptheorygames/"
+    icon: "instagram"
+  - title: "Twitter"
+    link: "https://x.com/chiptheorygames?lang=en"
+    icon: "twitter"
+  - title: "YouTube"
+    link: "https://www.youtube.com/c/ChipTheoryGames"
+    icon: "youtube"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Too Many Bones"
+    link: "https://boardgamegeek.com/boardgame/192135/too-many-bones"
+    image: "exhibitors/chip-theory-games/ctg-too-many-bones.jpg"
+  - title: "Cloudspire"
+    link: "https://boardgamegeek.com/boardgame/262211/cloudspire"
+    image: "exhibitors/chip-theory-games/ctg-cloudspire.jpg"
+  - title: "The Elder Scrolls: Betrayal of the Second Era"
+    link: "https://boardgamegeek.com/boardgame/356080/the-elder-scrolls-betrayal-of-the-second-era"
+    image: "exhibitors/chip-theory-games/ctg-elder-scrolls.png"

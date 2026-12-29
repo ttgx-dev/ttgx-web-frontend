@@ -1,0 +1,18 @@
+{{- $link := .Get "link" -}}
+{{- $text := .Get "text" -}}
+{{- $style := .Get "style" -}}
+{{- $variant := .Get "variant" | default "primary" -}}
+
+{{- $external := or (hasPrefix $link "https://") (hasPrefix $link "http://") -}}
+{{- $href := cond (hasPrefix $link "/") ($link | relURL) $link -}}
+{{- $btnClass := cond (eq $variant "secondary") "ttgx-button-secondary" "ttgx-button-primary" -}}
+
+<a
+  href="{{ $href }}"
+  class="not-prose {{ $btnClass }} ttgx-hero-btn"
+  {{ with $style }}style="{{ . | safeCSS }}"{{ end }}
+  {{ if $external }}target="_blank" rel="noopener"{{ end -}}
+>
+  {{- $text -}}
+  {{- if $external }}<span class="hx:sr-only"> (opens in a new tab)</span>{{ end -}}
+</a>

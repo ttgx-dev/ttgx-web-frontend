@@ -1,99 +1,63 @@
 ---
 title: Twin Cities Tabletop Games Expo
+seoTitle: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 date: 2025-12-10T20:21:52-06:00
 draft: false
 toc: false
-description: Join us April 16–18, 2027, in Brooklyn Center, Minnesota for a 13,000-square-foot exhibit hall, a 1,000+ game library, open play, and scheduled tabletop events.
+description: Join us April 16-18, 2027 in Brooklyn Center, MN for board game events, {exhibitor_count} exhibitors, a 1,000+ game library, and open play. Badges start at $22.38.
+faqs:
+  - q: Where and when is Twin Cities Tabletop Games Expo (TTGX)?
+    a: TTGX takes place April 16-18, 2027 at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. A connected Embassy Suites hotel offers a TTGX room block at $145/night (taxes included, zero resort fee) with free parking and free made-to-order breakfast.
+  - q: How much do badges cost, and what is included?
+    a: Displayed single-badge prices include mandatory Tabletop.Events convenience fees (MN sales tax added at checkout). 1-Day badges are $22.38 for Friday or Sunday and $33.07 for Saturday. 3-Day Base is $54.46 and includes a collectible meeple set. 3-Day Deluxe is $97.23 Early Bird ($107.92 regular) with 4 additional merch items. 3-Day All-In is $150.69 Early Bird ($161.39 regular) with early event signup and priority pickup. Every badge includes the exhibit hall, the 1,000+ game library, and scheduled board game events.
+  - q: Are badges refundable or transferable if my plans change?
+    a: Yes. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through April 15, 2027 at 11:59 PM CT, the day before the expo begins. We also offer an Illness Exception if you fall sick before badge pickup.
+  - q: Is parking free and is TTGX beginner- or family-friendly?
+    a: Yes. Free uncovered parking is available around the Heritage Center, kids age 6 and under attend free with a registered adult, and scheduled Learn-to-Play events teach rules from scratch.
 ---
-
-<head>
-    <link rel="preconnect" href="https://assets.brevo.com" crossorigin="">
-    <link rel="preconnect" href="https://bd3f8dd0.sibforms.com" crossorigin="">
-</head>
 
 {{< hextra/hero-headline >}}
   Twin Cities Tabletop Games Expo
 {{< /hextra/hero-headline >}}
+
 {{< hextra/hero-subtitle >}}
-  April 16th - 18th, 2027 | Brooklyn Center, MN
+  April 16-18, 2027 | Brooklyn Center,&nbsp;MN
 {{< /hextra/hero-subtitle >}}
 
-{{< asset-image image="images/banner-wide.webp" alt="Wide image of boardgame boxes" fetchpriority="high" >}}
+{{< asset-image image="images/banner-wide.webp" alt="Exhibitor board games featured at Twin Cities Tabletop Games Expo, including Spy Alley, Planet Unknown, Witches' Quarrel, NecroMansters, Sprocketforge, Lost Ruins of Arnak, River of Gold, Earthborne Rangers, and Lunar Rush" fetchpriority="high" >}}
 
-<br/>
+{{< hero-actions >}}
 
-{{< hextra/feature-grid cols="1" >}}
-  {{< hextra/hero-button style="background-color: #016183; border-color: #016183;" text="Buy Badges" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes" >}}
-{{< /hextra/feature-grid >}}
+{{< cards cols="3" >}}
+  {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
+  {{< card title="Game Library" subtitle="Play over 1,000 board and card games all weekend, included with admission." icon="collection" link="/events/#game-library" >}}
+  {{< card title="Scheduled Events" subtitle="Learn-to-Plays, tournaments, RPGs, and meetups." icon="calendar" link="/events/" >}}
+{{< /cards >}}
 
-<section class="ttgx-highlights" aria-label="Attendee highlights">
-  <div><a href="/exhibitors"><strong>Exhibit Hall</strong></a><span>13,000-square-feet filled with publishers and creators</span></div>
-  <div><a href="https://boardgamegeek.com/collection/user/Tabletop2DCon"><strong>Game Library</strong></a><span>1,000's of games available to play all weekend</span></div>
-  <div><a href="/events"><strong>Scheduled Events</strong></a><span>Learn-to-Plays, meetups, tournaments, and more!</span></div>
-</section>
+**Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 1,000+ game library, a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
+Minnesota and the Midwest are packed with great tabletop publishers, designers, and gaming groups. Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
 
-**Celebrate the Midwest's thriving tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us for three days of open gaming, scheduled events, and a 13,000-square-foot exhibit hall packed with local creators.
+## Featured Exhibitors & Sponsors
 
-Minnesota and the Midwest have a deep history of tabletop gaming. TTGX puts that local scene front and center in Brooklyn Center, bringing together the publishers, indie designers, and neighborhood gaming groups that make the hobby great.
+{{< exhibitor-mosaic featured="true" captions="true" showAllButton="true" >}}
 
-Whether you want to browse a one-of-a-kind show floor or spend the entire weekend rolling dice, there is a spot at the table for you:
+Interested in exhibiting or sponsoring? [Join the exhibitor waitlist](/exhibit/) or explore [2027 sponsorship packages](/sponsors/).
 
-- **[Explore the Exhibit Hall](/exhibitors):** Browse booths from local publishers big and small, demo new games, and buy directly from the people who made them.
-- **[Play From the Game Library](https://boardgamegeek.com/collection/user/Tabletop2DCon):** Grab a seat in the open-play area with your friends or join a pickup group to try hundreds of board and card games.
-- **[Join Scheduled Events](/events):** Sign up for organized tournaments, big-game sessions, and community-run events throughout the weekend.
-- **Meet the Community:** Connect with local Twin Cities gaming clubs and enter giveaways all weekend long.
+## Choose Your Badge {#badges}
 
-<section class="ttgx-newsletter" aria-labelledby="ttgx-newsletter-title">
-  <h2 class="ttgx-box-title" id="ttgx-newsletter-title">Stay in the Loop</h2>
-  <p>Not ready to grab a badge yet? Join 700+ local gamers getting exhibitor announcements, event registration alerts, and giveaway updates.</p>
-  <iframe title="Subscribe to TTGX news" src="https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==" frameborder="0" scrolling="no" allowfullscreen></iframe>
-</section>
+{{< badge-pricing >}}
 
-<section class="ttgx-badge-section" id="badges">
-  <h2>Choose Your Badge</h2>
-  <div class="ttgx-pricing-grid">
-    {{< badge-card id="one_day" >}}
-    {{< badge-card id="three_day_base" >}}
-    {{< badge-card id="three_day_deluxe" >}}
-    {{< badge-card id="three_day_all_in" >}}
-  </div>
-  <p class="ttgx-checkout-note">* Tentative designs shown</p>
-  <p class="ttgx-checkout-note">Checkout is hosted securely via Tabletop.Events - you'll need a free TTE account to manage your badge and event tickets. Tabletop.Events is used by major tabletop conventions, so you can easily build your schedule and sign up for events later. Taxes and Tabletop.Events fees are added at checkout.</p>
-</section>
+{{< venue-perks >}}
 
-<section class="ttgx-perks" aria-label="Know before you go">
-  <div><a href="https://heritagecenter.mn"><strong>Free Parking</strong></a><span>At the Heritage Center</span></div>
-  <div><a href="/attendees/#accessibility-and-family-information"><strong>Kids 6 &amp; Under Free</strong></a><span>With a registered adult</span></div>
-  <div><a href="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT"><strong>Connected Hotel</strong></a><span>Room block from $145/night</span></div>
-</section>
+## Organized by Local Gaming & Event Veterans
 
-<section class="ttgx-featured-exhibitors" aria-labelledby="ttgx-featured-exhibitors-title">
-  <h2 id="ttgx-featured-exhibitors-title">Featured Exhibitors &amp; Sponsors</h2>
-  {{< exhibitor-mosaic slugs="office-dog-games,speedrobo-games,chip-theory-games,earthborne-games,adams-apple-games,spy-alley-partners,sophisticated-cerberus-games,dead-alive-games" sponsors="office-dog-games,speedrobo-games" >}}
-  <p class="ttgx-featured-exhibitors__action"><a href="/exhibitors/">View All 25+ Exhibitors</a></p>
-</section>
+*TTGX is independently produced by Trove Expo Group, LLC. Our founders have been active organizers and contributors in Minnesota's tabletop and tech communities, including Minnestar, Protospiel MN, and 2D Con.* Meet the organizers on our [About Us](/about-us/) page.
 
-Interested in becoming a sponsor or exhibitor? [Apply through Tabletop.Events](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply).
+{{< organizer-credentials internal="true" >}}
 
-<section class="ttgx-organizer-strip" aria-labelledby="ttgx-organizer-strip-title">
-  <a href="/about-us"><h2 class="ttgx-box-title" id="ttgx-organizer-strip-title">Organized by Local Gaming &amp; Event Veterans</h2></a>
-  <div class="ttgx-organizer-strip__logos">
-    <a href="https://www.sophisticatedcerberus.com" aria-label="Sophisticated Cerberus Games">
-      <img src="/images/organizers/sophisticated-cerberus.png" alt="Sophisticated Cerberus Games logo" loading="lazy" decoding="async">
-      <span>Sophisticated Cerberus Games</span>
-    </a>
-    <a href="https://minnestar.org/category/minnebar/" aria-label="Minnestar and Minnebar">
-      <img src="/images/organizers/minnestar.svg" alt="Minnestar logo" loading="lazy" decoding="async">
-      <span>Minnebar</span>
-    </a>
-    <a href="https://tabletop.events/conventions/protospiel-mn-2027" aria-label="Protospiel MN">
-      <img src="/images/organizers/protospiel-mn.png" alt="Protospiel MN artwork" loading="lazy" decoding="async">
-      <span>Protospiel MN</span>
-    </a>
-    <a href="https://www.2dcon.net/indie-games/indie-island/" aria-label="2D Con Indie Island">
-      <img src="/images/organizers/2dcon-indie-island.jpg" alt="2D Con Indie Island event" loading="lazy" decoding="async">
-      <span>2D Con Indie Island</span>
-    </a>
-  </div>
-</section>
+## Frequently Asked Questions
+
+{{< faq-list >}}
+
+{{< newsletter >}}

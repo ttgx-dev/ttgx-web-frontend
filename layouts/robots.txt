@@ -1,3 +1,17 @@
+# Block AI training and scraping bots
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: PerplexityBot
+User-agent: Amazonbot
+Disallow: /
+
+# Allow standard search engines
 User-agent: *
 Allow: /
 

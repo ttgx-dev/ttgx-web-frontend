@@ -1,0 +1,17 @@
+{{- $tierId := .Get 0 -}}
+{{- $mode := .Get 1 | default "current" -}}
+{{- $event := site.Data.event -}}
+{{- $badge := index site.Data.badges $tierId -}}
+{{- if not $badge -}}
+  {{- errorf "badge-price shortcode references unknown badge tier %q" $tierId -}}
+{{- end -}}
+{{- $isEarlyBird := and (eq $event.phase "early_bird") $event.earlyBird.active -}}
+{{- if eq $mode "regular" -}}
+  {{- $badge.regularPrice | default $badge.price -}}
+{{- else if eq $mode "amount" -}}
+  {{- strings.TrimPrefix "From " ($badge.regularPrice | default $badge.price) -}}
+{{- else if and $isEarlyBird $badge.earlyBirdPrice -}}
+  {{- $badge.earlyBirdPrice -}}
+{{- else -}}
+  {{- $badge.regularPrice | default $badge.price -}}
+{{- end -}}

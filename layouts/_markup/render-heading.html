@@ -1,0 +1,6 @@
+<h{{ .Level }} id="{{ .Anchor | safeURL }}" {{- with .Attributes.class }} class="{{ . }}" {{- end }}>
+  {{- .Text | safeHTML -}}
+  {{- if gt .Level 1 -}}
+    <a href="#{{ .Anchor | safeURL }}" class="subheading-anchor" aria-label="Permalink to {{ .PlainText }}"></a>
+  {{- end -}}
+</h{{ .Level }}>{{- "" -}}

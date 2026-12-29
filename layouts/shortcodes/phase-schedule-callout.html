@@ -1,0 +1,8 @@
+{{- $event := site.Data.event -}}
+{{- $phaseCfg := index $event.phases $event.phase -}}
+{{- $msg := ($phaseCfg.scheduleCallout) | default "The 2027 event schedule publishes February 17, 2027 at 7:00 PM CT on Tabletop.Events." -}}
+<div class="ttgx-callout ttgx-callout--info" role="note">
+  <div class="ttgx-callout__body">
+    {{ $msg | $.Page.RenderString }}
+  </div>
+</div>

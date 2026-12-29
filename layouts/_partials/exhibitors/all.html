@@ -1,0 +1,25 @@
+{{- $edition := int (site.Data.event.edition | default 2027) -}}
+{{- $includeAllEditions := false -}}
+{{- $includeSponsorsOnly := false -}}
+{{- if reflect.IsMap . -}}
+  {{- $includeAllEditions = .includeAll | default false -}}
+  {{- $includeSponsorsOnly = .includeSponsorsOnly | default false -}}
+{{- end -}}
+{{- $list := slice -}}
+{{- range resources.Match "exhibitors/*/exhibitor.yaml" -}}
+  {{- $ex := . | transform.Unmarshal -}}
+  {{- $isSponsorOnly := eq $ex.exhibiting false -}}
+  {{- if and (not $includeSponsorsOnly) $isSponsorOnly -}}
+    {{- continue -}}
+  {{- end -}}
+  {{- if $includeAllEditions -}}
+    {{- $list = $list | append $ex -}}
+  {{- else -}}
+    {{- $editions := $ex.editions | default (slice $edition) -}}
+    {{- if in $editions $edition -}}
+      {{- $list = $list | append $ex -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $list = sort $list "title" "asc" -}}
+{{- return $list -}}

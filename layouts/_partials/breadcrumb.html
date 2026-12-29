@@ -1,0 +1,15 @@
+{{- $page := .page -}}
+{{- $enable := .enable -}}
+{{- if (default $enable $page.Params.breadcrumbs) -}}
+  <nav aria-label="Breadcrumb" class="ttgx-breadcrumb hx:mt-1.5 hx:flex hx:items-center hx:flex-wrap hx:gap-1 hx:text-sm">
+    {{- range $page.Ancestors.Reverse }}
+      {{- if not .IsHome }}
+        <a href="{{ .RelPermalink }}" class="ttgx-breadcrumb__link">{{- partial "utils/title" . -}}</a>
+        {{- partial "utils/icon.html" (dict "name" "chevron-right" "attributes" "class=\"hx:w-3.5 hx:shrink-0\" aria-hidden=\"true\" focusable=\"false\"") -}}
+      {{ end -}}
+    {{ end -}}
+    <span class="ttgx-breadcrumb__current" aria-current="page">
+      {{- partial "utils/title" $page -}}
+    </span>
+  </nav>
+{{ end -}}

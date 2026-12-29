@@ -1,0 +1,48 @@
+{{- range resources.Match "exhibitors/*/exhibitor.yaml" -}}
+  {{- $ex := . | transform.Unmarshal -}}
+  {{- $slug := $ex.slug -}}
+  {{- if not $slug -}}
+    {{- errorf "Exhibitor YAML %q is missing required 'slug' field" .Name -}}
+  {{- end -}}
+
+  {{- /* Build enriched SEO title featuring top games when available */ -}}
+  {{- $isSponsorOnly := eq $ex.exhibiting false -}}
+  {{- $roleLabel := cond $isSponsorOnly "Official Sponsor" "Exhibitor" -}}
+  {{- $roleShort := cond $isSponsorOnly "Sponsor" "Exhibitor" -}}
+  {{- $seoTitle := printf "%s - TTGX 2027 %s | Twin Cities Tabletop Games Expo" $ex.title $roleLabel -}}
+  {{- with $ex.games -}}
+    {{- $gameNames := slice -}}
+    {{- range . -}}
+      {{- if and (lt (len $gameNames) 2) (ne (lower .title) (lower $ex.title)) -}}
+        {{- $gameNames = $gameNames | append .title -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if gt (len $gameNames) 0 -}}
+      {{- $suffix := cond $isSponsorOnly (printf " - TTGX 2027 %s" $roleShort) " - TTGX 2027" -}}
+      {{- $candidate := printf "%s (%s)%s" $ex.title (delimit $gameNames ", ") $suffix -}}
+      {{- if le (len $candidate) 68 -}}
+        {{- $seoTitle = $candidate -}}
+      {{- else -}}
+        {{- $seoTitle = printf "%s (%s)%s" $ex.title (index $gameNames 0) $suffix -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $page := dict
+    "kind" "page"
+    "path" $slug
+    "title" $ex.title
+    "type" "exhibitors"
+    "content" (dict
+      "mediaType" "text/markdown"
+      "value" ($ex.bio | default $ex.description)
+    )
+    "params" (dict
+      "exhibitor" $ex
+      "description" $ex.description
+      "seoTitle" $seoTitle
+      "toc" false
+    )
+  -}}
+  {{- $.AddPage $page -}}
+{{- end -}}

@@ -1,0 +1,194 @@
+name: Twin Cities Tabletop Games Expo
+shortName: TTGX
+edition: 2027
+organizerName: Trove Expo Group, LLC
+email: contact@ttgexpo.com
+organizersEmail: organizers@ttgexpo.com
+eventsEmail: events@ttgexpo.com
+
+# Lifecycle phase state machine:
+# early_bird | regular_sales | schedule_preview | reg_early | reg_open | kbyg_week | live_onsite | post_con
+phase: early_bird
+
+dates: April 16-18, 2027
+startDate: "2027-04-16T12:00:00-05:00"
+endDate: "2027-04-18T16:00:00-05:00"
+
+venue:
+  name: Heritage Center of Brooklyn Center
+  url: https://heritagecenter.mn/
+  street: 6155 Earle Brown Dr
+  city: Brooklyn Center
+  state: MN
+  zip: "55430"
+  country: US
+  area: Brooklyn Center, MN
+
+hotel:
+  name: Embassy Suites by Hilton Minneapolis North
+  rate: "$145/night"
+  taxRate: "Included"
+  resortFee: "None ($0)"
+  groupCode: CES90K
+  cutoffDate: March 17, 2027
+  cutoffTime: "12:00 PM CT"
+  phone: "(763) 560-2700"
+
+refund:
+  deadline: April 15, 2027
+  deadlineTime: "11:59 PM CT"
+  fee: 6%
+
+earlyBird:
+  active: true
+  deadline: "2026-12-31T23:59:59-06:00"
+  deadlineLabel: December 31
+  savings: "$10"
+
+giveaway:
+  active: true
+  currentGiveaway: Sprocketforge
+  currentGiveawayMonth: December
+  nextGiveaway: Planet Unknown
+  nextGiveawayMonth: January
+
+schedule:
+  published: February 17, 2027
+  publishedTime: "7:00 PM CT"
+  earlyRegistration: February 19, 2027
+  earlyRegistrationTime: "7:00 PM CT"
+  generalRegistration: February 26, 2027
+  generalRegistrationTime: "7:00 PM CT"
+  earlyHostClose: January 22, 2027
+  lateHostClose: March 19, 2027
+
+accessibility:
+  contactEmail: contact@ttgexpo.com
+  responseSla: 2 business days
+  aslDeadline: March 17, 2027
+
+phases:
+  early_bird:
+    bannerKey: early-bird-dec-2026
+    bannerMessage: "[Early Bird saves $10 on Deluxe & All-In through Dec 31 + monthly giveaways →](/#badges)"
+    mobileCtaText: Buy Badges
+    mobileCtaLink: /#badges
+    scheduleCallout: "The 2027 event schedule publishes February 17 at 7:00 PM CT on Tabletop.Events; key registration dates are below."
+  regular_sales:
+    bannerKey: regular-sales-jan-2027
+    bannerMessage: "[2027 badges on sale now · Event schedule drops Feb 17 at 7 PM CT →](/#badges)"
+    mobileCtaText: Buy Badges
+    mobileCtaLink: /#badges
+    scheduleCallout: "The 2027 event schedule publishes February 17 at 7:00 PM CT on Tabletop.Events; key registration dates are below."
+  schedule_preview:
+    bannerKey: schedule-preview-feb-2027
+    bannerMessage: "[2027 event schedule is live! Preview events before signup →](/events/)"
+    mobileCtaText: View Schedule
+    mobileCtaLink: /events/
+    scheduleCallout: "The 2027 event schedule is live for preview. Reserve seats through Tabletop.Events; key dates are below."
+  reg_early:
+    bannerKey: reg-early-feb-2027
+    bannerMessage: "[3-Day All-In early event registration is open! General signup Feb 26 at 7 PM CT →](/events/)"
+    mobileCtaText: Buy Badges
+    mobileCtaLink: /#badges
+    scheduleCallout: "Early event registration is open now for **3-Day All-In badgeholders**. General registration details are below."
+  reg_open:
+    bannerKey: reg-open-feb-2027
+    bannerMessage: "[Event registration is open! Hotel block closes Mar 17 at noon CT →](/events/)"
+    mobileCtaText: Buy Badges
+    mobileCtaLink: /#badges
+    scheduleCallout: "Event registration is open now for all badgeholders on Tabletop.Events! Grab your badge and reserve seats for Learn-to-Plays, tournaments, and TTRPGs."
+  kbyg_week:
+    bannerKey: kbyg-apr-2027
+    bannerMessage: "[TTGX starts April 16! Read Attendee Info · Badge refunds close April 15 at 11:59 PM CT →](/attendees/)"
+    mobileCtaText: Attendee Info
+    mobileCtaLink: /attendees/
+    scheduleCallout: "Convention week is here! Check your Tabletop.Events schedule and arrive 10 minutes before your sessions."
+  live_onsite:
+    bannerKey: live-onsite-apr-2027
+    bannerMessage: "[Welcome to TTGX 2027! Hours, Registration & venue info →](/attendees/)"
+    mobileCtaText: Live Info
+    mobileCtaLink: /attendees/
+    scheduleCallout: "TTGX 2027 is live! Walk-ups are welcome at open tables and scheduled events with available seats."
+  post_con:
+    bannerKey: post-con-apr-2027
+    bannerMessage: "[Thank you for an amazing TTGX 2027! Join the newsletter for 2028 dates →](/#newsletter)"
+    mobileCtaText: 2028 Updates
+    mobileCtaLink: /#newsletter
+    scheduleCallout: "Thank you for playing with us at TTGX 2027! Join our newsletter below to hear first about TTGX 2028."
+
+stats:
+  exhibitHallSqFt: "13,000"
+  libraryGames: "1,000+"
+  giveawayValue: "$1,500"
+  giveawayPrizes: 27
+  newsletterSubscribers: "700+"
+
+sponsors:
+  - office-dog-games
+  - speedrobo-games
+  - leder-games
+
+featuredExhibitors:
+  - office-dog-games
+  - speedrobo-games
+  - leder-games
+  - czech-games-edition
+  - chip-theory-games
+  - earthborne-games
+  - adams-apple-games
+  - dead-alive-games
+
+credentials:
+  - name: Sophisticated Cerberus Games
+    image: images/organizers/sophisticated-cerberus.png
+    alt: Sophisticated Cerberus Games logo
+    url: https://www.sophisticatedcerberus.com
+  - name: Minnebar
+    image: images/organizers/minnestar.svg
+    alt: Minnestar logo
+    url: https://minnestar.org/category/minnebar/
+  - name: Protospiel MN
+    image: images/organizers/protospiel-mn.png
+    alt: Protospiel MN artwork
+    url: https://tabletop.events/conventions/protospiel-mn-2027
+  - name: 2D Con Indie Island
+    image: images/organizers/2dcon-indie-island.jpg
+    alt: 2D Con Indie Island event
+    url: https://www.2dcon.net/indie-games/indie-island/
+
+links:
+  badges: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes
+  merch: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch
+  exhibitorApply: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply
+  submitEvents: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events
+  library: https://boardgamegeek.com/collection/user/Tabletop2DCon
+  hotel: https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT
+  directions: https://maps.app.goo.gl/MMPdb53cTw2jywzT9
+  exhibitorPacketPdf: https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing
+  newsletterAction: https://bd3f8dd0.sibforms.com/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==
+  newsletterEmbed: https://bd3f8dd0.sibforms.com/v2/serve/MUIFAHV1FZ03MHiKn_2tr1N6T4M_S5qvoPE3_bPYmYpDdIGwhqAMIqgl692e9544551c-nUCa4P1GIuggux9KvenC_K0Iu0kM1_WbgGHEQ_19Mu2C8xPA5rVEJ5Unvp17Nv5CEFRMIoWrjES9XeRJ6FScl1aMOyjAhpLb429Y-7Qy-hq_rG3XY_8vftf14RR2QP9cTv3T7dckG9YBQ==
+  discord: https://discord.gg/TGdS4Sff
+  instagram: https://www.instagram.com/ttgexpo/
+  facebook: https://www.facebook.com/ttgexpo/
+  bluesky: https://bsky.app/profile/ttgexpo.bsky.social
+  twitter: https://x.com/ttgexpo
+
+analytics:
+  allowedHosts: "ttgexpo.com,www.ttgexpo.com"
+  gtmId: "GTM-NXPDNVJ9"
+  metaPixelId: "1646341093493858"
+  # Disclosed in /policies/privacy/
+  enableMetricool: true
+  metricoolHash: "a4819dfd430901a19998168d4484ef62"
+  regionLookupUrl: "https://api.country.is/"
+  correlatorUrl: "https://ttgx-conversion-correlator-3b22vat2gq-uc.a.run.app/api/conversion-context"
+  ttePrefix: "/conventions/twin-cities-tabletop-games-expo/"
+
+incidentBanner:
+  enabled: false
+  # severity: info | warning | critical
+  severity: "info"
+  message: ""
+  link: ""
+  linkText: ""

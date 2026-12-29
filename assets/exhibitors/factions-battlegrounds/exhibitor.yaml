@@ -1,0 +1,38 @@
+slug: "factions-battlegrounds"
+title: "Factions: Battlegrounds"
+link: "/exhibitors/details/factions-battlegrounds/"
+image: "exhibitors/factions-battlegrounds/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "TTRPG & Minis"
+description: "2-4 player skirmish fantasy combat board game that features culture and mythology from all over the world."
+websiteLabel: "Visit the Factions: Battlegrounds website"
+website: "https://factionsbattlegrounds.com"
+youtube: "CRwR6qrVGbM"
+bio: |
+  Factions: Battlegrounds is a 2-4 player skirmish fantasy combat board game that features culture and mythology from all over the world. It’s a medium weight game that plays quickly (30-40 minutes) and focuses on player choice and tactical strategy. We have a “How to play” video, some playthroughs, and other promotional videos on our YouTube channel.
+socials:
+  - title: "LinkTree"
+    link: "https://linktr.ee/Factionsbattlegrounds"
+    icon: "link"
+  - title: "YouTube"
+    link: "https://www.youtube.com/channel/UCd73n7cZNZ5hx7g2VIbPlmA"
+    icon: "youtube"
+  - title: "Instagram"
+    link: "https://www.instagram.com/factionsbattlegrounds/"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/groups/2680930775481731/"
+    icon: "facebook"
+  - title: "Discord"
+    link: "https://discord.gg/s982PRUVtW"
+    icon: "discord"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Factions: Battlegrounds"
+    link: "https://boardgamegeek.com/boardgame/314337/factions-battlegrounds"
+    image: "exhibitors/factions-battlegrounds/factions-battlegrounds.png"

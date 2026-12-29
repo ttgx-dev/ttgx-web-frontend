@@ -1,0 +1,22 @@
+{{- $event := site.Data.event -}}
+{{- $exhibitorCount := len (partial "exhibitors/all.html" .) -}}
+{{- $defaultBody := printf "Join us %s in %s for %d+ exhibitors, a %s game library, scheduled events, and free parking." $event.dates $event.venue.area $exhibitorCount $event.stats.libraryGames -}}
+{{- $heading := .heading | default "Get Your Badge" -}}
+{{- $body := .body | default $defaultBody -}}
+{{- $ctaText := .ctaText | default "Buy Badges" -}}
+{{- $ctaLink := .ctaLink | default "/#badges" -}}
+{{- $secondaryText := .secondaryText | default "" -}}
+{{- $secondaryLink := .secondaryLink | default "" -}}
+{{- $ariaLabel := .ariaLabel | default "Attendee badge call to action" -}}
+<section class="ttgx-badge-cta" aria-label="{{ $ariaLabel }}">
+  <div class="ttgx-badge-cta__content">
+    <h2>{{ $heading }}</h2>
+    <p>{{ $body }}</p>
+  </div>
+  <div class="ttgx-badge-cta__actions">
+    <a class="ttgx-button-primary" href="{{ $ctaLink }}">{{ $ctaText }}</a>
+    {{- if and $secondaryText $secondaryLink }}
+    <a class="ttgx-button-secondary" href="{{ $secondaryLink }}">{{ $secondaryText }}</a>
+    {{- end }}
+  </div>
+</section>

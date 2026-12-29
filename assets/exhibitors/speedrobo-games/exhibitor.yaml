@@ -1,0 +1,40 @@
+slug: "speedrobo-games"
+title: "Speedrobo Games"
+link: "/exhibitors/details/speedrobo-games/"
+image: "exhibitors/speedrobo-games/logo.jpg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Party & Casual"
+description: "Speedrobo Games makes accessible, affordable indie tabletop games for players and collectors."
+websiteLabel: "Visit the Speedrobo Games website"
+website: "https://speedrobogames.com"
+bio: |
+  Speedrobo Games is a long-running indie tabletop games publisher, developer, distributor, and manufacturer based in Mattoon, Illinois. Speedrobo Games is founded on the principle that if it is not fun, then what is the point. The company prides itself on never leaving a game behind and keeping its games accessible and affordable for players and collectors.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/speedrobogames"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/speedrobo/"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@SpeedroboGames"
+    icon: "youtube"
+  - title: "Twitter/X"
+    link: "https://x.com/speedrobogames"
+    icon: "twitter"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/speedrobo.bsky.social"
+    icon: "bluesky"
+  - title: "Discord"
+    link: "https://discord.gg/XfcPVmq3Sw"
+    icon: "discord"
+gamesTitle: "Featured Games"
+gamesIntro: "Select a game to visit Speedrobo Games."
+games:
+  - title: "NecroMansters"
+    link: "https://speedrobogames.com/"
+    image: "exhibitors/speedrobo-games/speedrobo-necromansters.png"

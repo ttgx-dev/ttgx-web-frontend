@@ -1,0 +1,3 @@
+{{- $text := . | default "" -}}
+{{- $exhibitorCount := printf "%d+" (len (partial "exhibitors/all.html" site.Home)) -}}
+{{- return (replace $text "{exhibitor_count}" $exhibitorCount) -}}

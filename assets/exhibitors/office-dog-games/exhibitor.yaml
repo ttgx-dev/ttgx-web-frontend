@@ -1,0 +1,41 @@
+slug: "office-dog-games"
+title: "Office Dog Games"
+link: "/exhibitors/details/office-dog-games/"
+image: "exhibitors/office-dog-games/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Family & Kids"
+description: "Office Dog Games makes River of Gold and Crafting the Cosmos, story-driven strategy board games."
+websiteLabel: "Visit the Office Dog Games website"
+website: "https://www.officedoggames.com/"
+youtube: "owTfG3EmQp8"
+bio: |
+  Office Dog is a gamer’s best friend. Founded in 2022 as Asmodee North America’s developmental studio, Office Dog works directly with community game designers and developers to bring fresh new titles to the Asmodee catalogue. We are committed to bringing gamers together through great games and amazing stories. Our board games feature design, development, and artwork sourced from amazing community members, and are created with FUN at the forefront. So what are you waiting for? Get your play group together, and dig in!
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/profile.php?id=100094630364392"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/officedoggames"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@OfficeDogGames"
+    icon: "youtube"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/officedoggames.bsky.social"
+    icon: "bluesky"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "River of Gold"
+    link: "https://boardgamegeek.com/boardgame/399941/river-of-gold"
+    image: "exhibitors/office-dog-games/office-dog-river-of-gold.jpg"
+  - title: "Crafting the Cosmos"
+    link: "https://boardgamegeek.com/boardgame/424785/crafting-the-cosmos"
+    image: "exhibitors/office-dog-games/office-dog-crafting-the-cosmos.jpg"
+  - title: "The Lord of the Rings: The Fellowship of the Ring Trick-Taking Game"
+    link: "https://boardgamegeek.com/boardgame/429293/the-lord-of-the-rings-the-fellowship-of-the-ring-t"
+    image: "exhibitors/office-dog-games/office-dog-fellowship.jpg"

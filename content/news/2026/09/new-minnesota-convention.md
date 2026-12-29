@@ -9,7 +9,7 @@ type: blog
 
 The Twin Cities Tabletop Games Expo (TTGX for short) is a new expo-style event coming to Brooklyn Center, Minnesota, April 16-18, 2027. The event is a three-day paid event featuring:
 - An exhibit hall primarily filled with Minnesota and Midwest board game publishers
-- A free-play game library with more than 2,000 board games
+- A free-play game library with more than 1,000 board games
 - Scheduled events for TTRPGs, learn-to-play events, and more
 
 This first post provides some background on the event and where it came from.
@@ -33,7 +33,7 @@ These events are all fantastic and have been staples of the board game scene for
 In my opinion there are a few compelling reasons why someone should come to TTGX when these larger events are an option:
 - Access to small and mid-sized publishers with amazing games that typically aren't at the larger events
 - It's a less crowded experience, making it easier to avoid massive groups of people
-- Significantly less expensive to attend for those in the Midwest United States. Just [$20 for a day, or $50 a weekend](https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes) with no additional event fees
+- Significantly less expensive to attend for those in the Midwest United States, starting at [$22.38 for a day or $54.46 for the weekend (incl. TTE fee; + MN tax)](/#badges), with scheduled events included by default
 
 Even if you go to the larger events, if you live in the Midwest TTGX is going to be a good bang for your buck.
 
@@ -55,4 +55,6 @@ Minnesota is a hotspot for board game design, and TTGX aims to put a spotlight o
 
 ## Closing Remarks
 
-We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/uEZ8jdZC5v) what you thought of the post and what you'd like to see next!
+We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/TGdS4Sff) what you thought of the post and what you'd like to see next!
+
+{{< badge-cta heading="Join Us at TTGX" secondaryText="View All Exhibitors" secondaryLink="/exhibitors/" >}}

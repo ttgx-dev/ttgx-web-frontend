@@ -1,0 +1,38 @@
+{{- $twTitle := .Params.seoTitle | default .Title | default .Site.Title -}}
+{{- $twDesc := partial "utils/page-description.html" . -}}
+{{- $twImage := "" -}}
+{{- $twAlt := "" -}}
+{{- if and (strings.HasPrefix .RelPermalink "/exhibitors/details/") .Params.exhibitor -}}
+  {{- with partial "exhibitors/og-card.html" . -}}
+    {{- $twImage = .Permalink -}}
+    {{- $twAlt = printf "%s at Twin Cities Tabletop Games Expo 2027" $.Params.exhibitor.title -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $twImage -}}
+  {{- with $.Params.images -}}
+    {{- $first := index . 0 -}}
+    {{- with $.Resources.GetMatch $first -}}
+      {{- $twImage = .Permalink -}}
+    {{- else -}}
+      {{- $twImage = (cond (hasPrefix $first "/") (relURL (strings.TrimPrefix "/" $first)) $first) | absURL -}}
+    {{- end -}}
+    {{- $twAlt = $.Params.ogImageAlt | default "" -}}
+  {{- else -}}
+    {{- with $.Site.Params.images -}}
+      {{- $first := index . 0 -}}
+      {{- $twImage = (cond (hasPrefix $first "/") (relURL (strings.TrimPrefix "/" $first)) $first) | absURL -}}
+      {{- $twAlt = "Twin Cities Tabletop Games Expo - April 16-18, 2027 in Brooklyn Center, MN" -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<meta name="twitter:card" content="{{ cond (ne $twImage "") "summary_large_image" "summary" }}" />
+{{- with $twImage }}
+<meta name="twitter:image" content="{{ . }}" />
+{{- end }}
+{{- with $twAlt }}
+<meta name="twitter:image:alt" content="{{ . }}" />
+{{- end }}
+<meta name="twitter:title" content="{{ $twTitle }}" />
+{{- with $twDesc }}
+<meta name="twitter:description" content="{{ . }}" />
+{{- end }}

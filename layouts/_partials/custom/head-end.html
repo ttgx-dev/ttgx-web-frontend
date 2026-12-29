@@ -1,12 +1,79 @@
-{{- with resources.Get "images/background.webp" | fingerprint -}}
-<style>
-  body { background-image: url("{{ .RelPermalink }}"); }
-</style>
+{{- if .IsHome -}}
+{{- with resources.Get "images/banner-wide.webp" -}}
+  {{- $hero640 := .Resize "640x q80 webp" | fingerprint -}}
+  {{- $hero960 := .Resize "960x q80 webp" | fingerprint -}}
+  {{- $heroFull := . | fingerprint -}}
+  {{- $srcset := printf "%s 640w, %s 960w" $hero640.RelPermalink $hero960.RelPermalink -}}
+  {{- if gt .Width 1200 -}}
+    {{- $hero1200 := .Resize "1200x q80 webp" | fingerprint -}}
+    {{- $srcset = printf "%s, %s 1200w" $srcset $hero1200.RelPermalink -}}
+  {{- end -}}
+  {{- $srcset = printf "%s, %s %dw" $srcset $heroFull.RelPermalink $heroFull.Width -}}
+<link rel="preload" as="image" href="{{ $heroFull.RelPermalink }}" {{ printf "imagesrcset=%q" $srcset | safeHTMLAttr }} imagesizes="(max-width: 767px) 100vw, 1080px" fetchpriority="high">
+{{- end -}}
 {{- end -}}
 
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bungee-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/league-spartan-latin.woff2" crossorigin>
 <meta name="facebook-domain-verification" content="bxmqbu5pndme8h7aghfzyz5y1onjo4" />
 
-<link rel="stylesheet" href="/styles.css" />
-<link rel="stylesheet" href="/css/consent.css" />
-<script src="/js/consent.js" defer></script>
- 
+{{- if and (eq site.Data.event.phase "early_bird") site.Data.event.earlyBird.active -}}
+{{- with resources.Get "js/early-bird.js" -}}
+  {{- $eb := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $eb = $eb | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $eb.RelPermalink }}"{{ with $eb.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+{{- end -}}
+
+{{- if and .Params.exhibitor .Params.exhibitor.youtube -}}
+{{- with resources.Get "js/youtube-facade.js" -}}
+  {{- $yt := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $yt = $yt | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $yt.RelPermalink }}"{{ with $yt.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+{{- end -}}
+
+{{- if .HasShortcode "newsletter" -}}
+{{- with resources.Get "js/newsletter.js" -}}
+  {{- $nl := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $nl = $nl | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $nl.RelPermalink }}"{{ with $nl.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+{{- end -}}
+
+{{- if eq .RelPermalink "/exhibitors/" -}}
+{{- with resources.Get "js/exhibitor-filter.js" -}}
+  {{- $ef := . -}}
+  {{- if hugo.IsProduction -}}
+    {{- $ef = $ef | minify | fingerprint -}}
+  {{- end -}}
+<script src="{{ $ef.RelPermalink }}"{{ with $ef.Data.Integrity }} integrity="{{ . }}"{{ end }} defer></script>
+{{- end -}}
+{{- end -}}
+
+{{- if hugo.IsProduction -}}
+  {{- $analytics := site.Data.event.analytics -}}
+  {{- $conv := resources.Get "js/conversion-context.js" | minify | fingerprint -}}
+  {{- $consent := resources.Get "js/consent.js" | minify | fingerprint -}}
+<script
+  src="{{ $consent.RelPermalink }}"
+  integrity="{{ $consent.Data.Integrity }}"
+  data-allowed-hosts="{{ $analytics.allowedHosts | default "ttgexpo.com,www.ttgexpo.com" }}"
+  data-gtm-id="{{ $analytics.gtmId | default "GTM-NXPDNVJ9" }}"
+  data-meta-pixel-id="{{ $analytics.metaPixelId | default "1646341093493858" }}"
+  data-metricool-enabled="{{ if $analytics.enableMetricool }}true{{ else }}false{{ end }}"
+  data-metricool-hash="{{ $analytics.metricoolHash }}"
+  data-region-url="{{ $analytics.regionLookupUrl | default "https://api.country.is/" }}"
+  data-correlator-url="{{ $analytics.correlatorUrl }}"
+  data-tte-prefix="{{ $analytics.ttePrefix | default "/conventions/twin-cities-tabletop-games-expo/" }}"
+  data-conversion-context-src="{{ $conv.RelPermalink }}"
+  data-conversion-context-integrity="{{ $conv.Data.Integrity }}"
+  defer
+></script>
+{{- end -}}

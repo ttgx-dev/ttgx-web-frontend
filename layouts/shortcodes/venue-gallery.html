@@ -1,0 +1,24 @@
+{{- $items := slice
+  (dict
+    "image" "images/venue/embassy-suites-exterior.webp"
+    "alt" "Exterior view of the connected Embassy Suites by Hilton Minneapolis North hotel at dusk with covered main entrance and surrounding grounds."
+    "caption" "Connected Embassy Suites by Hilton Minneapolis North - $145/night TTGX room block with free parking & breakfast."
+  )
+  (dict
+    "image" "images/venue/heritage-center-carriage-hall.webp"
+    "alt" "Heritage Center of Brooklyn Center Carriage Hall interior showing the warm wood-truss ceiling, circular lighting, and guests gathered across the column-free event hall."
+    "caption" "Carriage Hall - our 13,000 sq ft column-free main hall at the Heritage Center of Brooklyn Center."
+  )
+-}}
+<div class="ttgx-venue-gallery not-prose" role="region" aria-label="Heritage Center and Embassy Suites venue photos">
+  {{- range $items -}}
+    {{- $item := . -}}
+    {{- with resources.Get $item.image -}}
+      {{- $img := .Fill "800x500 Center q82 webp" | fingerprint -}}
+  <figure class="ttgx-venue-gallery__card">
+    <img src="{{ $img.RelPermalink }}" alt="{{ $item.alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async">
+    <figcaption class="ttgx-venue-gallery__caption">{{ $item.caption }}</figcaption>
+  </figure>
+    {{- end -}}
+  {{- end -}}
+</div>

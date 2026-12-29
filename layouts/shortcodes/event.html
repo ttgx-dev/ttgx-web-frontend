@@ -1,0 +1,13 @@
+{{- $key := .Get 0 -}}
+{{- $val := site.Data.event -}}
+{{- range split $key "." -}}
+  {{- if and $val (reflect.IsMap $val) -}}
+    {{- $val = index $val . -}}
+  {{- else -}}
+    {{- $val = "" -}}
+  {{- end -}}
+{{- end -}}
+{{- if eq $val "" -}}
+  {{- errorf "event shortcode could not resolve key %q in data/event.yaml" $key -}}
+{{- end -}}
+{{- $val -}}

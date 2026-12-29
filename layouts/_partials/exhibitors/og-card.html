@@ -1,0 +1,13 @@
+{{- $ex := .Params.exhibitor -}}
+{{- $card := false -}}
+{{- if $ex -}}
+  {{- $base := resources.Get "images/og-exhibitor-base.png" -}}
+  {{- $logo := resources.Get $ex.image -}}
+  {{- if and $base $logo (ne $logo.MediaType.SubType "svg") -}}
+    {{- $fitted := $logo.Fit "540x400" -}}
+    {{- $x := add 476 (div (sub 724 $fitted.Width) 2) -}}
+    {{- $y := div (sub 630 $fitted.Height) 2 -}}
+    {{- $card = $base.Filter (images.Overlay $fitted $x $y) (images.Process "jpg q85") | fingerprint -}}
+  {{- end -}}
+{{- end -}}
+{{- return $card -}}

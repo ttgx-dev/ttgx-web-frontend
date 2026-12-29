@@ -1,0 +1,39 @@
+slug: "athenium-games"
+title: "Athenium Games"
+link: "/exhibitors/details/athenium-games/"
+image: "exhibitors/athenium-games/logo.jpg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Family & Kids"
+  - "Hobby & Strategy"
+description: "Athenium Games creates entertaining, enlightening tabletop games for curious minds, classrooms, and family game nights."
+websiteLabel: "Visit the Athenium Games website"
+website: "https://athenium.games"
+bio: |
+  Athenium Games creates tabletop games that explore topics well suited to both the classroom and family game night. Designed to entertain and enlighten curious minds from ages 10 to 102, its games aim to spark new connections, passions, and ideas.
+
+  Founded in 2019 by Dan Besemann, Athenium Games grew from his more than 20 years of teaching and developing integrated curricula at Hamline University. With a Ph.D. in chemistry from the University of Wisconsin-Madison, Dan saw a natural link between curriculum and game design and set out to bring the benefits of game-based learning to a wider audience.
+socials:
+  - title: "Instagram"
+    link: "https://www.instagram.com/atheniumgames"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/AtheniumGames"
+    icon: "facebook"
+  - title: "Twitter/X"
+    link: "https://x.com/AtheniumGames"
+    icon: "twitter"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@atheniumgames235"
+    icon: "youtube"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Insight: The Elements"
+    link: "https://boardgamegeek.com/boardgame/349729/insight-the-elements"
+    image: "exhibitors/athenium-games/athenium-insight-the-elements.jpg"
+  - title: "Isomer: Chemical Connections"
+    link: "https://boardgamegeek.com/boardgame/469298/isomer-chemical-connections"
+    image: "exhibitors/athenium-games/athenium-isomer.jpg"

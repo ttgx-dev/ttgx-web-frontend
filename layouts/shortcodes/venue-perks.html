@@ -1,0 +1,21 @@
+{{- $event := site.Data.event -}}
+<section class="ttgx-perks not-prose" aria-label="Venue and family perks">
+  <div>
+    <a href="{{ $event.venue.url }}" target="_blank" rel="noopener">
+      <strong>Free Parking</strong><span class="hx:sr-only"> (opens in a new tab)</span>
+    </a>
+    <span>At the Heritage Center</span>
+  </div>
+  <div>
+    <a href="/attendees/#accessibility-and-family-information">
+      <strong>Kids 6 &amp; Under Free</strong>
+    </a>
+    <span>With a registered adult</span>
+  </div>
+  <div>
+    <a href="{{ $event.links.hotel }}" target="_blank" rel="noopener">
+      <strong>Connected Hotel</strong><span class="hx:sr-only"> (opens in a new tab)</span>
+    </a>
+    <span>Room block from $145/night</span>
+  </div>
+</section>

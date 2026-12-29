@@ -1,0 +1,34 @@
+slug: "rakshasa-games"
+title: "Rakshasa Games"
+link: "/exhibitors/details/rakshasa-games/"
+image: "exhibitors/rakshasa-games/logo.jpg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+description: "Rakshasa Games makes Witches' Quarrel, a two-player legacy deck-building game about learning magic."
+websiteLabel: "Visit the Rakshasa Games website"
+website: "https://witchesquarrel.com"
+bio: |
+  ## Witches’ Quarrel
+
+  A fast two-player legacy game about best friends learning magic by hurling spells at each other. Witches’ Quarrel is a quick legacy game for two players, where Yi-Feng and Nitya learn magic in 20-minute deck-building duels.
+
+  Witches’ Quarrel comes in 36 sealed envelopes. The first game starts with just three envelopes and enough spells and instructions to begin playing. As players complete rituals, they open more envelopes, gently adding spells, complexity, and more of Yi-Feng and Nitya’s tender story.
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/witchesquarrel"
+    icon: "facebook"
+  - title: "Discord"
+    link: "https://discord.gg/7Gd2ZmtxxQ"
+    icon: "discord"
+  - title: "Instagram"
+    link: "https://www.instagram.com/witchesquarrel"
+    icon: "instagram"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Witches' Quarrel: Small Beginnings"
+    link: "https://boardgamegeek.com/boardgame/334709/witches-quarrel-small-beginnings"
+    image: "exhibitors/rakshasa-games/rakshasa-games.jpg"

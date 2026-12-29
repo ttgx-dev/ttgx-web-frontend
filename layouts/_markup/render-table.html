@@ -1,0 +1,50 @@
+{{- $tableIdx := add (.Page.Store.Get "ttgxTableIdx" | default 0) 1 -}}
+{{- .Page.Store.Set "ttgxTableIdx" $tableIdx -}}
+{{- $tableLabel := "Data table" -}}
+{{- if gt (len .THead) 0 -}}
+  {{- $headers := slice -}}
+  {{- range (index .THead 0) -}}
+    {{- $h := .Text | plainify | strings.TrimSpace -}}
+    {{- if $h -}}{{- $headers = $headers | append $h -}}{{- end -}}
+  {{- end -}}
+  {{- if gt (len $headers) 0 -}}
+    {{- $tableLabel = printf "Table %d: %s" $tableIdx (delimit (first 2 $headers) ", ") -}}
+  {{- end -}}
+{{- end -}}
+<div class="ttgx-table-wrap" tabindex="0" role="region" aria-label="{{ $tableLabel }}">
+  <table class="ttgx-table"
+    {{- range $k, $v := .Attributes }}
+      {{- if $v }}
+        {{- printf " %s=%q" $k $v | safeHTMLAttr }}
+      {{- end }}
+    {{- end }}>
+    <thead>
+      {{- range .THead }}
+        <tr>
+          {{- range . }}
+            <th scope="col"
+              {{- with .Alignment }}
+                {{- printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}
+              {{- end }}>
+              {{- .Text -}}
+            </th>
+          {{- end }}
+        </tr>
+      {{- end }}
+    </thead>
+    <tbody>
+      {{- range .TBody }}
+        <tr>
+          {{- range . }}
+            <td
+              {{- with .Alignment }}
+                {{- printf " style=%q" (printf "text-align: %s" .) | safeHTMLAttr }}
+              {{- end }}>
+              {{- .Text -}}
+            </td>
+          {{- end }}
+        </tr>
+      {{- end }}
+    </tbody>
+  </table>
+</div>

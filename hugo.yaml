@@ -1,6 +1,6 @@
 baseURL: https://ttgexpo.com/
 languageCode: en-us
-title: Twin Cities Tabletop Games Expo | Minnesota Board Game Convention
+title: Twin Cities Tabletop Games Expo 2027 | MN Board Game Events
 theme: hextra
 enableGitInfo: true
 enableRobotsTXT: true
@@ -19,8 +19,12 @@ caches:
 
 markup:
   goldmark:
+    extensions:
+      typographer:
+        enDash: "-"
+        emDash: "-"
     renderer:
-      unsafe: true
+      unsafe: false
   highlight:
     noClasses: false
 
@@ -33,55 +37,74 @@ menu:
         type: link
     - name: Attendees
       weight: 2
-      url: /attendees
+      url: /attendees/
       params:
         type: link
     - name: Events
       weight: 3
-      url: /events
+      url: /events/
       params:
         type: link
     - name: Exhibitors
       weight: 4
-      url: /exhibitors
+      url: /exhibitors/
       params:
         type: link
-    - name: Info
+    - name: Get Involved
       weight: 5
-    - name: Volunteers
-      parent: Info
+    - name: Exhibit at TTGX
+      parent: Get Involved
       weight: 1
-      url: /volunteers
+      url: /exhibit/
+      params:
+        type: link
+    - name: Sponsor TTGX
+      parent: Get Involved
+      weight: 2
+      url: /sponsors/
+      params:
+        type: link
+    - name: Partners & Press
+      parent: Get Involved
+      weight: 3
+      url: /partners/
+      params:
+        type: link
+    - name: Volunteers & Staff
+      parent: Get Involved
+      weight: 4
+      url: /volunteers/
       params:
         type: link
     - name: About Us
-      parent: Info
-      weight: 2
-      url: /about-us
+      parent: Get Involved
+      weight: 5
+      url: /about-us/
       params:
         type: link
-    - name: News
-      parent: Info
-      weight: 3
-      url: /news
+    - name: News & Giveaways
+      parent: Get Involved
+      weight: 6
+      url: /news/
       params:
         type: link
     - name: Buy Badges
       weight: 6
-      url: https://tabletop.events/conventions/twin-cities-tabletop-games-expo/badgetypes
+      url: /#badges
       params:
         type: link
-        icon: external-link
 
 params:
   title: Twin Cities Tabletop Games Expo
   images:
-    - /images/social-card.webp
-  banner:
-    message: '[Early Bird Deluxe & All-In Pricing Ends Dec 31 — Plus Automatic Entry into Monthly Game Giveaways!](/#badges)'
+    - /images/social-card.jpg
   externalLinkDecoration: true
   displayUpdatedDate: true
   dateFormat: "January 2, 2006"
+  blog:
+    list:
+      sortBy: date
+      sortOrder: desc
   navbar:
     displayTitle: false
     displayLogo: true

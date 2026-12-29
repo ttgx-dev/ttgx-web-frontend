@@ -1,21 +1,28 @@
 ---
 title: Exhibitors
-description: Explore the Twin Cities Tabletop Games Expo exhibit hall, featuring Minnesota and Midwest game publishers, designers, and tabletop creators.
+seoTitle: Board Game Exhibitors & Publishers - TTGX 2027
+description: Explore {exhibitor_count} exhibitors, board game publishers, indie designers, and tabletop creators at Twin Cities Tabletop Games Expo in Brooklyn Center, MN.
 toc: false
-type: blog
 ---
 
-Explore our 13,000 sqft exhibit hall filled with publishers, designers, and board game related products. Click an exhibitor to visit their info page and learn more about them.
+Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors**, including board game publishers, designers, artists, and creators from Minnesota and the Midwest. Select an exhibitor to see what they are bringing. All exhibitors in our hall follow our human-made artwork standard, with no generative AI images ([Exhibitor Rules](/policies/exhibitor-rules/)).
 
-{{< exhibitor-mosaic >}}
+## Official Sponsors
+
+{{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="3" >}}
+
+## All Exhibitors
+
+{{< exhibitor-mosaic captions="true" filterable="true" eagerCount="4" >}}
 
 {{< callout >}}
-  More exhibitors coming soon... Stay tuned!
+  More exhibitors coming soon! [Sign up for our monthly newsletter](/#newsletter) to keep up with TTGX news.
 {{< /callout >}}
 
+{{< badge-cta heading="See Your Favorite Exhibitors in Person" secondaryText="Explore Events" secondaryLink="/events/" >}}
 
-To learn more about exhibiting at TTGX [Download our Exhibitor Packet](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing)
+## Exhibit or Sponsor at TTGX
 
-{{< cards >}}
-  {{< card title="Apply To Exhibit" subtitle="Request a booth in our exhibit hall by filling out this application." icon="document-report" image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" >}}
-{{< /cards >}}
+See full booth sizes, pricing (\$250-\$900), load-in hours, and Minnesota Form ST19 details on our [Exhibit at TTGX](/exhibit/) page, or explore [2027 Sponsorship Packages](/sponsors/). Prefer a printable summary? [Download our Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing).
+
+{{< feature-cta-card title="Join the Exhibitor Waitlist" subtitle="2027 Exhibit Hall booths are currently waitlist-only. Submit an application through Tabletop.Events to join the waitlist." image="images/exhibitors.webp" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/exhibitors/apply" cta="Join Waitlist on Tabletop.Events" >}}

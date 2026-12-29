@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trove Expo Group LLC//TTGX 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttgx-2027-all-in-reg@ttgexpo.com
+DTSTAMP:20261220T000000Z
+DTSTART:20270220T010000Z
+DTEND:20270220T020000Z
+SUMMARY:TTGX 2027 3-Day All-In Early Event Registration Opens (7:00 PM CT)
+DESCRIPTION:Early event registration opens exclusively for 3-Day All-In badgeholders on Tabletop.Events! https://ttgexpo.com/events/
+URL:https://ttgexpo.com/events/
+LOCATION:https://tabletop.events/conventions/twin-cities-tabletop-games-expo
+END:VEVENT
+END:VCALENDAR

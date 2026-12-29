@@ -1,0 +1,17 @@
+{{- $banner := site.Data.event.incidentBanner -}}
+{{- if and $banner $banner.enabled $banner.message -}}
+  {{- $severity := $banner.severity | default "info" -}}
+  {{- $role := cond (eq $severity "critical") "alert" "status" -}}
+<div class="ttgx-incident-banner ttgx-incident-banner--{{ $severity }}" role="{{ $role }}" aria-live="{{ cond (eq $severity "critical") "assertive" "polite" }}">
+  <div class="ttgx-incident-banner__inner">
+    <span class="ttgx-incident-banner__message">{{ $banner.message }}</span>
+    {{- if and $banner.link $banner.linkText -}}
+      {{- $isExternal := or (hasPrefix $banner.link "https://") (hasPrefix $banner.link "http://") -}}
+      <a class="ttgx-incident-banner__link" href="{{ $banner.link }}"{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>
+        {{- $banner.linkText -}}
+        {{- if $isExternal }}<span class="hx:sr-only"> (opens in a new tab)</span>{{ end -}}
+      </a>
+    {{- end -}}
+  </div>
+</div>
+{{- end -}}

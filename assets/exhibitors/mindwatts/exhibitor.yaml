@@ -1,0 +1,36 @@
+slug: "mindwatts"
+title: "Mindwatts"
+link: "/exhibitors/details/mindwatts/"
+image: "exhibitors/mindwatts/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Family & Kids"
+description: "Mindwatts is a family-founded Minnesota studio making screen-free tabletop games and hands-on STEM adventures including Reef Rumble, Trigmate, and LOJKLY."
+websiteLabel: "Visit the Reef Rumble website"
+website: "https://reefrumble.com/"
+bio: |
+  Mindwatts - Where play meets brainpower: this family-founded Minnesota studio makes screen-free games that kids keep coming back to, and they learn without noticing. Reef Rumble is a fast, shark-filled card game for ages 7 and up that lives up to its tagline, "Easy to play, hard to stop." Trigmate takes kids outdoors to "Turn Math into Adventure," measuring real angles, distances and heights with a patented 3-in-1 kit. LOJKLY sends a crew racing to save a failing space habitat by building real logic circuits. The lineup grows with the child, from family fun at 7 to hands-on trigonometry at 10 to computer-science thinking by 12, and every game keeps the same promise: no screens, real skills, and a lot of fun.
+socials:
+  - title: "Facebook (Trigmate)"
+    link: "https://www.facebook.com/TrigmateMathFun"
+    icon: "facebook"
+  - title: "Instagram (Trigmate)"
+    link: "https://www.instagram.com/trigmate_mathdevice/"
+    icon: "instagram"
+  - title: "YouTube (Trigmate)"
+    link: "https://www.youtube.com/playlist?list=PLsg6EifeuzjHxnAtC5UsmFYnSjoi3mRzP"
+    icon: "youtube"
+  - title: "Pinterest (Trigmate)"
+    link: "https://www.pinterest.com/TrigmateMathFun"
+    icon: "link"
+gamesTitle: "Featured Games"
+gamesIntro: "Select a game to visit its official website."
+games:
+  - title: "Reef Rumble"
+    link: "https://reefrumble.com/"
+    image: "exhibitors/mindwatts/mindwatts-reef-rumble.png"
+  - title: "Trigmate"
+    link: "https://trigmate.com/"
+    image: "exhibitors/mindwatts/mindwatts-trigmate.png"

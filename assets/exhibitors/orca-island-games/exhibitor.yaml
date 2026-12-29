@@ -1,0 +1,29 @@
+slug: "orca-island-games"
+title: "Orca Island Games"
+link: "/exhibitors/details/orca-island-games/"
+image: "exhibitors/orca-island-games/logo.jpg"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Family & Kids"
+  - "Hobby & Strategy"
+description: "Orca Island Games makes Symptomatic, a playful tabletop strategy game for families and friends."
+websiteLabel: "Visit the Orca Island Games website"
+website: "https://www.orcaislandgames.com"
+youtube: "sfQ1NQ2sy4g"
+bio: |
+  Welcome to a world where playful chaos meets clever strategy. Orca Island Games and Mayhem and Delight Games create games designed to spark joy, challenge your mind, and bring families together. They strive to create the games they want to play, full of whimsy, creativity, and personality.
+socials:
+  - title: "Instagram"
+    link: "https://www.instagram.com/orcaislandgames"
+    icon: "instagram"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@OrcaIslandGames"
+    icon: "youtube"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Symptomatic"
+    link: "https://boardgamegeek.com/boardgame/417230/symptomatic"
+    image: "exhibitors/orca-island-games/orca-island-symptomatic.jpg"

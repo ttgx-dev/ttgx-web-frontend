@@ -1,0 +1,36 @@
+slug: "looking-for-greatness-llc"
+title: "Looking For Greatness LLC"
+link: "/exhibitors/details/looking-for-greatness-llc/"
+image: "exhibitors/looking-for-greatness-llc/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+description: "Looking For Greatness LLC publishes Final Strike, a strategy game by Minnesota designers."
+websiteLabel: "Visit the Looking For Greatness website"
+website: "https://magichammer.club"
+bio: |
+  Final Strike is a game published by Looking For Greatness LLC, a small Minnesota-based company working to promote games created by Minnesota game designers.
+socials:
+  - title: "Online Shop"
+    link: "https://magichammerclub.myshopify.com/"
+    icon: "shopping-cart"
+  - title: "Instagram"
+    link: "https://www.instagram.com/magichammerclub"
+    icon: "instagram"
+  - title: "Facebook"
+    link: "https://www.facebook.com/magichammerclub/"
+    icon: "facebook"
+  - title: "Twitter/X"
+    link: "https://x.com/FinalStrikeGame"
+    icon: "twitter"
+  - title: "Linktree"
+    link: "https://linktr.ee/magichammerclub"
+    icon: "link"
+gamesTitle: "Top Games"
+gamesIntro: "Select a game to visit its BoardGameGeek page."
+games:
+  - title: "Final Strike"
+    link: "https://boardgamegeek.com/boardgame/365503/final-strike"
+    image: "exhibitors/looking-for-greatness-llc/looking-for-greatness-final-strike.png"
