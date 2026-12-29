@@ -37,7 +37,7 @@ jobs:
 
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@983d773636735e5d16016f4d2243d5f81e35359a # v5.0.0
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5.0.0
 
       - name: Install Hugo Extended (SHA-256 verified)
         run: |
@@ -60,7 +60,7 @@ jobs:
         run: git config core.quotepath false
 
       - name: Cache Hugo resources
-        uses: actions/cache@d4323d4df104b026c6a166049fb557cb5d0bedfc # v4.2.0
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
         with:
           path: ${{ runner.temp }}/hugo_cache
           key: hugo-${{ runner.os }}-${{ hashFiles('assets/**', 'data/**', 'hugo.yaml') }}
@@ -95,7 +95,7 @@ jobs:
           grep -q 'https://ttgexpo.com/policies/refund/' public/sitemap.xml
 
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@56afc609e74211475704870e281577770bc9048c # v3.0.3
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
           path: ./public
 
@@ -111,4 +111,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@d6db90164ac5ea792c009ab277abee5b62e4a36b # v4.0.5
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
