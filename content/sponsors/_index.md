@@ -40,7 +40,7 @@ Have a new release launching in Spring/Summer 2027 or looking for a custom partn
 
 ## Reserve Your Sponsorship
 
-Interested in sponsoring or putting together a custom package? Email our organizer team directly at **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)**.
+To reserve a sponsorship or put together a custom package, email our organizer team at **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)**.
 
 {{< cards cols="2" >}}
   {{< card title="Email organizers@ttgexpo.com" subtitle="Request availability, art specs, or a custom sponsorship package." icon="mail" link="mailto:organizers@ttgexpo.com?subject=TTGX%202027%20Sponsorship%20Inquiry" >}}

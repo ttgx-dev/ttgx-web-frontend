@@ -79,7 +79,7 @@ Attendees under 18 must be accompanied by a parent or legal guardian at all time
 If you experience or witness a Code of Conduct violation:
 
 - **Before or after the expo:** Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com).
-- **On-site during the expo:** Report it to any TTGX staff member or visit Registration / HQ as soon as possible. A discreet on-site safety SMS/hotline number will also be posted at Registration and on the website prior to the event.
+- **On-site during the expo:** Report it to any TTGX staff member or visit Registration as soon as possible. A discreet on-site safety SMS/hotline number will also be posted at Registration and on the website prior to the event.
 - **Immediate danger:** Contact venue security and/or emergency services (911) immediately.
 
 TTGX will handle reports as discreetly as reasonably possible and will share information only as needed to investigate, respond, and maintain safety.
