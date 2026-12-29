@@ -64,7 +64,7 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 
-Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and we are planning **rotating food trucks in the parking lot** for evening dining. No on-site convention breakfast is served. Embassy Suites guests get free made-to-order breakfast, and coffee and bagel shops are 2-4 minutes away. Re-entry with your badge is always allowed.
+Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and **food trucks are planned in the parking lot to supplement breakfast, lunch, dinner, and evening dining** (lineup TBA — targeting **2 savory trucks and 1 sweets/drinks truck**). Embassy Suites guests also get free made-to-order breakfast, and coffee and bagel shops are 2-4 minutes away. Re-entry with your badge is always allowed.
 
 Refillable water bottles are welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted** - email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 

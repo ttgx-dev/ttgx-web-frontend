@@ -36,7 +36,7 @@ These General Policies apply to all attendees of Twin Cities Tabletop Games Expo
 
 ### 2.4 Badge Upgrades
 
-- Badge upgrades (for example, upgrading from 3-Day Base to 3-Day Deluxe or 3-Day All-In) are allowed through the end of the event, subject to availability and any tier caps (such as the 100-badge Founding Cap on 3-Day All-In).
+- Badge upgrades (for example, upgrading from 3-Day Base to 3-Day Deluxe or 3-Day All-In) are allowed through the end of the event, subject to availability and any tier caps (such as the 100-badge cap on 3-Day All-In).
 
 ### 2.5 Lost or Stolen Badges
 

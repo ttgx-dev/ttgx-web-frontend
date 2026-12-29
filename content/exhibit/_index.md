@@ -18,13 +18,13 @@ Still want visibility at TTGX 2027 while booths are waitlisted? Explore our open
 
 Contracted booth space includes **pipe & drape** (via Cenaiko Expo Inc.).
 
-| Booth Size | Price | Included Badges | Included Tables / Chairs |
-| :--- | :--- | :--- | :--- |
-| **10'×10' Inline** | **\$250** | 2 exhibitor badges | 1 table, 2 chairs |
-| **10'×10' Corner** | **\$300** | 2 exhibitor badges | 1 table, 2 chairs |
-| **10'×20' Inline** | **\$450** | 4 exhibitor badges | 2 tables, 4 chairs |
-| **10'×20' Endcap** | **\$500** | 4 exhibitor badges | 2 tables, 4 chairs |
-| **20'×20' Island** | **\$900** | 8 exhibitor badges | 4 tables, 8 chairs |
+| Booth Size | Price | Status | Included Badges | Included Tables / Chairs |
+| :--- | :--- | :--- | :--- | :--- |
+| **10'×10' Inline** | **\$250** | Waitlist | 2 exhibitor badges | 1 table, 2 chairs |
+| **10'×10' Corner** | **\$300** | **Sold Out** | 2 exhibitor badges | 1 table, 2 chairs |
+| **10'×20' Inline** | **\$450** | Waitlist | 4 exhibitor badges | 2 tables, 4 chairs |
+| **10'×20' Endcap** | **\$500** | **Sold Out** | 4 exhibitor badges | 2 tables, 4 chairs |
+| **20'×20' Island** | **\$900** | **Sold Out** | 8 exhibitor badges | 4 tables, 8 chairs |
 
 ## Load-In, Hall Hours & Logistics
 
@@ -35,7 +35,7 @@ Contracted booth space includes **pipe & drape** (via Cenaiko Expo Inc.).
 | **Exhibit Hall Public Hours** | Fri 12-6 PM, Sat 10 AM-6 PM, Sun 10 AM-4 PM *(exhibitors enter 1 hr early / stay 1 hr late)* |
 | **Move-Out / Teardown** | **Sun, Apr 18, 4:00 PM - 10:00 PM** *(no early teardown before 4:00 PM)* |
 | **Overnight Security** | Exhibit Hall doors are locked and secured overnight |
-| **Power, Wi-Fi & Shipping** | Free general Wi-Fi (cellular hotspot recommended for POS); 20A/120V power ~\$100 advance / \$150 on-site; advance packages accepted up to 3 days prior (~1 pallet limit) |
+| **Power, Wi-Fi & Shipping** | Free general Wi-Fi (cellular hotspot recommended for POS); 20A/120V power ~\$100 advance / \$150 on-site; email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) at least 1 month in advance to arrange any shipping |
 
 ## Mandatory Minnesota Form ST19 & Exhibitor Rules
 

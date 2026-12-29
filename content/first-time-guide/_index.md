@@ -25,7 +25,7 @@ For a comfortable weekend, we recommend bringing a refillable water bottle (allo
 
 ## Parking, Food & Plans Changing
 
-Uncovered parking around the Heritage Center is **free**, and your badge gives you unlimited re-entry all weekend. You can grab food from on-site concessions, planned evening food trucks, **6300 Restaurant & Lounge** in the connected Embassy Suites, or nearby Shingle Creek Crossing restaurants ([Dining Guide](/attendees/#dining)).
+Uncovered parking around the Heritage Center is **free**, and your badge gives you unlimited re-entry all weekend. You can grab food from on-site concessions, planned food trucks (supplementing breakfast, lunch, dinner, and evening dining), **6300 Restaurant & Lounge** in the connected Embassy Suites, or nearby Shingle Creek Crossing restaurants ([Dining Guide](/attendees/#dining)).
 
 Not 100% sure about April yet? Badges are refundable (minus a 6% fee) or transferable through **April 15, 2027 at 11:59 PM CT**, plus we offer an Illness Exception before badge pickup.
 
