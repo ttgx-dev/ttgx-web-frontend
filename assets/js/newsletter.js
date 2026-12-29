@@ -35,11 +35,12 @@
     }
   }
 
-  // Provisional copy while posting directly to Brevo via mode: "no-cors".
+  // Provisional copy while posting directly to Brevo via mode: "no-cors"
+  // (Brevo currently uses single opt-in, so there is no confirmation email step).
   // Deferred to A-09: switch to real status verification and re-enable trackLead()
   // once the Cloud Run Brevo proxy returns verifiable 2xx/4xx/5xx JSON.
   var provisionalSuccessMessage =
-    "Check your inbox (and spam folder) for a confirmation email to finish signing up.";
+    "Signup request sent! Watch your inbox for our monthly TTGX updates.";
 
   function bindForm(form) {
     if (form.dataset.ttgxBound === "true") return;

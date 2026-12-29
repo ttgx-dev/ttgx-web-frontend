@@ -178,6 +178,8 @@ def validate_badges() -> None:
             img_path = merch.get("image", "")
             if not resolve_asset(img_path):
                 err(f"{ctx}.merchImages[{idx}]: missing image '{img_path}'")
+            if "url" in merch:
+                check_https(merch["url"], f"{ctx}.merchImages[{idx}].url")
 
         for idx, offer in enumerate(tier.get("schemaOffers", [])):
             octx = f"{ctx}.schemaOffers[{idx}]"

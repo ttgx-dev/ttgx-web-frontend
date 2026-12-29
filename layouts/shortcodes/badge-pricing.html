@@ -113,8 +113,13 @@
 {{- if gt (len $allMerch) 0 }}
 <section class="ttgx-merch-strip" aria-labelledby="ttgx-merch-strip-heading">
   <div class="ttgx-merch-strip__header">
-    <h3 id="ttgx-merch-strip-heading">Included Convention Merch</h3>
-    <p>3-Day Base includes the collectible meeple set; 3-Day Deluxe &amp; All-In include all 5 items.</p>
+    <div class="ttgx-merch-strip__header-row">
+      <h3 id="ttgx-merch-strip-heading">Included Convention Merch</h3>
+      {{- with $event.links.merch }}
+      <a class="ttgx-merch-strip__browse" href="{{ . }}" target="_blank" rel="noopener">Shop merch separately <span aria-hidden="true">&rarr;</span><span class="hx:sr-only"> (opens in a new tab)</span></a>
+      {{- end }}
+    </div>
+    <p>3-Day Base includes the collectible meeple set; 3-Day Deluxe &amp; All-In include all 5 items. Items can also be pre-ordered individually.</p>
   </div>
   <div class="ttgx-merch-strip__grid">
     {{- range $allMerch }}
@@ -127,10 +132,14 @@
         {{- $imgW = $processed.Width -}}
         {{- $imgH = $processed.Height -}}
       {{- end -}}
-    <figure class="ttgx-merch-strip__item">
+    <figure class="ttgx-merch-strip__item{{ if .url }} ttgx-merch-strip__item--linked{{ end }}">
       <img src="{{ $imgSrc }}" alt="{{ .alt }}"{{ with $imgW }} width="{{ . }}"{{ end }}{{ with $imgH }} height="{{ . }}"{{ end }} loading="lazy" decoding="async">
       <figcaption>
+        {{- if .url }}
+        <a class="ttgx-merch-strip__link ttgx-stretched-link" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}<span class="hx:sr-only"> (opens in a new tab)</span></a>
+        {{- else }}
         <span class="ttgx-merch-strip__label">{{ .label }}</span>
+        {{- end }}
         {{- with .tier }}
         <span class="ttgx-merch-strip__tier">{{ . }}</span>
         {{- end }}
@@ -138,7 +147,7 @@
     </figure>
     {{- end }}
   </div>
-  <p class="ttgx-merch-strip__note">* Tentative merch designs shown. Artwork by local Minnesota artist <a href="https://www.instagram.com/cloverlily.art/" target="_blank" rel="noopener">@cloverlily.art<span class="hx:sr-only"> (opens in a new tab)</span></a>. Included merch is picked up on-site at Registration during open convention hours through Sunday at 4:00 PM CT (on-site pickup only; no shipping).</p>
+  <p class="ttgx-merch-strip__note">* Tentative merch designs shown. Artwork by local Minnesota artist <a href="https://www.instagram.com/cloverlily.art/" target="_blank" rel="noopener">@cloverlily.art<span class="hx:sr-only"> (opens in a new tab)</span></a>. Included and pre-ordered merch is picked up on-site at Registration during open convention hours through Sunday at 4:00 PM CT (on-site pickup only; no shipping).</p>
 </section>
 {{- end }}
 

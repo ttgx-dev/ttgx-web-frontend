@@ -38,6 +38,7 @@
 
   /* 3. Surfaces, Borders & Text */
   --ttgx-bg-canvas: #eef3f6;
+  --ttgx-bg-sheet: rgba(255, 255, 255, 0.97);
   --ttgx-bg-surface: #ffffff;
   --ttgx-bg-subtle: #f5f9fb;
   --ttgx-bg-tint: #e6f3f8;

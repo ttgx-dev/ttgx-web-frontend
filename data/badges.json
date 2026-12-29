@@ -58,7 +58,8 @@
         "image": "images/merch/meeples.png",
         "alt": "Collectible TTGX meeple set illustrated by local Minnesota artist cloverlily.art",
         "label": "Collectible meeple set",
-        "tier": "3-Day Base+"
+        "tier": "3-Day Base+",
+        "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch/meeple-set"
       }
     ],
     "ctaText": "Buy 3-Day Base",
@@ -96,25 +97,29 @@
         "image": "images/merch/tote-bag.png",
         "alt": "TTGX canvas tote bag featuring hand-drawn tabletop and Minnesota artwork by cloverlily.art",
         "label": "Premium tote bag",
-        "tier": "Deluxe & All-In"
+        "tier": "Deluxe & All-In",
+        "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch/premium-tote-bag"
       },
       {
         "image": "images/merch/dice-bag.png",
         "alt": "Custom TTGX drawstring dice bag illustrated by cloverlily.art",
         "label": "Custom dice bag",
-        "tier": "Deluxe & All-In"
+        "tier": "Deluxe & All-In",
+        "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch/dice-bag3"
       },
       {
         "image": "images/merch/first-player-coin.png",
         "alt": "Metal TTGX first player coin with dragon and North Star artwork by cloverlily.art",
         "label": "Metal 1st player coin",
-        "tier": "Deluxe & All-In"
+        "tier": "Deluxe & All-In",
+        "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch/1st-player-coin"
       },
       {
         "image": "images/merch/enamel-pin.png",
         "alt": "TTGX enamel pin featuring hand-drawn dragon mascot artwork by cloverlily.art",
         "label": "Enamel pin",
-        "tier": "Deluxe & All-In"
+        "tier": "Deluxe & All-In",
+        "url": "https://tabletop.events/conventions/twin-cities-tabletop-games-expo/merch/collectible-pin"
       }
     ],
     "ctaText": "Buy 3-Day Deluxe",

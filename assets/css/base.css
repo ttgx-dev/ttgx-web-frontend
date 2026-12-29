@@ -73,7 +73,7 @@ body {
 }
 
 .ttgx-page-sheet {
-    background-color: var(--ttgx-bg-surface);
+    background-color: var(--ttgx-bg-sheet);
     box-shadow: var(--ttgx-shadow-sheet);
     max-width: var(--ttgx-container-max);
 }
@@ -198,6 +198,12 @@ body {
 @media (max-width: 520px) {
     html.ttgx-consent-open {
         scroll-padding-bottom: 18rem;
+    }
+}
+
+@media (prefers-contrast: more) {
+    .ttgx-page-sheet {
+        background-color: var(--ttgx-bg-surface);
     }
 }
 
