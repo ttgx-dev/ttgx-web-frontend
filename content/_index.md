@@ -11,7 +11,7 @@ faqs:
   - q: How much do badges cost, and what is included?
     a: Displayed single-badge prices include mandatory Tabletop.Events convenience fees (MN sales tax added at checkout). 1-Day badges are $22.38 for Friday or Sunday and $33.07 for Saturday. 3-Day Base is $54.46 and includes a collectible meeple set. 3-Day Deluxe is $97.23 Early Bird ($107.92 regular) with 4 additional merch items. 3-Day All-In is $150.69 Early Bird ($161.39 regular) with early event signup and priority pickup. Every badge includes the exhibit hall, the 1,000+ game library, and scheduled board game events.
   - q: Are badges refundable or transferable if my plans change?
-    a: Yes. Badges are refundable (minus a 6% processing fee) or transferable to another attendee through April 15, 2027 at 11:59 PM CT, the day before the expo begins. We also offer an Illness Exception if you fall sick before badge pickup.
+    a: Yes. Badges and pre-ordered merch are refundable with no refund fee (initial Tabletop.Events fees are non-refundable), and badges are transferable to another attendee through April 15, 2027 at 11:59 PM CT, the day before the expo begins. We also offer an Illness Exception if you fall sick before badge pickup.
   - q: Is parking free and is TTGX beginner- or family-friendly?
     a: Yes. Free uncovered parking is available around the Heritage Center, kids age 6 and under attend free with a registered adult, and scheduled Learn-to-Play events teach rules from scratch.
 ---

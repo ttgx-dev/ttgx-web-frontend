@@ -14,7 +14,7 @@ faqs:
   - q: Can I attend TTGX board game events as a solo player or beginner?
     a: Yes! Learn-to-Play sessions teach rules from scratch, and open-play tables plus our Discord LFG channels make it easy for solo attendees and first-time visitors to join a game.
   - q: How do Event Hosts earn a badge refund?
-    a: Event Hosts who run at least 32 eligible player-hours (max seats × hours) earn a post-convention refund up to a 3-Day Base badge ($50 plus applicable taxes and fees, with the 6% processing fee waived), automatically verified and issued within 30 days after the expo.
+    a: Event Hosts who run at least 32 eligible player-hours (max seats × hours) earn a post-convention refund up to a 3-Day Base badge ($50 plus applicable taxes and fees), automatically verified and issued within 30 days after the expo.
 ---
 
 Alongside our 13,000 sq ft [exhibit hall](/exhibitors/) and [1,000+ game library](#game-library), Twin Cities Tabletop Games Expo (**TTGX**) hosts three days of **scheduled board game events** in Brooklyn Center, MN (**April 16-18, 2027**). Events are hosted by attendees, exhibitors, official sponsors like [Leder Games](/exhibitors/details/leder-games/), and local tabletop groups, and are included with admission by default.
@@ -64,7 +64,7 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG for TTGX (subject to approval). No badge is required to submit, though you will need to purchase a badge before attending (and before Feb 26 if you also want to sign up for other events).
 
 {{< callout type="info" >}}
-  **Earn a Badge Refund at 32 Player-Hours:** Event Hosts who complete at least **32 eligible player-hours** (max listed player seats × scheduled hours, excluding the host) earn a refund up to a **3-Day Base badge ($50.00) plus applicable taxes and fees**, with the 6% processing fee waived. Qualifying refunds are automatically verified and issued within 30 days after the convention.
+  **Earn a Badge Refund at 32 Player-Hours:** Event Hosts who complete at least **32 eligible player-hours** (max listed player seats × scheduled hours, excluding the host) earn a refund up to a **3-Day Base badge ($50.00) plus applicable taxes and fees**. Qualifying refunds are automatically verified and issued within 30 days after the convention.
 {{< /callout >}}
 
 | Topic | TTGX 2027 Rule |

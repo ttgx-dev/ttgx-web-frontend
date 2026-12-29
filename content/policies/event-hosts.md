@@ -3,8 +3,8 @@ title: Event Host Policies
 seoTitle: Event Host (GM) Policy & Badge Refund Rules - TTGX 2027
 description: "TTGX 2027 Event Host (GM) policies: 32 player-hour badge refunds, submission deadlines, paid materials events, and table guidelines."
 summary: Rules for submitting and running events, early vs. late submission deadlines, and earning a 32-player-hour badge refund.
-policyVersion: "1.2"
-effectiveDate: "December 24, 2026"
+policyVersion: "1.3"
+effectiveDate: "December 29, 2026"
 aliases:
   - /policies/event-host/
 weight: 40
@@ -87,7 +87,7 @@ TTGX offers badge refunds to Event Hosts who run at least **32 eligible player-h
 - **Threshold (All-or-Nothing for Year 1):** One (1) badge refund is earned at **32 eligible player-hours** (all-or-nothing at 32 player-hours for 2027, with no partial prorated refunds below 32 player-hours).
 - **Individual Cap:** Individual Event Hosts may earn up to **one (1) badge refund** per TTGX show year.
 - **Organizations & Groups:** Publishers, exhibitors, and Event Host groups may earn multiple badge refunds by pooling player-hours across submitted events (1 refund per 32 eligible player-hours). Organizations must designate the individuals receiving earned refunds; player-hours may not be double-counted.
-- **Refund Amount & 6% Fee Waived:** Each reward refunds the admission price paid for one (1) badge, **up to the cost of a 3-Day Base badge ($50.00) plus applicable taxes and Tabletop.Events fees**, with the standard 6% refund processing fee **waived**. Additional costs for upgraded badges (3-Day Deluxe or 3-Day All-In) or add-ons are not included.
+- **Refund Amount:** Each reward refunds the admission price paid for one (1) badge, **up to the cost of a 3-Day Base badge ($50.00) plus applicable taxes and Tabletop.Events fees**. Additional costs for upgraded badges (3-Day Deluxe or 3-Day All-In) or add-ons are not included.
 - **Automatic Verification & 30-Day Refund Window:** Following the convention, TTGX automatically verifies completed player-hours and issues qualifying refunds within **30 days after the convention** to the original payment method whenever possible. TTGX may reach out if additional information is needed to allocate organizational rewards.
 - **Reward Limitations:** Each individual may receive no more than one (1) badge refund per TTGX show year regardless of whether earned individually or through an organization. Rewards cannot be exchanged for cash separate from an eligible badge purchase, transferred after issuance, or carried over to future TTGX events.
 
@@ -110,3 +110,4 @@ Violations of this policy may result in warnings, removal of an event from the s
 | 1.0 | 7/13/2026 | Initial version |
 | 1.1 | 11/9/2026 | Clarified badge requirements in sections 3, 5, and 8, along with badge refund process in section 8 and player hour calculations in section 9. |
 | 1.2 | 12/2026 | Migrated to ttgexpo.com; clarified 32-player-hour refund details, early vs. late submission timelines, paid-materials event handling, and age/content ratings. |
+| 1.3 | 12/29/2026 | Removed obsolete reference to a 6% refund processing fee in Section 8. |
