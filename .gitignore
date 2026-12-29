@@ -3,6 +3,13 @@ public/
 resources/
 .hugo_build.lock
 
+# Cloudflare / Node tooling
+node_modules/
+.cloudflare/
+.wrangler/
+.dev.vars*
+.env*
+
 # Local notes & planning
 audits/
 
