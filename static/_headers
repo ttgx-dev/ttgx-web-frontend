@@ -1,7 +1,10 @@
-# Cloudflare Pages HTTP headers (ignored by GitHub Pages).
+# Cloudflare Workers Static Assets & Pages HTTP headers (ignored by GitHub Pages).
 #
-# Keep staging/preview *.pages.dev URLs out of search indexes without affecting
-# custom domains like ttgexpo.com if production moves to Cloudflare Pages later.
+# Keep staging/preview *.workers.dev and *.pages.dev URLs out of search indexes
+# without affecting custom domains like ttgexpo.com.
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
+
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
 

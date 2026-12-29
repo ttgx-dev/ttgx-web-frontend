@@ -1,0 +1,13 @@
+{
+  "name": "ttgx-web-frontend",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Workers Static Assets deployment tooling for ttgexpo.com",
+  "scripts": {
+    "cf:deploy": "cf deploy ./public",
+    "cf:dry-run": "cf deploy ./public --dry-run"
+  },
+  "devDependencies": {
+    "cf": "^1.4.0"
+  }
+}
