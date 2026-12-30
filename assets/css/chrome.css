@@ -84,6 +84,7 @@
 }
 
 .hextra-nav-menu-items {
+    max-height: min(24rem, 70vh);
     min-width: 11.5rem;
 }
 

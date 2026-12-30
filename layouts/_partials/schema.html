@@ -117,7 +117,7 @@
   {{- $graph = $graph | append $website $event $organizer -}}
 {{- end -}}
 
-{{- if or (eq .RelPermalink "/events/") (eq .RelPermalink "/attendees/") -}}
+{{- if or (eq .RelPermalink "/events/") (eq .RelPermalink "/attendees/") (eq .RelPermalink "/host-an-event/") -}}
   {{- $pageDesc := partial "utils/page-description.html" . -}}
   {{- $webPage := dict
     "@type" "WebPage"

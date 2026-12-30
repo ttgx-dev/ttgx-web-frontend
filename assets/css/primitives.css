@@ -185,6 +185,13 @@ a.hextra-card .hextra-card-icon {
     border-bottom: 0;
 }
 
+@media (min-width: 768px) {
+    .ttgx-table th:first-child:nth-last-child(2),
+    .ttgx-table td:first-child:nth-last-child(2) {
+        min-width: 18.5rem;
+    }
+}
+
 /* Branded callouts, guarantees & early-bird notices */
 .ttgx-callout {
     background: var(--ttgx-bg-tint);

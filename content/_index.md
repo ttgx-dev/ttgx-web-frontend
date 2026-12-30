@@ -31,7 +31,7 @@ faqs:
 {{< cards cols="3" >}}
   {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
   {{< card title="Game Library" subtitle="Play over 1,000 board and card games all weekend, included with admission." icon="collection" link="/events/#game-library" >}}
-  {{< card title="Scheduled Events" subtitle="Learn-to-Plays, tournaments, RPGs, and meetups." icon="calendar" link="/events/" >}}
+  {{< card title="Scheduled Events" subtitle="See event highlights, Learn-to-Plays, tournaments, and TTRPGs." icon="calendar" link="/events/" >}}
 {{< /cards >}}
 
 **Celebrate the Midwest's tabletop scene at the Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 1,000+ game library, a 13,000-square-foot exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
