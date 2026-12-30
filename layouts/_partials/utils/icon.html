@@ -1,6 +1,12 @@
 {{/* Render raw svg icon from site data with decorative accessibility defaults */}}
 {{- $siteData := partial "utils/hugo-compat/site-data.html" . -}}
-{{- $icon := index $siteData.icons .name -}}
+{{- $icon := "" -}}
+{{- with $siteData.custom_icons -}}
+  {{- $icon = index . $.name -}}
+{{- end -}}
+{{- if not $icon -}}
+  {{- $icon = index $siteData.icons .name -}}
+{{- end -}}
 
 {{- if not $icon -}}
   {{ errorf "icon %q not found" .name }}

@@ -300,6 +300,27 @@ def validate_assets() -> None:
             warn(f"Asset exceeds 500 KB target budget ({size // 1024} KB): {rel}")
 
 
+def validate_tentative_events() -> None:
+    events_path = DATA_DIR / "tentative_events.yaml"
+    if not events_path.is_file():
+        return
+
+    text = events_path.read_text(encoding="utf-8")
+    names = [
+        unquote_yaml(m.group(1))
+        for m in re.finditer(r"(?m)^\s*-\s+name:\s*(.*)$", text)
+    ]
+    if re.search(r"(?m)^events:\s*$", text) and not names:
+        err("data/tentative_events.yaml defines 'events:' but contains no '- name:' entries")
+    for idx, name in enumerate(names):
+        if not name.strip():
+            err(f"data/tentative_events.yaml events[{idx}]: name is empty")
+
+    for idx, line in enumerate(text.splitlines(), start=1):
+        if "http://" in line and not line.strip().startswith("#"):
+            err(f"data/tentative_events.yaml:{idx}: cleartext http:// URL found")
+
+
 def validate_stale_counts(exhibitor_count: int) -> None:
     if exhibitor_count <= 0:
         return
@@ -320,6 +341,7 @@ def validate_stale_counts(exhibitor_count: int) -> None:
 def main() -> int:
     validate_event_yaml()
     validate_badges()
+    validate_tentative_events()
     exhibitor_count, sponsor_only_count = validate_exhibitors()
     validate_assets()
     validate_stale_counts(exhibitor_count)
