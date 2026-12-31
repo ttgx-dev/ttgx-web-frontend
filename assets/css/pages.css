@@ -426,13 +426,16 @@
     width: 100%;
 }
 
+/* Keep width: auto; height: auto; so the img box shrink-wraps the logo and
+   border-radius clips the actual artwork corners. Do not change to 100%
+   (letterboxes square logos and removes rounding; parent stage fixes aspect-ratio for zero CLS). */
 .ttgx-logo-strip__stage img {
     border-radius: var(--ttgx-radius-sm);
-    height: 100%;
+    height: auto;
     max-height: 100%;
     max-width: 100%;
     object-fit: contain;
-    width: 100%;
+    width: auto;
 }
 
 .ttgx-logo-strip__name {
