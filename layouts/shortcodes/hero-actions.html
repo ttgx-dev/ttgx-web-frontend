@@ -2,7 +2,12 @@
 {{- $primaryLink := .Get "primaryLink" | default "/#badges" -}}
 {{- $secondaryText := .Get "secondaryText" | default "Explore Events" -}}
 {{- $secondaryLink := .Get "secondaryLink" | default "/events/" -}}
+{{- $tertiaryText := .Get "tertiaryText" | default "" -}}
+{{- $tertiaryLink := .Get "tertiaryLink" | default "" -}}
 <div class="ttgx-hero-actions not-prose">
   <a class="ttgx-button-primary ttgx-button-lg" href="{{ $primaryLink }}">{{ $primaryText }}</a>
   <a class="ttgx-button-secondary ttgx-button-lg" href="{{ $secondaryLink }}">{{ $secondaryText }}</a>
+  {{- if and $tertiaryText $tertiaryLink }}
+  <a class="ttgx-button-secondary ttgx-button-lg" href="{{ $tertiaryLink }}">{{ $tertiaryText }}</a>
+  {{- end }}
 </div>

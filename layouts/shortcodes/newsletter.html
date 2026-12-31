@@ -7,7 +7,12 @@
 {{- if and .IsNamedParams (isset .Params "id") -}}
   {{- $sectionId = .Get "id" -}}
 {{- end -}}
+{{- $aliasId := .Get "aliasId" | default "" -}}
+{{- $showActions := eq (.Get "showActions") "true" -}}
 <section class="ttgx-newsletter"{{ with $sectionId }} id="{{ . }}"{{ end }} aria-labelledby="{{ $id }}">
+  {{- if and $aliasId (ne $aliasId $sectionId) }}
+  <div id="{{ $aliasId }}" class="ttgx-newsletter__inner">
+  {{- end }}
   <h2 class="ttgx-box-title" id="{{ $id }}">{{ $heading }}</h2>
   <p class="ttgx-newsletter__body">{{ $body }}</p>
   <form
@@ -47,4 +52,20 @@
     <p class="ttgx-newsletter__noscript">With JavaScript off, submitting opens the signup status page in a new tab.</p>
   </noscript>
   <p class="ttgx-newsletter__privacy">Sent by Trove Expo Group, LLC (TTGX). For visitors 13+. Unsubscribe anytime. Read our <a href="/policies/privacy/">Privacy Policy</a>.</p>
+  {{- if $showActions }}
+  <div class="ttgx-newsletter__actions" aria-label="More ways to stay connected">
+    <a class="ttgx-button-secondary ttgx-newsletter__action-btn" href="/calendar/ttgx-2027.ics" download>
+      {{- partial "utils/icon.html" (dict "name" "calendar" "attributes" `height=18 width=18 aria-hidden="true" focusable="false"`) -}}
+      <span>Save Apr 16-18 to Calendar</span>
+    </a>
+    <a class="ttgx-button-secondary ttgx-newsletter__action-btn" href="{{ $event.links.discord }}" target="_blank" rel="noopener">
+      {{- partial "utils/icon.html" (dict "name" "discord" "attributes" `height=18 width=18 aria-hidden="true" focusable="false"`) -}}
+      <span>Join Our Discord</span>
+      <span class="hx:sr-only"> (opens in a new tab)</span>
+    </a>
+  </div>
+  {{- end }}
+  {{- if and $aliasId (ne $aliasId $sectionId) }}
+  </div>
+  {{- end }}
 </section>

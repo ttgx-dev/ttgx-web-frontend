@@ -694,6 +694,25 @@
     text-underline-offset: 0.15em;
 }
 
+.ttgx-newsletter__actions {
+    border-top: 1px solid var(--ttgx-border-subtle);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin: 1.25rem auto 0;
+    max-width: 34rem;
+    padding-top: 1.25rem;
+}
+
+.ttgx-newsletter__action-btn {
+    align-items: center;
+    display: inline-flex;
+    gap: 0.45rem;
+    justify-content: center;
+    min-height: 2.85rem;
+}
+
 /* FAQ accordion */
 .ttgx-faq {
     display: grid;
@@ -834,12 +853,29 @@
     .ttgx-newsletter__submit {
         width: 100%;
     }
+
+    .ttgx-newsletter__actions {
+        flex-direction: column;
+    }
+
+    .ttgx-newsletter__action-btn {
+        width: 100%;
+    }
 }
 
 @media (max-width: 480px) {
+    .ttgx-hero-actions {
+        gap: 0.6rem;
+    }
+
     .ttgx-hero-actions .ttgx-button-primary,
     .ttgx-hero-actions .ttgx-button-secondary {
         text-align: center;
         width: 100%;
+    }
+
+    .ttgx-hero-actions .ttgx-button-lg {
+        font-size: 0.98rem;
+        padding: 0.72rem 1.25rem;
     }
 }
