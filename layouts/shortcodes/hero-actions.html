@@ -2,17 +2,7 @@
 {{- $primaryLink := .Get "primaryLink" | default "/#badges" -}}
 {{- $secondaryText := .Get "secondaryText" | default "Explore Events" -}}
 {{- $secondaryLink := .Get "secondaryLink" | default "/events/" -}}
-{{- $showQuickLinks := eq (.Get "showQuickLinks") "true" -}}
 <div class="ttgx-hero-actions not-prose">
   <a class="ttgx-button-primary ttgx-button-lg" href="{{ $primaryLink }}">{{ $primaryText }}</a>
   <a class="ttgx-button-secondary ttgx-button-lg" href="{{ $secondaryLink }}">{{ $secondaryText }}</a>
 </div>
-{{- if $showQuickLinks }}
-<div class="ttgx-hero-subactions not-prose" aria-label="Quick ways to follow TTGX">
-  <a class="ttgx-hero-subactions__link" href="/#newsletter">Get email updates</a>
-  <span class="ttgx-hero-subactions__sep" aria-hidden="true">&middot;</span>
-  <a class="ttgx-hero-subactions__link" href="/calendar/ttgx-2027.ics" download>Save Apr 16-18 to calendar</a>
-  <span class="ttgx-hero-subactions__sep" aria-hidden="true">&middot;</span>
-  <a class="ttgx-hero-subactions__link" href="{{ site.Data.event.links.discord }}" target="_blank" rel="noopener">Join Discord<span class="hx:sr-only"> (opens in a new tab)</span></a>
-</div>
-{{- end -}}

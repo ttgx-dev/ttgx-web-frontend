@@ -28,8 +28,7 @@ Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [He
 {{< /cards >}}
 
 {{< quick-jump >}}
-Hours | #hours
-Travel & $145 Hotel | #travel-and-hotel
+Travel & Hotel | #travel-and-hotel
 Food & Dining | #dining
 Accessibility & Families | #accessibility-and-family-information
 Badges & Policies | #badge-options-and-policies

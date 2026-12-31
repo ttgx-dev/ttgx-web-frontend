@@ -26,7 +26,7 @@
 </aside>
 {{- end }}
 
-<p class="ttgx-checkout-prep">Checkout takes about 2 minutes on Tabletop.Events (your free account also handles event signup). Not ready to buy yet? <a href="/#newsletter">Get email updates</a> or <a href="/calendar/ttgx-2027.ics" download>save April 16-18 to your calendar</a>.</p>
+<p class="ttgx-checkout-prep">Checkout runs on Tabletop.Events (your free account also handles event signup).</p>
 
 <div class="ttgx-pricing-grid">
   {{- range $id := $tierIds -}}
@@ -149,14 +149,17 @@
     </figure>
     {{- end }}
   </div>
-  <p class="ttgx-merch-strip__note">* Tentative designs shown. Art by Minnesota artist <a href="https://www.instagram.com/cloverlily.art/" target="_blank" rel="noopener">@cloverlily.art<span class="hx:sr-only"> (opens in a new tab)</span></a>. On-site pickup only at Registration through Sunday at 4:00 PM CT (no shipping).</p>
+  <p class="ttgx-merch-strip__note">* Tentative art by MN artist <a href="https://www.instagram.com/cloverlily.art/" target="_blank" rel="noopener">@cloverlily.art<span class="hx:sr-only"> (opens in a new tab)</span></a>. Pick up on-site at Registration through Sun 4 PM CT (no shipping).</p>
 </section>
 {{- end }}
 
 <div class="ttgx-guarantee">
-  <strong>Refunds, illness exception &amp; transfers:</strong> Badges and pre-ordered merch are refundable with no TTGX refund fee ({{ $event.refund.nonRefundableNote }}), and transferable at no fee through <strong>{{ $event.refund.deadline }} at {{ $event.refund.deadlineTime }}</strong>. Feeling sick? Our Illness Exception lets you request a refund or future credit before badge pickup.{{ if $showPoliciesLink }} <a href="/policies/refund/">Refund Policy</a> · <a href="/accessibility/">Accessibility &amp; free PCA badges</a>.{{ end }}
+  <strong>Refunds &amp; transfers:</strong> Refundable with no TTGX refund fee ({{ $event.refund.nonRefundableNote }}) and transferable free through <strong>{{ $event.refund.deadline }} ({{ $event.refund.deadlineTime }})</strong>, plus an Illness Exception.{{ if $showPoliciesLink }} <a href="/policies/refund/">Refund Policy</a> &middot; <a href="/accessibility/">Free PCA badges</a>.{{ end }}
 </div>
 
-<p class="ttgx-checkout-note" id="ttgx-pricing-disclaimer"><strong>All-in badge pricing:</strong> Single-badge totals include mandatory Tabletop.Events convenience fees. Minnesota sales tax is added at checkout via Tabletop.Events, where your free account also handles event signup.</p>
+<p class="ttgx-checkout-note" id="ttgx-pricing-disclaimer">Prices include mandatory Tabletop.Events fees; MN sales tax is added at checkout.</p>
 
-<p class="ttgx-checkout-note"><strong>Giveaway Short Rules:</strong> No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). See <a href="/policies/sweepstakes/">Official Rules</a> and <a href="/news/2026/09/monthly-giveaway/">free entry details</a>.</p>
+<details class="ttgx-legal-details">
+  <summary class="ttgx-legal-details__summary">Giveaway rules: No purchase necessary (18+ US/DC; void in CA/RI)</summary>
+  <p class="ttgx-legal-details__body">No purchase necessary to enter or win. A purchase will not increase your chances of winning. Open to eligible U.S. and D.C. residents 18+ (void in CA, RI, and where prohibited). See <a href="/policies/sweepstakes/">Official Rules</a> and <a href="/news/2026/09/monthly-giveaway/">free entry details</a>.</p>
+</details>
