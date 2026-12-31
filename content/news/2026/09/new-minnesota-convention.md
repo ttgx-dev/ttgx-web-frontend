@@ -55,6 +55,6 @@ Minnesota is a hotspot for board game design, and TTGX aims to put a spotlight o
 
 ## Closing Remarks
 
-We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/TGdS4Sff) what you thought of the post and what you'd like to see next!
+We hope you've enjoyed learning a little about why we are so excited to bring TTGX to Minnesota. Let us know on our [Discord](https://discord.gg/CGdbk6S8j4) what you thought of the post and what you'd like to see next!
 
 {{< badge-cta heading="Join Us at TTGX" secondaryText="View All Exhibitors" secondaryLink="/exhibitors/" >}}

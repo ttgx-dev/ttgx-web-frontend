@@ -14,7 +14,7 @@ First tabletop convention, or thinking about coming solo? Plenty of Twin Cities 
   {{< card title="Learn-to-Play Events" subtitle="Hosts and publishers teach rules from scratch. Sign up Feb 26 at 7 PM CT (Feb 19 for All-In)." link="/events/" >}}
   {{< card title="Exhibit Hall Demos" subtitle="Walk up to any of our {exhibitor_count} Midwest & national publisher booths and ask for a quick hands-on demo." link="/exhibitors/" >}}
   {{< card title="1,000+ Game Library" subtitle="Grab a game and find an open table." link="/events/#game-library" >}}
-  {{< card title="Discord Community LFG" subtitle="Say hi, put together pickup games, and meet local gamers ahead of April." link="https://discord.gg/TGdS4Sff" >}}
+  {{< card title="Discord Community LFG" subtitle="Say hi, put together pickup games, and meet local gamers ahead of April." link="https://discord.gg/CGdbk6S8j4" >}}
 {{< /cards >}}
 
 ## Beat the Friday Rush & What to Pack
