@@ -20,7 +20,7 @@ TTGX runs on people from the Twin Cities gaming community who want to be part of
 
 Volunteers buy their badge upfront and receive a post-event refund after completing their shifts:
 
-- **4 volunteered hours:** 1-Day badge refund (up to the \$30 base price)
-- **8 volunteered hours:** 3-Day Base badge refund (up to the \$50 base price)
+- **4 volunteered hours:** 1-Day badge refund (up to \$30.00 plus applicable taxes and Tabletop.Events fees)
+- **8 volunteered hours:** 3-Day Base badge refund (up to \$50.00 plus applicable taxes and Tabletop.Events fees)
 
 {{< badge-cta heading="Attending Without Volunteering?" secondaryText="Explore Events" secondaryLink="/events/" >}}
