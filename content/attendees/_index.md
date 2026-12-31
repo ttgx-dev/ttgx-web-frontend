@@ -6,22 +6,20 @@ toc: false
 type: blog
 faqs:
   - q: Where is Twin Cities Tabletop Games Expo located and is parking free?
-    a: TTGX is held at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), near I-94 and I-694 just north of downtown Minneapolis (about 25 minutes from MSP Airport). Uncovered parking lots around the venue are completely free.
+    a: TTGX is at the Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430), near I-94 and I-694 just north of downtown Minneapolis (~25 minutes from MSP Airport). Uncovered parking around the venue is free.
   - q: What are the Registration, convention, and exhibit hall hours?
-    a: Friday badge pickup opens early at 10:00 AM CT. Open gaming and convention areas run Friday 12:00 PM - midnight, Saturday 8:00 AM - midnight, and Sunday 8:00 AM - 4:00 PM. The exhibit hall is open Friday 12:00 PM - 6:00 PM, Saturday 10:00 AM - 6:00 PM, and Sunday 10:00 AM - 4:00 PM.
+    a: Friday badge pickup opens early at 10:00 AM CT. Open gaming and convention areas run Friday 12:00 PM-midnight, Saturday 8:00 AM-midnight, and Sunday 8:00 AM-4:00 PM. The exhibit hall is open Friday 12:00 PM-6:00 PM, Saturday 10:00 AM-6:00 PM, and Sunday 10:00 AM-4:00 PM.
   - q: Can I buy a badge at the door?
-    a: Yes, walk-up badges will be available at Registration for both cash and credit/debit cards, subject to capacity and any tier limits.
+    a: Yes. Walk-up badges are available at Registration (cash or credit/debit card), subject to capacity and tier limits.
   - q: Can kids and families attend TTGX?
-    a: Yes. TTGX is an all-ages event. Children age 6 and under attend free with a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
+    a: Yes. TTGX is all-ages. Kids age 6 and under attend free with a registered adult, and attendees under 18 must be accompanied by a parent or legal guardian.
   - q: What is the badge refund and transfer policy?
-    a: Badges and pre-ordered merch are refundable with no refund fee (initial Tabletop.Events fees are non-refundable), and badges are transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick prior to badge pickup.
+    a: Badges and pre-ordered merch are refundable with no TTGX refund fee (initial Tabletop.Events fees are non-refundable), and badges are transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick before badge pickup.
   - q: Is there a hotel connected to the venue and does it charge a resort fee?
-    a: Yes. The Embassy Suites by Hilton Minneapolis North is connected to the Heritage Center with a TTGX room block at $145/night (taxes included), zero resort or facility fees, free parking, and complimentary made-to-order breakfast. Book before March 17, 2027 at 12:00 PM CT using code CES90K.
+    a: Yes. The connected Embassy Suites by Hilton Minneapolis North offers a TTGX room block at $145/night (taxes included), $0 resort fee, free parking, and free made-to-order breakfast. Book by March 17, 2027 at 12:00 PM CT using code CES90K.
 ---
 
-Twin Cities Tabletop Games Expo (**TTGX**) takes place **April 16-18, 2027**, at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/), 6155 Earle Brown Dr, Brooklyn Center, MN 55430, just north of downtown Minneapolis.
-
-Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library) (included with admission), and join [scheduled board game events](/events/) including Learn-to-Play sessions, tournaments, TTRPGs, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
+Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/) (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library), and join [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs) plus [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
 {{< cards cols="3" >}}
   {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 1,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
@@ -33,23 +31,23 @@ Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exh
 
 | Area | Friday, Apr 16 | Saturday, Apr 17 | Sunday, Apr 18 |
 | :--- | :--- | :--- | :--- |
-| **Registration & Badge Pickup (Will Call)** | **10:00 AM** - 12:00 AM | 8:00 AM - 12:00 AM | 8:00 AM - 4:00 PM |
-| **Open Gaming & 1,000+ Game Library** | 12:00 PM - 12:00 AM | 8:00 AM - 12:00 AM | 8:00 AM - 4:00 PM |
-| **Exhibit Hall** | 12:00 PM - 6:00 PM | 10:00 AM - 6:00 PM | 10:00 AM - 4:00 PM |
+| **Registration & Badge Pickup (Will Call)** | **10:00 AM**-12:00 AM | 8:00 AM-12:00 AM | 8:00 AM-4:00 PM |
+| **Open Gaming & 1,000+ Game Library** | 12:00 PM-12:00 AM | 8:00 AM-12:00 AM | 8:00 AM-4:00 PM |
+| **Exhibit Hall** | 12:00 PM-6:00 PM | 10:00 AM-6:00 PM | 10:00 AM-4:00 PM |
 
-Register early Friday to pick up your badge and merch before the convention opens. Walk-up badges are available on-site and accept **both cash and credit/debit cards**, subject to capacity.
+Arrive early Friday to grab your badge and merch before doors open. Walk-up badges are available on-site (cash or credit/debit card), subject to capacity.
 
 ## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
 
 {{< badge-pricing showPoliciesLink="false" >}}
 
-Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and allow unlimited re-entry; lost badges can be replaced once for \$25 or 50% of original price, whichever is lower. See our full [Refund & Transfer Policy](/policies/refund/).
+Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and include unlimited re-entry. Lost badges can be replaced once for \$25 or 50% of the original price, whichever is lower. See our full [Refund & Transfer Policy](/policies/refund/).
 
 ## Getting There, Parking & Connected Hotel
 
-The Heritage Center sits right off I-94/I-694, roughly **25 minutes from MSP Airport**, with **free uncovered parking** in the lots around the main entrance. Metro Transit stops at Brooklyn Center Transit Center Gate I a few blocks away (~12-minute walk from nearby stops), and **Metro Mobility drops off directly at the main front entrance**.
+The Heritage Center sits right off I-94/I-694, ~**25 minutes from MSP Airport**, with **free uncovered parking** around the main entrance. Metro Transit stops at Brooklyn Center Transit Center Gate I (~12-minute walk), and **Metro Mobility drops off directly at the main entrance**.
 
-The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night (taxes included)** with **\$0 resort/facility fee**, **free parking**, and **free cooked-to-order breakfast**. Book using group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation; Thursday/Sunday shoulder nights available at standard hotel rates). For specific ADA room features (such as roll-in showers), call the hotel front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is also directly across the street.
+The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night (taxes included)**, **\$0 resort fee**, **free parking**, and **free made-to-order breakfast**. Book with group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation, Thursday/Sunday shoulder nights at standard rates). For specific ADA room features (such as roll-in showers), call the front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is directly across the street.
 
 {{< cards cols="2" >}}
   {{< card title="Book Embassy Suites ($145/night)" subtitle="Group code CES90K · Book by March 17, 2027 at noon CT · Zero resort fee." icon="office-building" link="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" >}}
@@ -60,13 +58,13 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ## Venue Logistics: Wi-Fi, Bags & Strollers
 
-**Free attendee Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags and rolling carts are welcome as long as they do not block aisles. **Standard strollers are allowed** at the convention. For **Lost & Found**, check in at Registration during convention hours.
+**Free Wi-Fi** is available throughout the Heritage Center. There is **no coat check** on-site. Large game bags, rolling carts, and **standard strollers** are welcome if aisles stay clear. Check **Lost & Found** at Registration during convention hours.
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 
-Heritage Center concessions are planned for **3-hour lunch and 3-hour dinner blocks** each day (exact hours TBA), and **food trucks are planned in the parking lot to supplement breakfast, lunch, dinner, and evening dining** (lineup TBA - targeting **2 savory trucks and 1 sweets/drinks truck**). Embassy Suites guests also get free made-to-order breakfast, and coffee and bagel shops are 3-5 minutes away. Re-entry with your badge is always allowed.
+Heritage Center concessions plan **3-hour lunch and dinner blocks** daily (hours TBA), and **parking-lot food trucks** will supplement breakfast, lunch, dinner, and evening dining (lineup TBA, targeting **2 savory and 1 sweets/drinks truck**). Embassy Suites includes free made-to-order breakfast, coffee and bagels are 3-5 minutes away, and your badge gives you unlimited re-entry.
 
-Refillable water bottles are welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
+Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) if you need help coordinating with venue staff.
 
 ### Nearby Restaurants, Coffee & Groceries
 
@@ -91,15 +89,15 @@ Refillable water bottles are welcome. While general outside food is restricted b
 
 ## Accessibility, Families & Service Animals {#accessibility-and-family-information}
 
-TTGX provides free Companion/PCA badges, a free seated ADA badge pickup lane, 60"+ aisles, Metro Mobility front-door drop-off, a lactation room, and changing tables (see our full [Accessibility & Inclusion Guide](/accessibility/)). ADA-recognized service animals are welcome, with an outdoor relief area on-site.
+TTGX provides free Companion/PCA badges, a free seated ADA check-in lane, 60"+ aisles, Metro Mobility front-door drop-off, a lactation room, and changing tables (see our [Accessibility & Inclusion Guide](/accessibility/)). ADA-recognized service animals are welcome, with an outdoor relief area on-site.
 
-Children age 6 and under attend free with a registered adult; attendees under 18 must be accompanied by a parent or legal guardian at all times.
+Kids age 6 and under attend free with a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
 
 ## Photography, Policies & Code of Conduct
 
-Photography, video, and audio recording take place during the convention. If you ask another attendee not to photograph you, they must comply; to request removal of a published TTGX photo, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with a link to the image.
+Photography, video, and audio recording take place at TTGX. If you ask another attendee not to photograph you, they must stop. To remove a published TTGX photo, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with the image link.
 
-TTGX is an all-ages event. Weapons (including replicas/weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Please review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), and [Refund & Transfer Policy](/policies/refund/) (or browse [all policies](/policies/)) before attending.
+TTGX is all-ages: weapons (including replicas and weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), [Refund & Transfer Policy](/policies/refund/), or [all policies](/policies/).
 
 ## Frequently Asked Questions
 

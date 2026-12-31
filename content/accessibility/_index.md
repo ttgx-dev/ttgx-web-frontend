@@ -19,7 +19,7 @@ Everyone is welcome at Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2
 | **Strollers** | **Standard strollers are allowed** at the convention |
 | **Connected Hotel ADA Rooms** | Embassy Suites (group code **CES90K**) offers ADA rooms. Call the front desk at **(763) 560-2700** after booking for specific features |
 | **Lactation & Changing Tables** | Both a private lactation/nursing room and baby changing tables are available on-site |
-| **Quiet / Sensory Space** | No dedicated quiet room for Year 1; lobby seating & unlimited re-entry to connected hotel rooms available |
+| **Quiet / Sensory Space** | No dedicated quiet room in Year 1, though lobby seating and unlimited re-entry to connected hotel rooms are available |
 | **Service Animals** | ADA-recognized service animals welcome, with an outdoor relief area on venue grounds |
 
 ## Inclusion
@@ -34,7 +34,7 @@ If you ever feel unsafe or see harassment at the show, talk to any TTGX staff me
 
 ## Request an Accommodation
 
-Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com?subject=Accessibility%20Request) with the subject line **"Accessibility Request"**, or submit the [TTGX Accessibility Request Form](https://docs.google.com/forms/d/120Lg5pmjPMuVhQHU7WgnLhxIlHkimaE3lpEwq8S1GP0/viewform).
+Submit the [TTGX Accessibility Request Form](https://docs.google.com/forms/d/120Lg5pmjPMuVhQHU7WgnLhxIlHkimaE3lpEwq8S1GP0/viewform) or email [contact@ttgexpo.com](mailto:contact@ttgexpo.com?subject=Accessibility%20Request).
 
 Please request ASL interpretation or live captioning by **March 17, 2027**. Late requests are accepted on a best-effort basis. Required ADA or accessibility accommodations do not carry an additional charge.
 
@@ -42,7 +42,7 @@ For on-site assistance, visit Registration. See the [formal Accessibility Policy
 
 ## Medical, Allergy & Infant Food Needs
 
-Refillable water bottles are always welcome. While general outside food is restricted by the venue, **outside food for medical needs (such as diabetes), severe food allergies, and infant/baby formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
+Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) if you need help coordinating with venue staff.
 
 ## Digital Accessibility Statement
 

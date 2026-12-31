@@ -10,9 +10,9 @@ If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS)
 
 ## Media & Content Creator Passes
 
-We offer complimentary **3-Day Base press/creator badges** (up to 2 badges per outlet) for active tabletop/local creators (1,000+ followers/subscribers across YouTube, TikTok, Instagram, Bluesky, podcasts, or blogs) and assigned local press who publish at least **1 pre-convention mention** and **1 post-convention recap**.
+We offer free **3-Day Base press/creator badges** (up to 2 per outlet) for active tabletop or local creators (1,000+ followers/subscribers on YouTube, TikTok, Instagram, Bluesky, podcasts, or blogs) and assigned local press who publish **1 pre-con mention** and **1 post-con recap**.
 
-Apply by **March 15, 2027** by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your outlet/channel link, audience overview, and requested badge count (1 or 2).
+Apply by **March 15, 2027**: email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your channel link, audience summary, and badge count (1 or 2).
 
 ## FLGS, Board Game Clubs & Peer Conventions
 
@@ -25,7 +25,7 @@ Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) to request flyers 
 | Field | Details |
 | :--- | :--- |
 | **Event & Dates** | Twin Cities Tabletop Games Expo (TTGX 2027) · **April 16-18, 2027** |
-| **Venue & Hotel** | Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430) · Free parking · Connected Embassy Suites at \$145/night |
-| **Highlights** | 13,000 sq ft Exhibit Hall with {{< exhibitor-count >}} publishers (*Leder Games*, *Chip Theory Games*, *Office Dog Games*, *Earthborne Games*, *Adam's Apple Games*, *Speedrobo Games*), **1,000+ Game Library**, Learn-to-Plays, tournaments, TTRPGs & \$1,500 in giveaways |
+| **Venue & Hotel** | Heritage Center of Brooklyn Center (6155 Earle Brown Dr, Brooklyn Center, MN 55430) · Free parking · Connected Embassy Suites at \$145/night (taxes included) |
+| **Highlights** | 13,000 sq ft Exhibit Hall with {{< exhibitor-count >}} exhibitors (*Office Dog Games*, *Chip Theory Games*, *Czech Games Edition*, *Earthborne Games*, *Adam's Apple Games*, *Speedrobo Games*), Official Sponsor *Leder Games* running scheduled events, **1,000+ game library**, Learn-to-Plays, tournaments, TTRPGs, and \$1,500 in giveaways |
 | **Admission** | Single-day badges from {{< badge-price "one_day" "amount" >}}; 3-Day Base {{< badge-price "three_day_base" >}} (incl. TTE fee; + MN tax; kids 6 & under free) |
 | **Produced By & Contact** | Trove Expo Group, LLC (Jeremy Geenen, Thomas Hagen & Trevor Kirchner) · [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) |

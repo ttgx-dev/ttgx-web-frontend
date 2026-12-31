@@ -6,4 +6,4 @@ toc: false
 type: blog
 ---
 
-The latest news and blog posts about the Twin Cities Tabletop Games Expo.
+The latest updates, giveaways, and event guides from Twin Cities Tabletop Games Expo.

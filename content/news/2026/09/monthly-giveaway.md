@@ -8,9 +8,7 @@ toc: false
 type: blog
 ---
 
-Every month leading up to Twin Cities Tabletop Games Expo (April 16-18, 2027), we are giving away a board game, plus **27 more games** during our convention-wide drawing, for a combined **\$1,500 in board game prizes**.
-
-Eligible TTGX badgeholders are automatically entered into every remaining monthly drawing after their purchase, as well as the convention-wide drawing.
+Every month leading up to Twin Cities Tabletop Games Expo (April 16-18, 2027), we give away a board game, plus **27 more** at the convention-wide drawing, totaling **\$1,500 in prizes**. Eligible badgeholders are entered automatically into every remaining monthly drawing after purchase and the convention-wide drawing.
 
 ## Monthly Drawings
 
@@ -41,7 +39,7 @@ On **April 16, 2027**, we will draw **27 winners** for board games totaling \$1,
 - *Final Strike* (\$50 x 3), *Tatsumi* (\$45), *Spy Alley* (\$35 x 2), and *The Hobbit: There and Back Again* (\$35 x 2)
 - *Body Be Gone*, *Symptomatic*, *Cyber Pet Quest*, *Lunar Skyline*, *Lemonade Wars*, *Agree to Disagree*, *Axolotl with a Gun*, *Insight: The Elements*, *Moose Master*, and *The Bird*
 
-Here is a look at more exhibitor games in the April 16 prize pool:
+More exhibitor games in the April 16 prize pool:
 
 {{< game-showcase cols="4" label="Featured convention-wide giveaway prizes" >}}
 office-dog-games | River of Gold | 2 copies · $55 MSRP
@@ -58,12 +56,12 @@ athenium-games | Insight: The Elements
 
 | Badge Type | Convention-Wide Entries | Monthly Entries |
 | --- | --- | --- |
-| 1-Day Badge (Fri/Sun $22.38 · Sat $33.07 incl. TTE fee) | 1 entry | 1 per eligible month |
+| 1-Day Badge (Fri/Sun \$22.38 · Sat \$33.07 incl. TTE fee) | 1 entry | 1 per eligible month |
 | 3-Day Base ({{< badge-price "three_day_base" >}} incl. TTE fee) | 4 entries | 1 per eligible month |
 | 3-Day Deluxe ({{< badge-price "three_day_deluxe" >}} incl. TTE fee) | 5 entries | 1 per eligible month |
 | 3-Day All-In ({{< badge-price "three_day_all_in" >}} incl. TTE fee) | 6 entries | 1 per eligible month |
 
-{{< badge-cta heading="Explore TTGX 2027 Badges" body="Planning to attend April 16-18, 2027? Badgeholders are automatically entered into the 27 convention-wide prizes and all remaining monthly drawings, or you can enter for free below with no purchase necessary." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
+{{< badge-cta heading="Explore TTGX 2027 Badges" body="Badgeholders are automatically entered into all 27 convention-wide prizes and remaining monthly drawings, or use the free entry form below (no purchase necessary)." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
 {{< newsletter heading="TTGX Newsletter" body="Want to keep up with TTGX news and convention updates? We send a monthly email covering what's new as April approaches." disclaimer="Signing up for the newsletter does not enter the sweepstakes. Use the free entry form below to enter." >}}
 

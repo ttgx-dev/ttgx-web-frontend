@@ -5,7 +5,7 @@ description: Explore {exhibitor_count} exhibitors, board game publishers, indie 
 toc: false
 ---
 
-Explore our 13,000 sq ft exhibit hall with **{{< exhibitor-count >}} exhibitors**, including board game publishers, designers, artists, and creators from Minnesota and the Midwest. Select an exhibitor to see what they are bringing. All exhibitors in our hall follow our human-made artwork standard, with no generative AI images ([Exhibitor Rules](/policies/exhibitor-rules/)).
+Explore **{{< exhibitor-count >}} publishers, designers, artists, and creators** from Minnesota and the Midwest in our 13,000 sq ft exhibit hall. Select any exhibitor to see their games. All exhibitors follow our human-made artwork standard with no generative AI images ([Exhibitor Rules](/policies/exhibitor-rules/)).
 
 ## Official Sponsors
 
