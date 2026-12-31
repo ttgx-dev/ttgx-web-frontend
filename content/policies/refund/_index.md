@@ -36,7 +36,7 @@ Badge transfers to another attendee are permitted through **April 15, 2027 at 11
 
 ## 4. Badge Upgrades
 
-Badge upgrades (e.g., 3-Day Base → 3-Day Deluxe or 3-Day All-In) are allowed through the end of the event, subject to availability and tier limits (including the 100-badge cap on 3-Day All-In).
+Badge upgrades (for example, upgrading from 3-Day Base to 3-Day Deluxe or 3-Day All-In) are allowed through the end of the event, subject to availability and tier limits (including the 100-badge cap on 3-Day All-In).
 
 ## 5. Paid-Event Tickets & Convention Merchandise
 

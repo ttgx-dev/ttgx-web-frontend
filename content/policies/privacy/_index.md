@@ -3,8 +3,8 @@ title: Privacy Policy
 seoTitle: Privacy Policy - Twin Cities Tabletop Games Expo (TTGX)
 description: "How Trove Expo Group, LLC handles personal data on ttgexpo.com: analytics, cookies, Global Privacy Control, and Minnesota privacy rights."
 summary: Data collection, service providers (Tabletop.Events, Brevo, GTM, Meta, Metricool, Cloud Run), cookies, GPC, and MN privacy rights.
-policyVersion: "2.0"
-effectiveDate: "December 27, 2026"
+policyVersion: "2.1"
+effectiveDate: "December 31, 2026"
 noindex: true
 sitemap:
   disable: true
@@ -35,6 +35,7 @@ We work with the following categories of service providers:
 | :--- | :--- | :--- |
 | **Tabletop.Events** | Badge purchases, event scheduling, exhibitor & event submissions | When you visit or check out on Tabletop.Events |
 | **Brevo** | Newsletter signups and email updates | When you subscribe to our newsletter |
+| **Google Forms** | Accessibility accommodation requests and volunteer interest forms | When you submit a TTGX Google Form |
 | **Country.is** *(regional check)* | One-time IP country lookup to determine whether U.S. opt-out or international opt-in defaults apply | Only on initial visit when no consent choice or cached region exists and GPC is off |
 | **Google Tag Manager & GA4** | Site traffic and conversion analytics | Only when optional tracking is permitted |
 | **Meta Pixel & Conversions API** | Measuring ad campaign effectiveness and badge purchases | Only when optional tracking is permitted |

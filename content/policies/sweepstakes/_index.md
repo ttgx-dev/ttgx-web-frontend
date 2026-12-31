@@ -2,6 +2,8 @@
 title: Sweepstakes Rules
 description: Rules for the 2026-2027 Twin Cities Tabletop Games Expo sweepstakes, including entry methods, eligibility, dates, prizes, and winner notification terms.
 summary: Official rules for the 2026-2027 TTGX monthly and convention-wide board game giveaways.
+policyVersion: "1.0"
+effectiveDate: "October 1, 2026"
 noindex: true
 sitemap:
   disable: true
@@ -9,7 +11,7 @@ weight: 80
 toc: false
 ---
 
-## Twin Cities Tabletop Games Expo — 2026-2027 Sweepstakes Official Rules
+## Twin Cities Tabletop Games Expo - 2026-2027 Sweepstakes Official Rules
 
 ## NO PURCHASE NECESSARY TO ENTER OR WIN. A PURCHASE WILL NOT INCREASE YOUR CHANCES OF WINNING.
 
@@ -95,12 +97,12 @@ Eligible TTGX badgeholders will automatically receive Sweepstakes entries as fol
 
 | Badge Type | Convention-Wide Entries | Monthly Entries |
 | --- | --- | --- |
-| Friday | 1 | 1 per eligible month |
-| Saturday | 1 | 1 per eligible month |
-| Sunday | 1 | 1 per eligible month |
-| Weekend | 4 | 1 per eligible month |
-| Deluxe | 5 | 1 per eligible month |
-| All-In | 6 | 1 per eligible month |
+| 1-Day (Friday) | 1 | 1 per eligible month |
+| 1-Day (Saturday) | 1 | 1 per eligible month |
+| 1-Day (Sunday) | 1 | 1 per eligible month |
+| 3-Day Base | 4 | 1 per eligible month |
+| 3-Day Deluxe | 5 | 1 per eligible month |
+| 3-Day All-In | 6 | 1 per eligible month |
 
 For monthly drawings, an eligible badgeholder will receive one (1) entry for each drawing whose entry period ends on or after the date of their eligible badge purchase.
 
@@ -175,7 +177,7 @@ All prizes will be available for pickup at TTGX between April 16 and April 18, 2
 Prizes must be collected no later than 3:00 PM Central Time on Sunday, April 18, 2027, at:
 
 Heritage Center of Brooklyn Center  
-6155 Earle Brown Drive  
+6155 Earle Brown Dr  
 Brooklyn Center, MN 55430
 
 Winners do not need to purchase a TTGX badge to claim their prizes. Complimentary access will be provided for prize pickup.
