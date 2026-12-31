@@ -47,7 +47,7 @@
 {{- if not $exhibitors -}}
   {{- errorf "exhibitor-mosaic shortcode requires a non-empty exhibitor list" -}}
 {{- end -}}
-{{- $listLabel := cond $sponsorsOnly "Official sponsors" "Exhibitors" -}}
+{{- $listLabel := cond $sponsorsOnly "Sponsors" "Exhibitors" -}}
 {{- $mosaicClasses := "ttgx-exhibitor-mosaic" -}}
 {{- if $showCaptions -}}
   {{- $mosaicClasses = printf "%s ttgx-exhibitor-mosaic--captioned" $mosaicClasses -}}
@@ -105,6 +105,14 @@
     {{- $processedImage := $image.Resize "480x q80 webp" | fingerprint -}}
     {{- $isSponsor := in $sponsorSlugs $exhibitor.slug -}}
     {{- $isSponsorOnly := eq $exhibitor.exhibiting false -}}
+    {{- $badgeLabel := "" -}}
+    {{- if and $isSponsor $isSponsorOnly -}}
+      {{- $badgeLabel = "Events-Only Sponsor" -}}
+    {{- else if $isSponsor -}}
+      {{- $badgeLabel = "Sponsor" -}}
+    {{- else if $isSponsorOnly -}}
+      {{- $badgeLabel = "Events Only" -}}
+    {{- end -}}
     {{- $topGame := $exhibitor.subtitle | default "" -}}
     {{- if and (not $topGame) $exhibitor.games (gt (len $exhibitor.games) 0) -}}
       {{- $topGame = (index $exhibitor.games 0).title -}}
@@ -118,7 +126,7 @@
       <a
         class="ttgx-exhibitor-mosaic__tile{{ if $isSponsor }} ttgx-exhibitor-mosaic__tile--sponsor{{ end }}"
         href="{{ $exhibitor.link }}"
-        {{- if not $showCaptions }} aria-label="{{ $exhibitor.title }}{{ if $isSponsor }}, Official Sponsor{{ end }}{{ if $isSponsorOnly }}, Events Only (No Booth){{ end }}"{{ end -}}
+        {{- if not $showCaptions }} aria-label="{{ $exhibitor.title }}{{ with $badgeLabel }}, {{ . }}{{ end }}"{{ end -}}
       >
         <span class="ttgx-exhibitor-mosaic__stage">
           <img
@@ -132,19 +140,16 @@
         </span>
         {{- if $showCaptions }}
         <span class="ttgx-exhibitor-mosaic__caption">
-          {{- if $isSponsor }}
-          <span class="ttgx-exhibitor-mosaic__sponsor-tag">Official Sponsor</span>
-          {{- end }}
-          {{- if $isSponsorOnly }}
-          <span class="ttgx-exhibitor-mosaic__role-tag">Events Only (No Booth)</span>
+          {{- with $badgeLabel }}
+          <span class="ttgx-exhibitor-mosaic__sponsor-tag">{{ . }}</span>
           {{- end }}
           <span class="ttgx-exhibitor-mosaic__name">{{ $exhibitor.title }}</span>
           {{- with $topGame }}
           <span class="ttgx-exhibitor-mosaic__game">{{ . }}</span>
           {{- end }}
         </span>
-        {{- else if $isSponsor }}
-        <span class="ttgx-exhibitor-mosaic__sponsor-tag">Sponsor</span>
+        {{- else if $badgeLabel }}
+        <span class="ttgx-exhibitor-mosaic__sponsor-tag">{{ $badgeLabel }}</span>
         {{- end }}
       </a>
     </li>

@@ -7,13 +7,13 @@ toc: false
 
 Explore **{{< exhibitor-count >}} publishers, designers, artists, and creators** from Minnesota and the Midwest in our 13,000 sq ft exhibit hall. Select an exhibitor to see what they are bringing. All exhibitors follow our human-made artwork standard with no generative AI images ([Exhibitor Rules](/policies/exhibitor-rules/)).
 
-## Official Sponsors
+## Sponsors
 
 {{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="3" >}}
 
 ## All Exhibitors & Event Sponsors
 
-*Event-only sponsors running scheduled sessions rather than staffing a booth are labeled **Events Only (No Booth)**.*
+*Sponsors running scheduled games instead of an Exhibit Hall booth are labeled **Events-Only Sponsor**.*
 
 {{< exhibitor-mosaic captions="true" filterable="true" includeSponsorOnly="true" eagerCount="4" >}}
 
