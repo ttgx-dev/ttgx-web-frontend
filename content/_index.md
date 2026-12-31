@@ -21,7 +21,7 @@ faqs:
 {{< /hextra/hero-headline >}}
 
 {{< hextra/hero-subtitle >}}
-  April 16-18, 2027 | Minneapolis Area (Brooklyn Center,&nbsp;MN)
+  April 16-18, 2027 | Brooklyn Center,&nbsp;MN
 {{< /hextra/hero-subtitle >}}
 
 {{< asset-image image="images/banner-wide.webp" alt="Exhibitor board games featured at Twin Cities Tabletop Games Expo, including Spy Alley, Planet Unknown, Witches' Quarrel, NecroMansters, Sprocketforge, Lost Ruins of Arnak, River of Gold, Earthborne Rangers, and Lunar Rush" fetchpriority="high" >}}
@@ -34,7 +34,7 @@ faqs:
   {{< card title="Scheduled Events" subtitle="See event highlights, Learn-to-Plays, tournaments, and TTRPGs." icon="calendar" link="/events/" >}}
 {{< /cards >}}
 
-**Celebrate the Midwest's tabletop scene at Twin Cities Tabletop Games Expo (TTGX).** We are hosting three days of board game events at the {{< event "stats.venueCapacity" >}}-capacity Heritage Center in Brooklyn Center, just north of downtown Minneapolis. Expect open gaming from our 1,000+ game library, a 13,000 sq ft exhibit hall with {{< exhibitor-count >}} publishers and creators (2027 booths are already waitlisted), and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
+**Celebrate the Midwest's tabletop scene at Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 1,000+ game library, a 13,000 sq ft exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
 Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
 
