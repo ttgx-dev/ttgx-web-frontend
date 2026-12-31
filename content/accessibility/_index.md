@@ -42,7 +42,7 @@ For on-site assistance, visit Registration. See the [formal Accessibility Policy
 
 ## Medical, Allergy & Infant Food Needs
 
-Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) if you need help coordinating with venue staff.
+Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 
 ## Digital Accessibility Statement
 

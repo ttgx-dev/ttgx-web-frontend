@@ -10,9 +10,9 @@ If you cover tabletop gaming, run a Twin Cities Friendly Local Game Store (FLGS)
 
 ## Media & Content Creator Passes
 
-We offer free **3-Day Base press/creator badges** (up to 2 per outlet) for active tabletop or local creators (1,000+ followers/subscribers on YouTube, TikTok, Instagram, Bluesky, podcasts, or blogs) and assigned local press who publish **1 pre-con mention** and **1 post-con recap**.
+We offer complimentary **3-Day Base press/creator badges** (up to 2 per outlet) for active tabletop or local creators (1,000+ followers/subscribers on YouTube, TikTok, Instagram, Bluesky, podcasts, or blogs) and assigned local press who publish **1 pre-convention mention** and **1 post-convention recap**.
 
-Apply by **March 15, 2027**: email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your channel link, audience summary, and badge count (1 or 2).
+Apply by **March 15, 2027** by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) with your outlet/channel link, audience overview, and requested badge count (1 or 2).
 
 ## FLGS, Board Game Clubs & Peer Conventions
 

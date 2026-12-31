@@ -61,7 +61,7 @@ athenium-games | Insight: The Elements
 | 3-Day Deluxe ({{< badge-price "three_day_deluxe" >}} incl. TTE fee) | 5 entries | 1 per eligible month |
 | 3-Day All-In ({{< badge-price "three_day_all_in" >}} incl. TTE fee) | 6 entries | 1 per eligible month |
 
-{{< badge-cta heading="Explore TTGX 2027 Badges" body="Badgeholders are automatically entered into all 27 convention-wide prizes and remaining monthly drawings, or use the free entry form below (no purchase necessary)." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
+{{< badge-cta heading="Explore TTGX 2027 Badges" body="Planning to attend April 16-18, 2027? Badgeholders are automatically entered into all 27 convention-wide prizes and remaining monthly drawings, or you can enter for free below with no purchase necessary." ctaText="View Badges" ctaLink="/#badges" secondaryText="Explore Exhibitors" secondaryLink="/exhibitors/" >}}
 
 {{< newsletter heading="TTGX Newsletter" body="Want to keep up with TTGX news and convention updates? We send a monthly email covering what's new as April approaches." disclaimer="Signing up for the newsletter does not enter the sweepstakes. Use the free entry form below to enter." >}}
 

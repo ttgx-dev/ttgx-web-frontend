@@ -44,7 +44,7 @@ Presented by [Game Haven](https://www.mygamehaven.com/) at the Kahler Grand Hote
 [Con of the North](https://www.conofthenorth.org/) has been part of the Minnesota tabletop calendar for decades. Held each winter at the DoubleTree by Hilton Bloomington, it focuses on scheduled tabletop RPGs, board game sessions, and miniatures events.
 
 ## Twin Cities Tabletop Games Expo (April 16-18, 2027, Brooklyn Center, MN)
-[Twin Cities Tabletop Games Expo (TTGX)](/) takes place at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. Features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} exhibitors](/exhibitors/), a **1,000+ game library** included with admission, and [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs). Parking is free, kids 6 and under attend free, and 1-day badges start at \$22.38 (incl. TTE fee; + MN tax).
+[Twin Cities Tabletop Games Expo (TTGX)](/) takes place at the Heritage Center of Brooklyn Center, just north of downtown Minneapolis. TTGX features a 13,000 sq ft exhibit hall with [{{< exhibitor-count >}} exhibitors](/exhibitors/), a **1,000+ game library** included with admission, and [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs). Parking is free, kids 6 and under attend free, and 1-day badges start at \$22.38 (incl. TTE fee; + MN tax).
 
 ## 2D Con (August 20-22, 2027, Bloomington, MN)
 [2D Con](https://www.2dcon.net/) is Minnesota's largest all-around gaming convention, held at the DoubleTree by Hilton Bloomington (with a Day Zero preview night on August 19). Alongside video games, arcades, and its Indie Island showcase, 2D Con runs an active tabletop room and a large board game library.
@@ -57,7 +57,7 @@ Between conventions, local groups and shops run recurring board game events arou
 - **Local game stores:** Friendly local game stores across the metro and state host weekly open board game nights, learn-to-play demos, and tournaments.
 
 ## First-Time Tips
-New to Minnesota board game conventions? Learn-to-Play events and demo booths teach rules from scratch, so leave a few open blocks in your schedule instead of sprinting between tables. Bring comfortable shoes and a refillable water bottle, and join the [TTGX Discord](https://discord.gg/TGdS4Sff) to meet local gamers before April.
+If you haven't been to a Minnesota board game convention before, don't stress about knowing every rule ahead of time. Learn-to-Play events and publisher demo booths are built for teaching from scratch, and it's worth leaving a few open blocks in your schedule so you aren't sprinting between tables all weekend. Bring comfortable shoes and a refillable water bottle, and feel free to hop into the [TTGX Discord](https://discord.gg/TGdS4Sff) if you want to meet local gamers or find a table before April.
 
 ## Frequently Asked Questions
 

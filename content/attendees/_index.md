@@ -19,7 +19,7 @@ faqs:
     a: Yes. The connected Embassy Suites by Hilton Minneapolis North offers a TTGX room block at $145/night (taxes included), $0 resort fee, free parking, and free made-to-order breakfast. Book by March 17, 2027 at 12:00 PM CT using code CES90K.
 ---
 
-Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/) (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library), and join [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs) plus [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
+Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/) (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library) (included with admission), and join [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs) plus [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
 {{< cards cols="3" >}}
   {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 1,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
@@ -64,7 +64,7 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 Heritage Center concessions plan **3-hour lunch and dinner blocks** daily (hours TBA), and **parking-lot food trucks** will supplement breakfast, lunch, dinner, and evening dining (lineup TBA, targeting **2 savory and 1 sweets/drinks truck**). Embassy Suites includes free made-to-order breakfast, coffee and bagels are 3-5 minutes away, and your badge gives you unlimited re-entry.
 
-Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) if you need help coordinating with venue staff.
+Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 
 ### Nearby Restaurants, Coffee & Groceries
 
@@ -95,9 +95,9 @@ Kids age 6 and under attend free with a registered adult. Attendees under 18 mus
 
 ## Photography, Policies & Code of Conduct
 
-Photography, video, and audio recording take place at TTGX. If you ask another attendee not to photograph you, they must stop. To remove a published TTGX photo, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with the image link.
+Photography, video, and audio recording take place at TTGX. If you ask another attendee not to photograph you, they must comply. To request removal of a published TTGX photo, email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) with a link to the image.
 
-TTGX is all-ages: weapons (including replicas and weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), [Refund & Transfer Policy](/policies/refund/), or [all policies](/policies/).
+TTGX is an all-ages event. Weapons (including replicas and weapon-looking props), illegal substances, and indoor smoking or vaping are prohibited. Please review our [Code of Conduct](/policies/code-of-conduct/), [General Attendee Policies](/policies/attendee-policies/), and [Refund & Transfer Policy](/policies/refund/), or browse [all policies](/policies/) before attending.
 
 ## Frequently Asked Questions
 

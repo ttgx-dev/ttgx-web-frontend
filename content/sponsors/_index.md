@@ -6,7 +6,7 @@ toc: false
 type: blog
 ---
 
-Put your games and brand in front of Twin Cities and Midwest gamers at **TTGX 2027 (April 16-18, 2027)**, Heritage Center of Brooklyn Center: 2,250 fire-code capacity, 13,000 sq ft Exhibit Hall, 1,000+ Game Library, {{< event "stats.newsletterSubscribers" >}} newsletter subscribers, and {{< exhibitor-count >}} confirmed exhibitors.
+Get your games and brand in front of hundreds of Twin Cities and Midwest tabletop gamers at **Twin Cities Tabletop Games Expo (April 16-18, 2027)** at the Heritage Center of Brooklyn Center (2,250 venue capacity, 13,000 sq ft Exhibit Hall, 1,000+ Game Library, {{< event "stats.newsletterSubscribers" >}} newsletter subscribers, and {{< exhibitor-count >}} confirmed exhibitors).
 
 Join founding Official Sponsors [**Office Dog Games**](/exhibitors/details/office-dog-games/), [**Speedrobo Games**](/exhibitors/details/speedrobo-games/), and [**Leder Games**](/exhibitors/details/leder-games/). Sponsors get prominent website placement, social and newsletter shoutouts, and priority booth selection within their deposit group. Planning a launch event or tournament? [Submit by **January 22, 2027**](/host-an-event/) for the February 17 schedule preview.
 
@@ -36,11 +36,11 @@ Join founding Official Sponsors [**Office Dog Games**](/exhibitors/details/offic
 
 ## In-Kind Donations, Sponsored Events & Co-Marketing
 
-Launching in Spring/Summer 2027 or want a custom partnership? We welcome **in-kind prize donations** (signed games, art, promos, stickers), **sponsored events** (demos, launch parties, tournaments), and **co-marketing** across social, email, and video.
+Have a new release launching in Spring/Summer 2027 or looking for a custom partnership? We also welcome **in-kind prize donations** (signed games, art, promos, and stickers), **sponsored events** (demos, launch parties, and tournaments), and **co-marketing** across social, email, and video.
 
 ## Reserve Your Sponsorship
 
-Email **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)** to reserve a sponsorship or build a custom package.
+To reserve a sponsorship or put together a custom package, email our organizer team at **[organizers@ttgexpo.com](mailto:organizers@ttgexpo.com)**.
 
 {{< cards cols="2" >}}
   {{< card title="Email organizers@ttgexpo.com" subtitle="Request availability, art specs, or a custom sponsorship package." icon="mail" link="mailto:organizers@ttgexpo.com?subject=TTGX%202027%20Sponsorship%20Inquiry" >}}

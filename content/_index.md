@@ -34,7 +34,9 @@ faqs:
   {{< card title="Scheduled Events" subtitle="See event highlights, Learn-to-Plays, tournaments, and TTRPGs." icon="calendar" link="/events/" >}}
 {{< /cards >}}
 
-**Celebrate the Midwest's tabletop scene at Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 1,000+ game library, a 13,000 sq ft exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/). Try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
+**Celebrate the Midwest's tabletop scene at Twin Cities Tabletop Games Expo (TTGX).** Join us in Brooklyn Center for three days of board game events, open gaming from our 1,000+ game library, a 13,000 sq ft exhibit hall with {{< exhibitor-count >}} publishers and creators, and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
+
+Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
 
 ## Featured Exhibitors & Sponsors
 
@@ -50,7 +52,7 @@ Interested in exhibiting or sponsoring? [Join the exhibitor waitlist](/exhibit/)
 
 ## Organized by Local Gaming & Event Veterans
 
-*Independently produced by Trove Expo Group, LLC. Our founders organize and volunteer across Minnesota's tabletop and tech scenes, including Minnestar, Protospiel MN, and 2D Con.* [Meet the team](/about-us/).
+*Independently produced by Trove Expo Group, LLC. Our founders organize and volunteer across Minnesota's tabletop and tech communities, including Minnestar, Protospiel MN, and 2D Con.* [Meet the team](/about-us/).
 
 {{< organizer-credentials internal="true" >}}
 

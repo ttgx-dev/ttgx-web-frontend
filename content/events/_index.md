@@ -24,10 +24,10 @@ Three days of **scheduled board game events** join our 13,000 sq ft [exhibit hal
 ## Event Types
 
 {{< cards cols="2" >}}
-  {{< card title="Learn-to-Play Sessions" subtitle="Rules taught from scratch. Great for newcomers and solo players." icon="academic-cap" >}}
+  {{< card title="Learn-to-Play Sessions" subtitle="Rules taught from scratch by publishers, designers, and hosts. Great for newcomers and solo players." icon="academic-cap" >}}
   {{< card title="Board Game Tournaments" subtitle="Competitive play across strategy, card, and classic games." icon="flag" >}}
-  {{< card title="Scheduled Board & Card Games" subtitle="Reserved tables hosted by attendees and local gaming groups." icon="cube" >}}
-  {{< card title="Big-Game Sessions & Meetups" subtitle="Large-group games and community meetups." icon="user-group" >}}
+  {{< card title="Scheduled Board & Card Games" subtitle="Reserved tables for specific games hosted by fellow attendees and local gaming groups." icon="cube" >}}
+  {{< card title="Big-Game Sessions & Meetups" subtitle="Large-group games and meetups for connecting with other Twin Cities gamers." icon="user-group" >}}
   {{< card title="TTRPGs" subtitle="Roleplaying sessions run by community game masters all weekend." icon="wizard-hat" >}}
   {{< card title="Giveaways & Community Events" subtitle="Community activities and $1,500 in board game giveaways." icon="gift" >}}
 {{< /cards >}}
