@@ -37,7 +37,7 @@ Three days of **scheduled board game events** join our 13,000 sq ft [exhibit hal
 Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just grab a game at the desk and return it before closing each night.
 
 {{< cards cols="1" >}}
-  {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the full game library collection on BoardGameGeek before the expo." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
+  {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the 1,000+ game collection on BoardGameGeek (hosted under the 2D Con Tabletop Library list)." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
 {{< /cards >}}
 
 ## How Tabletop.Events Works {#how-to-register}
@@ -56,6 +56,7 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 | **Event Schedule Preview Drops** | **February 17, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-schedule-drop.ics) |
 | **3-Day All-In Early Registration** | **February 19, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-all-in-reg.ics) |
 | **General Event Registration Opens** | **February 26, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-general-reg.ics) |
+| **TTGX 2027 Convention Weekend** | **April 16-18, 2027** | [Download `.ics`](/calendar/ttgx-2027.ics) |
 
 {{< newsletter heading="Get Notified When the Full Schedule Drops" body="Sign up for our monthly newsletter for newly announced events and reminders ahead of the February 17 schedule preview and registration." >}}
 

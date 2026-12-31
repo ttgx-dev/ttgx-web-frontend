@@ -93,6 +93,19 @@
     margin-bottom: 0.15rem;
 }
 
+.ttgx-exhibitor-mosaic__role-tag {
+    background: var(--ttgx-bg-tint);
+    border: 1px solid var(--ttgx-border-strong);
+    border-radius: var(--ttgx-radius-pill);
+    color: var(--ttgx-brand-primary);
+    display: inline-block;
+    font-size: 0.66rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 0.15rem;
+    padding: 0.16rem 0.5rem;
+}
+
 .ttgx-exhibitor-mosaic__name {
     color: var(--ttgx-brand-primary);
     display: block;

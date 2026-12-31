@@ -11,9 +11,11 @@ Explore **{{< exhibitor-count >}} publishers, designers, artists, and creators**
 
 {{< exhibitor-mosaic sponsorsOnly="true" captions="true" eagerCount="3" >}}
 
-## All Exhibitors
+## All Exhibitors & Event Sponsors
 
-{{< exhibitor-mosaic captions="true" filterable="true" eagerCount="4" >}}
+*Event-only sponsors running scheduled sessions rather than staffing a booth are labeled **Events Only (No Booth)**.*
+
+{{< exhibitor-mosaic captions="true" filterable="true" includeSponsorOnly="true" eagerCount="4" >}}
 
 {{< callout >}}
   More exhibitors coming soon! [Sign up for our monthly newsletter](/#newsletter) to keep up with TTGX news.

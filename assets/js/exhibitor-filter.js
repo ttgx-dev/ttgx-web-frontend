@@ -16,13 +16,20 @@
 
   function applyFilter(slug, syncUrl) {
     const activeSlug = validSlugs.has(slug) ? slug : "all";
-    let shown = 0;
+    let boothShown = 0;
+    let sponsorOnlyShown = 0;
 
     items.forEach(function (item) {
       const cats = (item.getAttribute("data-categories") || "").split(",").filter(Boolean);
       const matches = activeSlug === "all" || cats.includes(activeSlug);
       item.hidden = !matches;
-      if (matches) shown++;
+      if (matches) {
+        if (item.hasAttribute("data-sponsor-only-item")) {
+          sponsorOnlyShown++;
+        } else {
+          boothShown++;
+        }
+      }
     });
 
     let activeLabel = "All";
@@ -34,9 +41,21 @@
     });
 
     if (statusEl) {
-      statusEl.textContent = activeSlug === "all"
-        ? "Showing all " + shown + " exhibitors."
-        : "Showing " + shown + " exhibitors in " + activeLabel + ".";
+      const sponsorLabel = sponsorOnlyShown === 1 ? "event-only sponsor" : "event-only sponsors";
+      const exhibitorLabel = boothShown === 1 ? "exhibitor" : "exhibitors";
+      if (sponsorOnlyShown > 0 && boothShown > 0) {
+        statusEl.textContent = activeSlug === "all"
+          ? "Showing all " + boothShown + " " + exhibitorLabel + " and " + sponsorOnlyShown + " " + sponsorLabel + "."
+          : "Showing " + boothShown + " " + exhibitorLabel + " and " + sponsorOnlyShown + " " + sponsorLabel + " in " + activeLabel + ".";
+      } else if (sponsorOnlyShown > 0) {
+        statusEl.textContent = activeSlug === "all"
+          ? "Showing all " + sponsorOnlyShown + " " + sponsorLabel + "."
+          : "Showing " + sponsorOnlyShown + " " + sponsorLabel + " in " + activeLabel + ".";
+      } else {
+        statusEl.textContent = activeSlug === "all"
+          ? "Showing all " + boothShown + " " + exhibitorLabel + "."
+          : "Showing " + boothShown + " " + exhibitorLabel + " in " + activeLabel + ".";
+      }
     }
 
     if (sponsorNoteEl) {
