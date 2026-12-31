@@ -13,7 +13,7 @@ Explore **{{< exhibitor-count >}} publishers, designers, artists, and creators**
 
 ## All Exhibitors & Event Sponsors
 
-*Sponsors running scheduled games instead of an Exhibit Hall booth are labeled **Events-Only Sponsor**.*
+*Publishers running scheduled games instead of an Exhibit Hall booth are labeled **(Events Only)**.*
 
 {{< exhibitor-mosaic captions="true" filterable="true" includeSponsorOnly="true" eagerCount="4" >}}
 
