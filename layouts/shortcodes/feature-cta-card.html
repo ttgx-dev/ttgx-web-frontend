@@ -27,7 +27,7 @@
     {{- with $subtitle }}
     <p class="ttgx-feature-cta-card__subtitle">{{ . }}</p>
     {{- end }}
-    <span class="ttgx-feature-cta-card__action">{{ $cta }} →</span>
+    <span class="ttgx-feature-cta-card__action">{{ $cta }} <span aria-hidden="true">&rarr;</span></span>
   </div>
   {{- if $external }}<span class="hx:sr-only"> (opens in a new tab)</span>{{ end }}
 </a>

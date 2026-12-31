@@ -544,7 +544,7 @@
         }),
       );
     } else if (mode === "gpc") {
-      addParagraph("Your browser’s Global Privacy Control signal is active, so optional tracking is off.");
+      addParagraph("Your browser's Global Privacy Control signal is active, so optional tracking is off.");
       addMoreDetails(false);
       actions.appendChild(
         createButton("Keep optional tracking off", "ttgx-consent__button ttgx-consent__button--secondary", function () {
@@ -553,7 +553,7 @@
       );
     } else {
       if (mode === "checking-failed") {
-        addParagraph("We couldn’t determine your country, so tracking is off until you allow it.");
+        addParagraph("We couldn't determine your country, so tracking is off until you allow it.");
         addMoreDetails(true);
       } else if (mode === "opt-in") {
         addParagraph("Tracking stays off until you allow it. You can change your choice anytime using Your Privacy Choices.");

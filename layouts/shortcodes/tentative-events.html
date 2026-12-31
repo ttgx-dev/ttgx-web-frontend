@@ -8,7 +8,7 @@
 <div class="ttgx-event-teaser not-prose">
   <div class="ttgx-event-teaser__header">
     <span class="ttgx-event-teaser__badge">Tentative · Dates TBA</span>
-    <p class="ttgx-event-teaser__lead">Preview a sampling of the games and sessions already submitted for TTGX. More board games, Learn-to-Plays, tournaments, and TTRPGs are being added ahead of the full schedule release on <strong>{{ $event.schedule.published }} at {{ $event.schedule.publishedTime }}</strong>.</p>
+    <p class="ttgx-event-teaser__lead">A sample of submitted TTGX games and sessions. More are being added before the full schedule drops <strong>{{ $event.schedule.published }} at {{ $event.schedule.publishedTime }}</strong>.</p>
   </div>
   <ul class="ttgx-event-teaser__grid">
     {{- range $events }}
@@ -29,6 +29,6 @@
     </li>
     {{- end }}
   </ul>
-  <p class="ttgx-event-teaser__footer">Events are tentative and subject to change. Dates, times, and seat counts will be posted on Tabletop.Events when the schedule goes live. Want to run a game? <a href="/host-an-event/">See our Event Host guide</a>.</p>
+  <p class="ttgx-event-teaser__footer">Events are tentative. Times and seat counts post on Tabletop.Events at schedule release. Want to run a game? <a href="/host-an-event/">Event Host guide</a>.</p>
 </div>
 {{- end -}}
