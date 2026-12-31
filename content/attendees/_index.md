@@ -27,7 +27,15 @@ Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [He
   {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
 {{< /cards >}}
 
-## Convention, Exhibit Hall & Registration Hours
+{{< quick-jump >}}
+Hours | #hours
+Travel & $145 Hotel | #travel-and-hotel
+Food & Dining | #dining
+Accessibility & Families | #accessibility-and-family-information
+Badges & Policies | #badge-options-and-policies
+{{< /quick-jump >}}
+
+## Convention, Exhibit Hall & Registration Hours {#hours}
 
 | Area | Friday, Apr 16 | Saturday, Apr 17 | Sunday, Apr 18 |
 | :--- | :--- | :--- | :--- |
@@ -37,17 +45,15 @@ Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [He
 
 Arrive early Friday to grab your badge and merch before doors open. Walk-up badges are available on-site (cash or credit/debit card), subject to capacity.
 
-## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
-
-{{< badge-pricing showPoliciesLink="false" >}}
-
-Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and include unlimited re-entry. Lost badges can be replaced once for \$25 or 50% of the original price, whichever is lower. See our full [Refund & Transfer Policy](/policies/refund/).
-
-## Getting There, Parking & Connected Hotel
+## Getting There, Parking & Connected Hotel {#travel-and-hotel}
 
 The Heritage Center sits right off I-94/I-694, ~**25 minutes from MSP Airport**, with **free uncovered parking** around the main entrance. Metro Transit stops at Brooklyn Center Transit Center Gate I (~12-minute walk), and **Metro Mobility drops off directly at the main entrance**.
 
 The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night** with **\$0 resort fee**, **free parking**, and **free made-to-order breakfast**. Book with group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation, Thursday/Sunday shoulder nights at standard rates). For specific ADA room features (such as roll-in showers), call the front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is directly across the street.
+
+### Making a Weekend Trip?
+
+Coming in from out of town or driving from a neighboring state? The Heritage Center holds up to {{< event "stats.venueCapacity" >}} attendees right in the Minneapolis area (Brooklyn Center), about 25 minutes from MSP Airport. Rideshare or a rental car is the easiest way in from the airport. Our connected Embassy Suites block is \$145/night with \$0 resort fee, free made-to-order breakfast, free parking, and 72-hour cancellation, and TTGX badges are refundable with no TTGX fee (initial Tabletop.Events fees are non-refundable) through **April 15, 2027**.
 
 {{< cards cols="2" >}}
   {{< card title="Book Embassy Suites ($145/night)" subtitle="Group code CES90K · Book by March 17, 2027 at noon CT · Zero resort fee." icon="office-building" link="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" >}}
@@ -92,6 +98,12 @@ Refillable water bottles are welcome. General outside food is restricted by the 
 TTGX provides free Companion/PCA badges, a free seated ADA check-in lane, 60"+ aisles, Metro Mobility front-door drop-off, a lactation room, and changing tables (see our [Accessibility & Inclusion Guide](/accessibility/)). ADA-recognized service animals are welcome, with an outdoor relief area on-site.
 
 Kids age 6 and under attend free with a registered adult. Attendees under 18 must be accompanied by a parent or legal guardian at all times.
+
+## Badge Options, Merch Pickup & Policies {#badge-options-and-policies}
+
+{{< badge-pricing showPoliciesLink="false" >}}
+
+Bring a photo ID or order confirmation to pick up your badge. Badges must be worn visibly and include unlimited re-entry. Lost badges can be replaced once for \$25 or 50% of the original price, whichever is lower. See our full [Refund & Transfer Policy](/policies/refund/).
 
 ## Photography, Policies & Code of Conduct
 

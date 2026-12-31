@@ -9,8 +9,12 @@
 {{- $showCaptions := eq (.Get "captions") "true" -}}
 {{- $sponsorsOnly := eq (.Get "sponsorsOnly") "true" -}}
 {{- $excludeSponsors := eq (.Get "excludeSponsors") "true" -}}
+{{- $includeSponsorOnly := eq (.Get "includeSponsorOnly") "true" -}}
 {{- $filterable := eq (.Get "filterable") "true" -}}
 {{- $eagerCount := int (.Get "eagerCount" | default "0") -}}
+{{- if and $includeSponsorOnly (not $sponsorsOnly) (not $excludeSponsors) -}}
+  {{- $exhibitors = $allParticipants -}}
+{{- end -}}
 {{- $slugs := slice -}}
 {{- if eq (.Get "featured") "true" -}}
   {{- $slugs = $event.featuredExhibitors | default (slice) -}}
@@ -62,13 +66,15 @@
   (dict "slug" "art-accessories" "label" "Art & Accessories")
 -}}
 {{- $sponsorOnlyMeta := slice -}}
-{{- range $allParticipants -}}
-  {{- if eq .exhibiting false -}}
-    {{- $sCats := slice -}}
-    {{- range (.categories | default (slice)) -}}
-      {{- $sCats = $sCats | append (. | urlize) -}}
+{{- if not $includeSponsorOnly -}}
+  {{- range $allParticipants -}}
+    {{- if eq .exhibiting false -}}
+      {{- $sCats := slice -}}
+      {{- range (.categories | default (slice)) -}}
+        {{- $sCats = $sCats | append (. | urlize) -}}
+      {{- end -}}
+      {{- $sponsorOnlyMeta = $sponsorOnlyMeta | append (dict "title" .title "link" .link "categories" $sCats) -}}
     {{- end -}}
-    {{- $sponsorOnlyMeta = $sponsorOnlyMeta | append (dict "title" .title "link" .link "categories" $sCats) -}}
   {{- end -}}
 {{- end }}
 <div class="ttgx-exhibitor-filter not-prose" data-exhibitor-filter{{ with $sponsorOnlyMeta }} data-sponsor-only="{{ . | jsonify }}"{{ end }}>
@@ -98,6 +104,7 @@
     {{- end -}}
     {{- $processedImage := $image.Resize "480x q80 webp" | fingerprint -}}
     {{- $isSponsor := in $sponsorSlugs $exhibitor.slug -}}
+    {{- $isSponsorOnly := eq $exhibitor.exhibiting false -}}
     {{- $topGame := $exhibitor.subtitle | default "" -}}
     {{- if and (not $topGame) $exhibitor.games (gt (len $exhibitor.games) 0) -}}
       {{- $topGame = (index $exhibitor.games 0).title -}}
@@ -107,11 +114,11 @@
       {{- $catSlugs = $catSlugs | append (. | urlize) -}}
     {{- end -}}
     {{- $loading := cond (lt $idx $eagerCount) "eager" "lazy" -}}
-    <li class="ttgx-exhibitor-mosaic__item" data-categories="{{ delimit $catSlugs "," }}">
+    <li class="ttgx-exhibitor-mosaic__item" data-categories="{{ delimit $catSlugs "," }}"{{ if $isSponsorOnly }} data-sponsor-only-item="true"{{ end }}>
       <a
         class="ttgx-exhibitor-mosaic__tile{{ if $isSponsor }} ttgx-exhibitor-mosaic__tile--sponsor{{ end }}"
         href="{{ $exhibitor.link }}"
-        {{- if not $showCaptions }} aria-label="{{ $exhibitor.title }}{{ if $isSponsor }}, Official Sponsor{{ end }}"{{ end -}}
+        {{- if not $showCaptions }} aria-label="{{ $exhibitor.title }}{{ if $isSponsor }}, Official Sponsor{{ end }}{{ if $isSponsorOnly }}, Events Only (No Booth){{ end }}"{{ end -}}
       >
         <span class="ttgx-exhibitor-mosaic__stage">
           <img
@@ -127,6 +134,9 @@
         <span class="ttgx-exhibitor-mosaic__caption">
           {{- if $isSponsor }}
           <span class="ttgx-exhibitor-mosaic__sponsor-tag">Official Sponsor</span>
+          {{- end }}
+          {{- if $isSponsorOnly }}
+          <span class="ttgx-exhibitor-mosaic__role-tag">Events Only (No Booth)</span>
           {{- end }}
           <span class="ttgx-exhibitor-mosaic__name">{{ $exhibitor.title }}</span>
           {{- with $topGame }}

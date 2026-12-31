@@ -1,0 +1,26 @@
+{{- $items := slice -}}
+{{- range (split .Inner "\n") -}}
+  {{- $line := strings.TrimSpace . -}}
+  {{- if $line -}}
+    {{- $parts := split $line "|" -}}
+    {{- if ne (len $parts) 2 -}}
+      {{- errorf "quick-jump shortcode line %q must be 'Label | #anchor'" $line -}}
+    {{- end -}}
+    {{- $label := strings.TrimSpace (index $parts 0) -}}
+    {{- $href := strings.TrimSpace (index $parts 1) -}}
+    {{- if or (eq $label "") (eq $href "") -}}
+      {{- errorf "quick-jump shortcode line %q requires both label and anchor" $line -}}
+    {{- end -}}
+    {{- $items = $items | append (dict "label" $label "href" $href) -}}
+  {{- end -}}
+{{- end -}}
+{{- if $items -}}
+<nav class="ttgx-quick-jump not-prose" aria-label="On this page">
+  <span class="ttgx-quick-jump__label">Jump to:</span>
+  <ul class="ttgx-quick-jump__list">
+    {{- range $items }}
+    <li><a class="ttgx-quick-jump__link" href="{{ .href }}">{{ .label }}</a></li>
+    {{- end }}
+  </ul>
+</nav>
+{{- end -}}
