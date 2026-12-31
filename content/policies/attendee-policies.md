@@ -13,7 +13,7 @@ toc: false
 
 ## 1. Purpose and Scope
 
-These General Policies apply to all attendees of Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027), operated by Trove Expo Group, LLC, while on convention premises or participating in TTGX activities. By purchasing, picking up, or using a TTGX badge, you agree to these General Policies and the [TTGX Code of Conduct](/policies/code-of-conduct/).
+These General Attendee Policies apply to all attendees of Twin Cities Tabletop Games Expo (**TTGX**, April 16-18, 2027), operated by Trove Expo Group, LLC, while on convention premises or participating in TTGX activities. By purchasing, picking up, or using a TTGX badge, you agree to these General Attendee Policies and the [TTGX Code of Conduct](/policies/code-of-conduct/).
 
 ## 2. Badges
 
@@ -72,8 +72,8 @@ You agree to indemnify and defend Trove Expo Group, LLC (TTGX), its organizers, 
 
 ## 7. Enforcement and Right to Refuse Service
 
-TTGX reserves the right to deny entry, revoke badges, and/or remove any individual from the event for violations of these General Policies, the [TTGX Code of Conduct](/policies/code-of-conduct/), venue rules, or staff instructions. Removal may occur without refund.
+TTGX reserves the right to deny entry, revoke badges, and/or remove any individual from the event for violations of these General Attendee Policies, the [TTGX Code of Conduct](/policies/code-of-conduct/), venue rules, or staff instructions. Removal may occur without refund.
 
 ## 8. Policy Updates
 
-TTGX may update these General Policies from time to time. The version posted on `ttgexpo.com` at the time of the event will govern.
+TTGX may update these General Attendee Policies from time to time. The version posted on `ttgexpo.com` at the time of the event will govern.

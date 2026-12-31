@@ -3,8 +3,8 @@ title: Website Terms of Use
 seoTitle: Website Terms of Use - Twin Cities Tabletop Games Expo (TTGX)
 description: Terms of Use governing ttgexpo.com, operated by Trove Expo Group, LLC (Twin Cities Tabletop Games Expo).
 summary: Rules for using ttgexpo.com, intellectual property notices, third-party links, disclaimers, and governing law.
-policyVersion: "1.0"
-effectiveDate: "December 20, 2026"
+policyVersion: "1.1"
+effectiveDate: "December 31, 2026"
 weight: 60
 toc: false
 ---
@@ -29,7 +29,7 @@ All original website text, layouts, TTGX logos, and mascot artwork are owned by 
 
 ## 4. Third-Party Services and Links
 
-Our website links to and integrates third-party services, including **Tabletop.Events** (badge sales, event registration, and exhibitor applications), **Hilton / Embassy Suites** (hotel reservations), **Brevo** (newsletter signup), **BoardGameGeek**, **YouTube** (click-to-load video embeds), and social media platforms. We are not responsible for the content, availability, or privacy practices of third-party websites.
+Our website links to and integrates third-party services, including **Tabletop.Events** (badge sales, event registration, and exhibitor applications), **Hilton / Embassy Suites** (hotel reservations), **Brevo** (newsletter signup), **Google Forms** (accessibility and volunteer forms), **BoardGameGeek**, **YouTube** (click-to-load video embeds), and social media platforms. We are not responsible for the content, availability, or privacy practices of third-party websites.
 
 ## 5. Pricing, Schedule, and Event Accuracy
 
