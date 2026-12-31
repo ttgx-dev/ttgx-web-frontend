@@ -1,21 +1,27 @@
 {{- $event := site.Data.event -}}
-<section class="ttgx-perks not-prose" aria-label="Venue and family perks">
-  <div>
-    <a href="{{ $event.venue.url }}" target="_blank" rel="noopener">
-      <strong>Free Parking</strong><span class="hx:sr-only"> (opens in a new tab)</span>
+<section class="ttgx-perks not-prose" aria-label="Venue, hotel, and family perks">
+  <div class="ttgx-perks__item">
+    <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#travel-and-hotel">
+      <strong>Free Parking</strong>
     </a>
     <span>At the Heritage Center</span>
   </div>
-  <div>
-    <a href="/attendees/#accessibility-and-family-information">
+  <div class="ttgx-perks__item">
+    <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#travel-and-hotel">
+      <strong>Connected Hotel</strong>
+    </a>
+    <span>{{ $event.hotel.rate }}, $0 resort fee &amp; free breakfast</span>
+  </div>
+  <div class="ttgx-perks__item">
+    <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#travel-and-hotel">
+      <strong>25 Min from MSP</strong>
+    </a>
+    <span>Off I-94 &amp; I-694, north of Minneapolis</span>
+  </div>
+  <div class="ttgx-perks__item">
+    <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#accessibility-and-family-information">
       <strong>Kids 6 &amp; Under Free</strong>
     </a>
     <span>With a registered adult</span>
-  </div>
-  <div>
-    <a href="{{ $event.links.hotel }}" target="_blank" rel="noopener">
-      <strong>Connected Hotel</strong><span class="hx:sr-only"> (opens in a new tab)</span>
-    </a>
-    <span>{{ $event.hotel.rate }} room block</span>
   </div>
 </section>

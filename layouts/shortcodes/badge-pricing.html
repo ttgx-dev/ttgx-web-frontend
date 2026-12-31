@@ -12,7 +12,7 @@
     <span class="ttgx-countdown-pill" data-early-bird-deadline="{{ $event.earlyBird.deadline }}" data-early-bird-label="{{ $event.earlyBird.deadlineLabel }}">Early Bird ends {{ $event.earlyBird.deadlineLabel }}</span>
   </div>
   <p class="ttgx-early-callout__summary">
-    Save {{ $event.earlyBird.savings }}+ on <strong>3-Day Deluxe</strong> and <strong>3-Day All-In</strong>, get automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup with All-In.
+    Save {{ $event.earlyBird.savings }}+ on <strong>3-Day Deluxe</strong> and <strong>3-Day All-In</strong>, get automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), and get early event signup with All-In. Plans change? Badges are refundable with no TTGX fee through {{ $event.refund.deadline }}.
   </p>
 </aside>
 {{- else if and $event.giveaway.active (or (eq $event.phase "regular_sales") (eq $event.phase "schedule_preview")) }}
@@ -21,10 +21,12 @@
     <h3 id="ttgx-early-callout-heading">{{ $event.giveaway.currentGiveawayMonth }} Giveaway &amp; Early Signup</h3>
   </div>
   <p class="ttgx-early-callout__summary">
-    Every badge purchase includes automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), plus <strong>3-Day All-In</strong> unlocks early event registration on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }}.
+    Every badge purchase includes automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), plus <strong>3-Day All-In</strong> unlocks early event registration on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }}. Plans change? Badges are refundable with no TTGX fee through {{ $event.refund.deadline }}.
   </p>
 </aside>
 {{- end }}
+
+<p class="ttgx-checkout-prep">Checkout takes about 2 minutes on Tabletop.Events (your free account also handles event signup). Not ready to buy yet? <a href="/#newsletter">Get email updates</a> or <a href="/calendar/ttgx-2027.ics" download>save April 16-18 to your calendar</a>.</p>
 
 <div class="ttgx-pricing-grid">
   {{- range $id := $tierIds -}}

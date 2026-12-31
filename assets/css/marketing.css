@@ -45,6 +45,24 @@
     margin-top: 0.75rem;
 }
 
+.ttgx-checkout-prep {
+    color: var(--ttgx-text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0.85rem 0 0;
+}
+
+.ttgx-checkout-prep a {
+    color: var(--ttgx-brand-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+.ttgx-checkout-prep a:hover {
+    color: var(--ttgx-brand-primary-hover);
+}
+
 .ttgx-checkout-note {
     color: var(--ttgx-text-muted);
     font-size: 0.85rem;
@@ -58,30 +76,55 @@
     border: 1px solid var(--ttgx-border-control);
     border-radius: var(--ttgx-radius-md);
     display: grid;
-    gap: 1rem;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin: 2rem 0;
-    padding: 1rem;
+    gap: 0.75rem;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin: 1.5rem 0 2rem;
+    padding: 0.75rem;
 }
 
-.ttgx-perks > div {
+.ttgx-perks__item {
     align-items: center;
+    border: 1px solid transparent;
+    border-radius: var(--ttgx-radius-sm);
     display: flex;
     flex-direction: column;
+    gap: 0.15rem;
     justify-content: center;
-    min-height: 4rem;
-    padding: 0.5rem;
+    min-height: 4.25rem;
+    padding: 0.65rem 0.6rem;
+    position: relative;
     text-align: center;
+    transition: background-color 150ms ease, border-color 150ms ease;
 }
 
-.ttgx-perks strong {
+.ttgx-perks__item:hover,
+.ttgx-perks__item:focus-within {
+    background: var(--ttgx-bg-surface);
+    border-color: var(--ttgx-brand-primary);
+}
+
+.ttgx-perks__link {
     color: var(--ttgx-brand-primary);
-    font-size: 1.05rem;
+    font-size: 1.02rem;
+    text-decoration: none;
+}
+
+.ttgx-perks__link strong {
+    color: inherit;
+    font-size: inherit;
+}
+
+.ttgx-perks__item:hover .ttgx-perks__link,
+.ttgx-perks__item:focus-within .ttgx-perks__link {
+    color: var(--ttgx-brand-primary-hover);
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
 }
 
 .ttgx-perks span {
     color: var(--ttgx-text-secondary);
-    font-size: 0.9rem;
+    font-size: 0.88rem;
+    line-height: 1.35;
 }
 
 /* Badge pricing grid */
@@ -700,6 +743,10 @@
     .ttgx-merch-strip__grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
+    .ttgx-perks {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
 @media (max-width: 767px) {
@@ -716,13 +763,12 @@
     }
 
     .ttgx-pricing-grid,
-    .ttgx-perks,
     .ttgx-venue-gallery {
         grid-template-columns: 1fr;
     }
 
     .ttgx-perks {
-        gap: 0.25rem;
+        gap: 0.4rem;
     }
 }
 
@@ -787,5 +833,11 @@
     .ttgx-hero-actions .ttgx-button-secondary {
         text-align: center;
         width: 100%;
+    }
+}
+
+@media (max-width: 420px) {
+    .ttgx-perks {
+        grid-template-columns: 1fr;
     }
 }

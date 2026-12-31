@@ -119,6 +119,7 @@ phases:
     scheduleCallout: "Thank you for playing with us at TTGX 2027! Join our newsletter below to hear first about TTGX 2028."
 
 stats:
+  venueCapacity: "2,250"
   exhibitHallSqFt: "13,000"
   libraryGames: "1,000+"
   giveawayValue: "$1,500"
