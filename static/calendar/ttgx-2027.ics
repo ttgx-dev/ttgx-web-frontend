@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trove Expo Group LLC//TTGX 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ttgx-2027-weekend@ttgexpo.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+SUMMARY:Twin Cities Tabletop Games Expo (TTGX 2027)
+DESCRIPTION:Three days of board game events, a 1,000+ game library, and a 13,000 sq ft exhibit hall with free parking. Hours: Fri 12 PM-12 AM (badge pickup opens 10 AM CT), Sat 8 AM-12 AM, Sun 8 AM-4 PM. Plan your visit at https://ttgexpo.com/attendees/
+URL:https://ttgexpo.com/
+LOCATION:Heritage Center of Brooklyn Center\, 6155 Earle Brown Dr\, Brooklyn Center\, MN 55430
+END:VEVENT
+END:VCALENDAR
