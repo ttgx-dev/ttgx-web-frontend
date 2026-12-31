@@ -26,7 +26,7 @@ faqs:
 
 {{< asset-image image="images/banner-wide.webp" alt="Exhibitor board games featured at Twin Cities Tabletop Games Expo, including Spy Alley, Planet Unknown, Witches' Quarrel, NecroMansters, Sprocketforge, Lost Ruins of Arnak, River of Gold, Earthborne Rangers, and Lunar Rush" fetchpriority="high" >}}
 
-{{< hero-actions >}}
+{{< hero-actions tertiaryText="Keep in Touch" tertiaryLink="/#keep-in-touch" >}}
 
 {{< cards cols="3" >}}
   {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
@@ -36,7 +36,7 @@ faqs:
 
 **Celebrate the Midwest's tabletop scene at Twin Cities Tabletop Games Expo (TTGX).** We are hosting three days of board game events at the {{< event "stats.venueCapacity" >}}-capacity Heritage Center in Brooklyn Center, just north of downtown Minneapolis. Expect open gaming from our 1,000+ game library, a 13,000 sq ft exhibit hall with {{< exhibitor-count >}} publishers and creators (2027 booths are already waitlisted), and [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
 
-Join [{{< event "stats.newsletterSubscribers" >}} gamers on our monthly newsletter](/#newsletter), [save April 16-18 to your calendar](/calendar/ttgx-2027.ics), or [say hi on Discord](https://discord.gg/TGdS4Sff). Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
+Stop by booths to try new releases directly from the people who made them, borrow a favorite from the library, or sit down for a Learn-to-Play or TTRPG session.
 
 {{< venue-perks >}}
 
@@ -60,4 +60,4 @@ Interested in exhibiting or sponsoring? [Join the exhibitor waitlist](/exhibit/)
 
 {{< faq-list >}}
 
-{{< newsletter >}}
+{{< newsletter heading="Keep in Touch" id="keep-in-touch" aliasId="newsletter" showActions="true" >}}
