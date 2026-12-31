@@ -12,6 +12,7 @@ Checks:
      unique slugs, required fields, approved categories, https:// URLs, YouTube IDs, existing assets
   4. Asset hygiene (flags oversized assets and warns on filenames with spaces)
   5. Stale exhibitor count detection across content/ and hugo.yaml
+  6. CSS invariants (prevents logo stage images from losing rounded corners)
 """
 
 from __future__ import annotations
@@ -338,6 +339,40 @@ def validate_stale_counts(exhibitor_count: int) -> None:
                 )
 
 
+def validate_css_invariants() -> None:
+    checks = [
+        ("assets/css/exhibitors.css", ".ttgx-exhibitor-mosaic__stage img"),
+        ("assets/css/pages.css", ".ttgx-logo-strip__stage img"),
+    ]
+    for rel_path, selector in checks:
+        css_path = ROOT / rel_path
+        if not css_path.is_file():
+            err(f"Missing stylesheet required for CSS invariant check: {rel_path}")
+            continue
+        text = css_path.read_text(encoding="utf-8")
+        pattern = rf"(?s){re.escape(selector)}\s*\{{([^}}]*)\}}"
+        match = re.search(pattern, text)
+        if not match:
+            err(f"{rel_path}: missing rule block for '{selector}'")
+            continue
+        body = match.group(1)
+        if not re.search(r"(?m)^\s*border-radius\s*:", body):
+            err(f"{rel_path}: '{selector}' must keep border-radius so logo corners stay rounded")
+        if re.search(r"(?m)^\s*(?:width|height)\s*:\s*100%\s*;", body):
+            err(
+                f"{rel_path}: '{selector}' must not set width/height to 100% "
+                "(letterboxes logos inside the rectangular stage and breaks border-radius rounding; "
+                "parent stage already reserves height/aspect-ratio for zero CLS)"
+            )
+        if not re.search(r"(?m)^\s*width\s*:\s*auto\s*;", body) or not re.search(
+            r"(?m)^\s*height\s*:\s*auto\s*;", body
+        ):
+            err(
+                f"{rel_path}: '{selector}' must keep 'width: auto;' and 'height: auto;' "
+                "so the img box shrink-wraps the logo and border-radius clips the real corners"
+            )
+
+
 def main() -> int:
     validate_event_yaml()
     validate_badges()
@@ -345,6 +380,7 @@ def main() -> int:
     exhibitor_count, sponsor_only_count = validate_exhibitors()
     validate_assets()
     validate_stale_counts(exhibitor_count)
+    validate_css_invariants()
 
     if sponsor_only_count:
         print(f"TTGX site validation complete ({exhibitor_count} exhibitors checked, {sponsor_only_count} sponsor-only).")
