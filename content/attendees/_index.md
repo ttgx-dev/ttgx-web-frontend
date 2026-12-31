@@ -24,7 +24,7 @@ Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [He
 {{< cards cols="3" >}}
   {{< card title="First-Timer & Solo Guide" subtitle="How to jump into games, use the 1,000+ library, and meet fellow gamers." icon="book-open" link="/first-time-guide/" >}}
   {{< card title="Accessibility & Inclusion" subtitle="Free Companion/PCA badges, seated ADA check-in, and our inclusion standards." icon="heart" link="/accessibility/" >}}
-  {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
+  {{< card title="Join Our Discord" subtitle="Chat about games, coordinate carpools, and find pickup groups." icon="discord" link="https://discord.gg/CGdbk6S8j4" >}}
 {{< /cards >}}
 
 {{< quick-jump >}}

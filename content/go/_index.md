@@ -18,7 +18,7 @@ Badges start at **\$22.38** for 1-day or **\$54.46** for all 3 days (mandatory T
 {{< cards cols="2" >}}
   {{< card title="Save Apr 16-18 to Calendar" subtitle="Download a calendar invite for the full convention weekend." icon="calendar" link="/calendar/ttgx-2027.ics" >}}
   {{< card title="Buy Badges" subtitle="From $22.38 for 1-day or $54.46 for 3-Day Base (fees included)." icon="ticket" link="/#badges" >}}
-  {{< card title="Join Our Discord" subtitle="Meet local gamers, ask questions, and find pickup groups." icon="discord" link="https://discord.gg/TGdS4Sff" >}}
+  {{< card title="Join Our Discord" subtitle="Meet local gamers, ask questions, and find pickup groups." icon="discord" link="https://discord.gg/CGdbk6S8j4" >}}
   {{< card title="Browse Exhibitors" subtitle="See all {exhibitor_count} publishers, designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
   {{< card title="Hotel, Hours & Parking" subtitle="$145/night connected Embassy Suites, free breakfast, and venue hours." icon="office-building" link="/attendees/#travel-and-hotel" >}}
   {{< card title="Explore Full Website" subtitle="Head back to the TTGX homepage for FAQs and giveaways." icon="home" link="/" >}}

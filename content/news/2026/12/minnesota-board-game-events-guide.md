@@ -57,7 +57,7 @@ Between conventions, local groups and shops run recurring board game events arou
 - **Local game stores:** Friendly local game stores across the metro and state host weekly open board game nights, learn-to-play demos, and tournaments.
 
 ## First-Time Tips
-If you haven't been to a Minnesota board game convention before, don't stress about knowing every rule ahead of time. Learn-to-Play events and publisher demo booths are built for teaching from scratch, and it's worth leaving a few open blocks in your schedule so you aren't sprinting between tables all weekend. Bring comfortable shoes and a refillable water bottle, and feel free to hop into the [TTGX Discord](https://discord.gg/TGdS4Sff) if you want to meet local gamers or find a table before April.
+If you haven't been to a Minnesota board game convention before, don't stress about knowing every rule ahead of time. Learn-to-Play events and publisher demo booths are built for teaching from scratch, and it's worth leaving a few open blocks in your schedule so you aren't sprinting between tables all weekend. Bring comfortable shoes and a refillable water bottle, and feel free to hop into the [TTGX Discord](https://discord.gg/CGdbk6S8j4) if you want to meet local gamers or find a table before April.
 
 ## Frequently Asked Questions
 
