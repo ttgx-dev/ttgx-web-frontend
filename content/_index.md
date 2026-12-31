@@ -26,7 +26,7 @@ faqs:
 
 {{< asset-image image="images/banner-wide.webp" alt="Exhibitor board games featured at Twin Cities Tabletop Games Expo, including Spy Alley, Planet Unknown, Witches' Quarrel, NecroMansters, Sprocketforge, Lost Ruins of Arnak, River of Gold, Earthborne Rangers, and Lunar Rush" fetchpriority="high" >}}
 
-{{< hero-actions tertiaryText="Keep in Touch" tertiaryLink="/#keep-in-touch" >}}
+{{< hero-actions tertiaryText="Get Updates" tertiaryLink="/#get-updates" >}}
 
 {{< cards cols="3" >}}
   {{< card title="Exhibit Hall" subtitle="13,000 sq ft of publishers, indie designers, and creators." icon="shopping-bag" link="/exhibitors/" >}}
@@ -60,4 +60,4 @@ Interested in exhibiting or sponsoring? [Join the exhibitor waitlist](/exhibit/)
 
 {{< faq-list >}}
 
-{{< newsletter heading="Keep in Touch" id="keep-in-touch" aliasId="newsletter" showActions="true" >}}
+{{< newsletter heading="Get Updates" id="get-updates" aliasId="newsletter" showActions="true" >}}
