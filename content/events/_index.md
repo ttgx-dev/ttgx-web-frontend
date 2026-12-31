@@ -37,7 +37,7 @@ Three days of **scheduled board game events** join our 13,000 sq ft [exhibit hal
 Every TTGX badge includes open-play tables and unlimited access to our **1,000+ game library** during all Open Play hours (**Fri 12 PM-12 AM**, **Sat 8 AM-12 AM**, **Sun 8 AM-4 PM**). Just grab a game at the desk and return it before closing each night.
 
 {{< cards cols="1" >}}
-  {{< card title="Browse the 1,000+ Game Library" subtitle="Preview the 1,000+ game collection on BoardGameGeek (hosted under the 2D Con Tabletop Library list)." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
+  {{< card title="Browse the 1,000+ Game Library" subtitle="Powered By 2D Con. Preview the full collection on BoardGameGeek." icon="external-link" link="https://boardgamegeek.com/collection/user/Tabletop2DCon" >}}
 {{< /cards >}}
 
 ## How Tabletop.Events Works {#how-to-register}

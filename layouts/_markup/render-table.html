@@ -1,9 +1,7 @@
 {{- $tableIdx := add (.Page.Store.Get "ttgxTableIdx" | default 0) 1 -}}
 {{- .Page.Store.Set "ttgxTableIdx" $tableIdx -}}
 {{- $tableLabel := "Data table" -}}
-{{- $colCount := 0 -}}
 {{- if gt (len .THead) 0 -}}
-  {{- $colCount = len (index .THead 0) -}}
   {{- $headers := slice -}}
   {{- range (index .THead 0) -}}
     {{- $h := .Text | plainify | strings.TrimSpace -}}
@@ -13,9 +11,6 @@
     {{- $tableLabel = printf "Table %d: %s" $tableIdx (delimit (first 2 $headers) ", ") -}}
   {{- end -}}
 {{- end -}}
-{{- if ge $colCount 4 }}
-<p class="ttgx-table-hint" aria-hidden="true">Swipe table sideways to see all columns</p>
-{{- end }}
 <div class="ttgx-table-wrap" tabindex="0" role="region" aria-label="{{ $tableLabel }}">
   <table class="ttgx-table"
     {{- range $k, $v := .Attributes }}

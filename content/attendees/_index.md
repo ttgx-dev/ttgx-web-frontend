@@ -52,7 +52,7 @@ The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room 
 
 ### Making a Weekend Trip?
 
-Coming in from out of town or driving from a neighboring state? The Heritage Center holds up to {{< event "stats.venueCapacity" >}} attendees right in the Minneapolis area (Brooklyn Center), about 25 minutes from MSP Airport. Rideshare or a rental car is the easiest way in from the airport. Our connected Embassy Suites block is \$145/night with \$0 resort fee, free made-to-order breakfast, free parking, and 72-hour cancellation, and TTGX badges are refundable with no TTGX fee (initial Tabletop.Events fees are non-refundable) through **April 15, 2027**.
+Coming in from out of town or driving from a neighboring state? The Heritage Center in Brooklyn Center, MN is about 25 minutes from MSP Airport, and rideshare or a rental car is the easiest way in from the airport. Our connected Embassy Suites block is \$145/night with \$0 resort fee, free made-to-order breakfast, free parking, and 72-hour cancellation, and TTGX badges are refundable with no TTGX fee (initial Tabletop.Events fees are non-refundable) through **April 15, 2027**.
 
 {{< cards cols="2" >}}
   {{< card title="Book Embassy Suites ($145/night)" subtitle="Group code CES90K · Book by March 17, 2027 at noon CT · Zero resort fee." icon="office-building" link="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" >}}
