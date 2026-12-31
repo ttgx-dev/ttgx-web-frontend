@@ -47,7 +47,7 @@ Exhibitors may not assign, sublet, or share any portion of their booth without p
 
 ## 7. Cancellation and Refunds
 
-All cancellations must be submitted to Show Management in writing by emailing [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com). Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027). Eligible booth refunds carry **no TTGX refund fee**, though **Tabletop.Events (TTE) fees paid at initial checkout are non-refundable**.
+All cancellations must be submitted to Show Management in writing by emailing [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com). Cancellation timing is based on the first official day of TTGX (Friday, April 16, 2027). Eligible booth refunds carry **no TTGX refund fee**, though **Tabletop.Events (TTE) fees paid at initial checkout are non-refundable**.
 
 - On or before January 15, 2027 (>90 days prior): full booth fee refunded with no TTGX refund fee (initial Tabletop.Events fees are non-refundable).
 - January 16, 2027 through February 15, 2027 (90-60 days prior): 50% cancellation fee (TTGX retains 50% of booth fees; initial Tabletop.Events fees are non-refundable).
@@ -90,7 +90,7 @@ Exhibitors may promote and distribute materials only within their booth. No hand
 
 ## 13. Exhibitor Promotion and Publicity
 
-TTGX may use exhibitor-submitted name, logo, and bio to promote TTGX and the exhibitor's participation on TTGX's website and social media. To opt out of public listings, email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).
+TTGX may use exhibitor-submitted name, logo, and bio to promote TTGX and the exhibitor's participation on TTGX's website and social media. To opt out of public listings, email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com).
 
 ## 14. Prohibited Items and Family-Friendly Standards
 
@@ -105,7 +105,7 @@ Outside food and beverages are not permitted in the Exhibit Hall unless explicit
 
 ## 16. Taxes and Minnesota Form ST19
 
-Exhibitors are responsible for all applicable city, county, state, and federal taxes related to sales or promotional activity at TTGX. Under Minnesota law (Minn. Stat. § 297A.87), **every exhibitor must provide a completed Minnesota Operator Certificate of Compliance (Form ST19)** to TTGX prior to move-in. Please email your completed ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (printed backup forms will also be available at Friday check-in). Exhibitors who do not provide Form ST19 will not be permitted to set up.
+Exhibitors are responsible for all applicable city, county, state, and federal taxes related to sales or promotional activity at TTGX. Under Minnesota law (Minn. Stat. § 297A.87), **every exhibitor must provide a completed Minnesota Operator Certificate of Compliance (Form ST19)** to TTGX prior to move-in. Please email your completed ST19 PDF to [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) by **March 15, 2027** (printed backup forms will also be available at Friday check-in). Exhibitors who do not provide Form ST19 will not be permitted to set up.
 
 ## 17. Indemnification and Limitation of Liability
 
@@ -128,4 +128,4 @@ TTGX may update these Exhibitor Rules & Policies from time to time to address op
 | 1.2 | 8/10/2026 | Added AI artwork and counterfeit product clauses to Section 14 (Prohibited Items and Family-Friendly Standards) and added Section 19 (Policy Updates) to address future changes to the rules. |
 | 1.3 | 12/2026 | Migrated to ttgexpo.com; added Minnesota Form ST19 submission workflow and deadline, cancellation email address (organizers@ttgexpo.com), and utility drop details. |
 | 1.4 | 12/29/2026 | Clarified in Section 7 that eligible booth refunds carry no TTGX refund fee and that initial Tabletop.Events fees are non-refundable. |
-| 1.5 | 12/31/2026 | Clarified 3-Day Base badge pricing for additional exhibitor badges in Section 5, and standardized formatting. |
+| 1.5 | 12/31/2026 | Clarified 3-Day Base badge pricing for additional exhibitor badges in Section 5, standardized exhibitor email contacts on exhibitors@ttgexpo.com, and standardized formatting. |

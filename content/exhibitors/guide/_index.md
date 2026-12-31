@@ -5,16 +5,16 @@ description: "TTGX 2027 exhibitor checklist: booth selection, March 15 Form ST19
 toc: false
 ---
 
-Welcome to **TTGX 2027**! This quick-reference operations guide covers what confirmed exhibitors need for the weekend at the **Heritage Center of Brooklyn Center** (6155 Earle Brown Dr, Brooklyn Center, MN 55430). Questions? Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).
+Welcome to **TTGX 2027**! This quick-reference operations guide covers what confirmed exhibitors need for the weekend at the **Heritage Center of Brooklyn Center** (6155 Earle Brown Dr, Brooklyn Center, MN 55430). Questions? Email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com).
 
 ## Key 2027 Exhibitor Dates
 
 | Milestone | Date & Time | Action Needed |
 | :--- | :--- | :--- |
 | **Booth Selection Event** | **February 2027** *(date emailed)* | Select your booth location within your booth type (sponsors select first within deposit group) |
-| **Minnesota Form ST19 Due** | **March 15, 2027** | Email completed MN Form ST19 PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) *(required before setup)* |
+| **Minnesota Form ST19 Due** | **March 15, 2027** | Email completed MN Form ST19 PDF to [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) *(required before setup)* |
 | **Shipping Arrangements Due** | **March 16, 2027** *(1 month prior)* | Email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) to arrange any shipping you require |
-| **Shared Booth Requests Due** | **March 17, 2027** *(30 days prior)* | Email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com) for written approval of any booth-sharing partner |
+| **Shared Booth Requests Due** | **March 17, 2027** *(30 days prior)* | Email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) for written approval of any booth-sharing partner |
 | **Hotel Block Cutoff (CES90K)** | **March 17, 2027 · 12:00 PM CT** | Reserve connected Embassy Suites at \$145/night (\$0 resort fee, free parking, and free made-to-order breakfast). *Coming from out of town? Consider arriving **Thursday, April 15** ahead of Friday 6:00 AM move-in.* |
 | **Move-In & Setup** | **Friday, April 16 · 6:00 AM-12:00 PM** | Check in by **10:00 AM**, show-ready by **11:45 AM** |
 | **Move-Out & Teardown** | **Sunday, April 18 · 4:00 PM-10:00 PM** | No packing or teardown before **4:00 PM** |

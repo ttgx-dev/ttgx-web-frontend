@@ -76,7 +76,7 @@ menu:
       url: /partners/
       params:
         type: link
-    - name: Volunteers & Staff
+    - name: Volunteers
       parent: Get Involved
       weight: 5
       url: /volunteers/

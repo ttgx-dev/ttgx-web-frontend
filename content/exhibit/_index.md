@@ -39,6 +39,6 @@ Contracted booth space includes **pipe & drape** (via Cenaiko Expo Inc.).
 
 ## Mandatory Minnesota Form ST19 & Exhibitor Rules
 
-Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** before move-in. Email your PDF to [contact@ttgexpo.com](mailto:contact@ttgexpo.com) by **March 15, 2027** (backup copies available at Friday check-in). Generative AI images and counterfeit or bootleg merchandise are prohibited in the Exhibit Hall.
+Under Minnesota law (Minn. Stat. § 297A.87), every exhibitor must submit a completed **Minnesota Operator Certificate of Compliance (Form ST19)** before move-in. Email your PDF to [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com) by **March 15, 2027** (backup copies available at Friday check-in). Generative AI images and counterfeit or bootleg merchandise are prohibited in the Exhibit Hall.
 
-Read our [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accepted Exhibitor Ops Guide](/exhibitors/guide/), or printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing). You can also check out our [2027 Sponsorship Packages](/sponsors/) or email [organizers@ttgexpo.com](mailto:organizers@ttgexpo.com).
+Read our [Exhibitor Rules & Policies](/policies/exhibitor-rules/), [Accepted Exhibitor Ops Guide](/exhibitors/guide/), or printable [Exhibitor Info Packet (PDF)](https://drive.google.com/file/d/1XcDB8hKnJtRMbCNQHNqaynUMpMGEvd0Q/view?usp=sharing). You can also check out our [2027 Sponsorship Packages](/sponsors/) or email [exhibitors@ttgexpo.com](mailto:exhibitors@ttgexpo.com).

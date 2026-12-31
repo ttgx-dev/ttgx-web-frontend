@@ -5,6 +5,7 @@ organizerName: Trove Expo Group, LLC
 email: contact@ttgexpo.com
 organizersEmail: organizers@ttgexpo.com
 eventsEmail: events@ttgexpo.com
+exhibitorsEmail: exhibitors@ttgexpo.com
 
 # Lifecycle phase state machine:
 # early_bird | regular_sales | schedule_preview | reg_early | reg_open | kbyg_week | live_onsite | post_con
