@@ -70,11 +70,11 @@
 
 .ttgx-exhibitor-mosaic__stage img {
     border-radius: var(--ttgx-radius-sm);
-    height: auto;
+    height: 100%;
     max-height: 100%;
     max-width: 100%;
     object-fit: contain;
-    width: auto;
+    width: 100%;
 }
 
 .ttgx-exhibitor-mosaic__caption {
