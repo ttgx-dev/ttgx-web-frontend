@@ -6,7 +6,39 @@
     flex-wrap: wrap;
     gap: 0.85rem;
     justify-content: center;
-    margin: 1.35rem 0 1.5rem;
+    margin: 1.35rem 0 0.75rem;
+}
+
+.ttgx-hero-subactions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.65rem;
+    justify-content: center;
+    margin: 0 0 1.25rem;
+}
+
+.ttgx-hero-subactions__link {
+    align-items: center;
+    color: var(--ttgx-brand-primary);
+    display: inline-flex;
+    font-size: 0.9rem;
+    font-weight: 700;
+    min-height: 2.75rem;
+    padding: 0.25rem 0.15rem;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    transition: color 150ms ease;
+}
+
+.ttgx-hero-subactions__link:hover {
+    color: var(--ttgx-brand-primary-hover);
+}
+
+.ttgx-hero-subactions__sep {
+    color: var(--ttgx-text-muted);
+    font-weight: 700;
+    user-select: none;
 }
 
 .ttgx-hero-btn {
