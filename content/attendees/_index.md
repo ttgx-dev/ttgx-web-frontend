@@ -38,7 +38,7 @@ Badges & Policies | #badge-options-and-policies
 
 | Area | Friday, Apr 16 | Saturday, Apr 17 | Sunday, Apr 18 |
 | :--- | :--- | :--- | :--- |
-| **Registration & Badge Pickup (Will Call)** | **10:00 AM**-12:00 AM | 8:00 AM-12:00 AM | 8:00 AM-4:00 PM |
+| **Registration & Badge Pickup (Will Call)** | 10:00 AM-12:00 AM | 8:00 AM-12:00 AM | 8:00 AM-4:00 PM |
 | **Open Gaming & 1,000+ Game Library** | 12:00 PM-12:00 AM | 8:00 AM-12:00 AM | 8:00 AM-4:00 PM |
 | **Exhibit Hall** | 12:00 PM-6:00 PM | 10:00 AM-6:00 PM | 10:00 AM-4:00 PM |
 
@@ -67,11 +67,13 @@ Coming in from out of town or driving from a neighboring state? The Heritage Cen
 
 ## Food, Concessions & Nearby Brooklyn Center Dining {#dining}
 
-Heritage Center concessions plan **3-hour lunch and dinner blocks** daily (hours TBA), and **parking-lot food trucks** will supplement breakfast, lunch, dinner, and evening dining (lineup TBA, targeting **2 savory and 1 sweets/drinks truck**). Embassy Suites includes free made-to-order breakfast, coffee and bagels are 3-5 minutes away, and your badge gives you unlimited re-entry.
+Heritage Center concessions plan **3-hour lunch and dinner blocks** daily (hours TBA), and **parking-lot food trucks** will supplement breakfast, lunch, dinner, and evening dining (lineup TBA, targeting **2 savory and 1 sweets/drinks truck**).
+
+Your badge gives you unlimited re-entry, so you can step out for nearby food or coffee anytime.
 
 Refillable water bottles are welcome. General outside food is restricted by the venue, though **outside food for medical needs (such as diabetes), severe allergies, and infant formula or food is permitted**. Email [contact@ttgexpo.com](mailto:contact@ttgexpo.com) ahead of time if you'd like us to coordinate anything specific with Heritage Center staff.
 
-### Nearby Restaurants, Coffee & Groceries
+### Nearby Restaurants & Coffee
 
 *Drive and walk times are approximate from the Heritage Center, ordered from closest to farthest. Hours can change, so double-check before heading over.*
 
@@ -89,8 +91,6 @@ Refillable water bottles are welcome. General outside food is restricted by the 
 | **Pollo Campero** | ~4 min | ~26 min | Chicken fast-casual: grilled or fried chicken, empanadas, plantains |
 | **Que Viet Village House III** | ~5 min | ~28 min | Vietnamese: classic dishes, giant egg rolls on a stick |
 | **Starbucks** | ~5 min | ~30 min | Coffee shop: espresso drinks, coffee, light breakfast |
-| **Sun Foods SuperMarket** | ~5 min | ~30 min | Grocery and deli: full supermarket, hot deli, snacks |
-| **Cub Foods** | ~5 min | ~32 min | Grocery store: full supermarket, bakery, grab-and-go items |
 
 ## Accessibility, Families & Service Animals {#accessibility-and-family-information}
 
