@@ -1,6 +1,13 @@
 {{- $event := site.Data.event -}}
+{{- $isPostSchedule := not (or (eq $event.phase "early_bird") (eq $event.phase "regular_sales")) -}}
 {{- $heading := .Get "heading" | default "TTGX Newsletter" -}}
 {{- $body := .Get "body" | default (printf "We send a monthly email with TTGX news and updates as we get closer to April. Join %s local gamers on the list." $event.stats.newsletterSubscribers) -}}
+{{- if and $isPostSchedule (.Get "postScheduleHeading") -}}
+  {{- $heading = .Get "postScheduleHeading" -}}
+{{- end -}}
+{{- if and $isPostSchedule (.Get "postScheduleBody") -}}
+  {{- $body = .Get "postScheduleBody" -}}
+{{- end -}}
 {{- $disclaimer := .Get "disclaimer" | default "" -}}
 {{- $id := printf "ttgx-newsletter-%s-%d" (anchorize $heading) .Ordinal -}}
 {{- $sectionId := "newsletter" -}}

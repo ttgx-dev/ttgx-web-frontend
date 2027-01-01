@@ -1,7 +1,7 @@
 ---
 title: Attendees
 seoTitle: "Attendee Guide: Hours, Hotel & Dining - TTGX 2027"
-description: "Plan your TTGX 2027 visit in Brooklyn Center, MN: badge prices, hours, free parking, $145 Embassy Suites hotel block, nearby dining, accessibility, and policies."
+description: "Plan your TTGX 2027 visit in Brooklyn Center, MN: badge prices, hours, free parking, {hotel_block_desc}, nearby dining, accessibility, and policies."
 toc: false
 type: blog
 faqs:
@@ -16,7 +16,7 @@ faqs:
   - q: What is the badge refund and transfer policy?
     a: Badges and pre-ordered merch are refundable with no TTGX refund fee (initial Tabletop.Events fees are non-refundable), and badges are transferable to another attendee through April 15, 2027 at 11:59 PM CT. We also offer an Illness Exception if you fall sick before badge pickup.
   - q: Is there a hotel connected to the venue and does it charge a resort fee?
-    a: Yes. The connected Embassy Suites by Hilton Minneapolis North offers a TTGX room block at $145/night with $0 resort fee, free parking, and free made-to-order breakfast. Book by March 17, 2027 at 12:00 PM CT using code CES90K.
+    a: "{hotel_block_attendee_faq}"
 ---
 
 Twin Cities Tabletop Games Expo (**TTGX**) runs **April 16-18, 2027** at the [Heritage Center of Brooklyn Center](https://heritagecenter.mn/) (6155 Earle Brown Dr, Brooklyn Center, MN 55430), just north of downtown Minneapolis. Visit [{{< exhibitor-count >}} exhibitors](/exhibitors/) in our 13,000 sq ft exhibit hall, play from our [1,000+ game library](/events/#game-library) (included with admission), and join [scheduled board game events](/events/) (Learn-to-Plays, tournaments, and TTRPGs) plus [\$1,500 in board game giveaways](/news/2026/09/monthly-giveaway/).
@@ -48,16 +48,13 @@ Arrive early Friday to grab your badge and merch before doors open. Walk-up badg
 
 The Heritage Center sits right off I-94/I-694, ~**25 minutes from MSP Airport**, with **free uncovered parking** around the main entrance. Metro Transit stops at Brooklyn Center Transit Center Gate I (~12-minute walk), and **Metro Mobility drops off directly at the main entrance**.
 
-The connected **Embassy Suites by Hilton Minneapolis North** offers a TTGX room block at **\$145/night** with **\$0 resort fee**, **free parking**, and **free made-to-order breakfast**. Book with group code **`CES90K`** by **March 17, 2027 at 12:00 PM CT** (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation, Thursday/Sunday shoulder nights at standard rates). For specific ADA room features (such as roll-in showers), call the front desk at **(763) 560-2700** after booking. The [Fairfield by Marriott Inn & Suites Minneapolis North](https://maps.app.goo.gl/KjrzeJjicyUUny9Z6) is directly across the street.
+{{< hotel-block part="intro" >}}
 
 ### Making a Weekend Trip?
 
-Coming in from out of town or driving from a neighboring state? The Heritage Center in Brooklyn Center, MN is about 25 minutes from MSP Airport, and rideshare or a rental car is the easiest way in from the airport. Our connected Embassy Suites block is \$145/night with \$0 resort fee, free made-to-order breakfast, free parking, and 72-hour cancellation, and TTGX badges are refundable with no TTGX fee (initial Tabletop.Events fees are non-refundable) through **April 15, 2027**.
+Coming in from out of town or driving from a neighboring state? The Heritage Center in Brooklyn Center, MN is about 25 minutes from MSP Airport, and rideshare or a rental car is the easiest way in from the airport. The connected Embassy Suites offers \$0 resort fee, free made-to-order breakfast, and free parking, and TTGX badges are refundable with no TTGX fee (initial Tabletop.Events fees are non-refundable) through **April 15, 2027**.
 
-{{< cards cols="2" >}}
-  {{< card title="Book Embassy Suites ($145/night)" subtitle="Group code CES90K · Book by March 17, 2027 at noon CT · Zero resort fee." icon="office-building" link="https://www.hilton.com/en/book/reservation/deeplink/?ctyhocn=MSPBRES&groupCode=CES90K&arrivaldate=2027-04-16&departuredate=2027-04-18&cid=OM,WW,HILTONLINK,EN,DirectLink&fromId=HILTONLINKDIRECT" >}}
-  {{< card title="Get Driving Directions" subtitle="Heritage Center of Brooklyn Center · 6155 Earle Brown Dr, Brooklyn Center, MN 55430." icon="location-marker" link="https://maps.app.goo.gl/MMPdb53cTw2jywzT9" >}}
-{{< /cards >}}
+{{< hotel-block part="cards" >}}
 
 {{< venue-gallery >}}
 

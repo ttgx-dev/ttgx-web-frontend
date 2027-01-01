@@ -22,7 +22,7 @@
   {{- if $line -}}
     {{- $parts := split $line "|" -}}
     {{- if lt (len $parts) 2 -}}
-      {{- errorf "game-showcase shortcode line %q must be 'exhibitor-slug | Game Title [| Meta]'" $line -}}
+      {{- errorf "game-showcase shortcode line %q must be 'exhibitor-slug | Game Title [| Meta [| Image Path]]'" $line -}}
     {{- end -}}
     {{- $slug := strings.TrimSpace (index $parts 0) -}}
     {{- $gameTitle := strings.TrimSpace (index $parts 1) -}}
@@ -30,16 +30,25 @@
     {{- if ge (len $parts) 3 -}}
       {{- $meta = strings.TrimSpace (index $parts 2) -}}
     {{- end -}}
+    {{- $imageOverride := "" -}}
+    {{- if ge (len $parts) 4 -}}
+      {{- $imageOverride = strings.TrimSpace (index $parts 3) -}}
+    {{- end -}}
     {{- $exMatches := where $allExhibitors "slug" $slug -}}
     {{- if not $exMatches -}}
       {{- errorf "game-showcase shortcode references unknown exhibitor slug %q" $slug -}}
     {{- end -}}
     {{- $ex := index $exMatches 0 -}}
-    {{- $gameMatches := where ($ex.games | default (slice)) "title" $gameTitle -}}
-    {{- if not $gameMatches -}}
-      {{- errorf "game-showcase shortcode could not find game %q under exhibitor %q" $gameTitle $slug -}}
+    {{- $game := dict -}}
+    {{- if $imageOverride -}}
+      {{- $game = dict "title" $gameTitle "image" $imageOverride -}}
+    {{- else -}}
+      {{- $gameMatches := where ($ex.games | default (slice)) "title" $gameTitle -}}
+      {{- if not $gameMatches -}}
+        {{- errorf "game-showcase shortcode could not find game %q under exhibitor %q" $gameTitle $slug -}}
+      {{- end -}}
+      {{- $game = index $gameMatches 0 -}}
     {{- end -}}
-    {{- $game := index $gameMatches 0 -}}
     {{- $source := resources.Get $game.image -}}
     {{- if not $source -}}
       {{- errorf "game-showcase game %q references missing image %q" $game.title $game.image -}}

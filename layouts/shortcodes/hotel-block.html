@@ -1,0 +1,33 @@
+{{- $event := site.Data.event -}}
+{{- $isOpen := ne $event.hotel.blockOpen false -}}
+{{- $part := .Get "part" | default "all" -}}
+{{- $hotelUrl := $event.links.hotel -}}
+{{- if not $isOpen -}}
+  {{- $hotelUrl = replace $hotelUrl "&groupCode=CES90K" "" -}}
+{{- end -}}
+
+{{- if or (eq $part "all") (eq $part "intro") -}}
+  {{- if $isOpen }}
+<p>The connected <strong>{{ $event.hotel.name }}</strong> offers a TTGX room block at <strong>{{ $event.hotel.rate }}</strong> with <strong>$0 resort fee</strong>, <strong>free parking</strong>, and <strong>free made-to-order breakfast</strong>. Book with group code <strong><code>{{ $event.hotel.groupCode }}</code></strong> by <strong>{{ $event.hotel.cutoffDate }} at {{ $event.hotel.cutoffTime }}</strong> (check-in 3:00 PM, check-out 12:00 PM, 72-hour cancellation, Thursday/Sunday shoulder nights at standard rates). For specific ADA room features (such as roll-in showers), call the front desk at <strong>{{ $event.hotel.phone }}</strong> after booking. The <a href="https://maps.app.goo.gl/KjrzeJjicyUUny9Z6" target="_blank" rel="noopener">Fairfield by Marriott Inn &amp; Suites Minneapolis North<span class="hx:sr-only"> (opens in a new tab)</span></a> is directly across the street.</p>
+  {{- else }}
+<p>The connected <strong>{{ $event.hotel.name }}</strong> TTGX discounted room block closed on <strong>{{ $event.hotel.cutoffDate }}</strong>, and rooms are now booked at standard hotel rates. The hotel still includes <strong>$0 resort fee</strong>, <strong>free parking</strong>, and <strong>free made-to-order breakfast</strong> (check-in 3:00 PM, check-out 12:00 PM). For specific ADA room features (such as roll-in showers), call the front desk at <strong>{{ $event.hotel.phone }}</strong> after booking. The <a href="https://maps.app.goo.gl/KjrzeJjicyUUny9Z6" target="_blank" rel="noopener">Fairfield by Marriott Inn &amp; Suites Minneapolis North<span class="hx:sr-only"> (opens in a new tab)</span></a> is directly across the street.</p>
+  {{- end -}}
+{{- end -}}
+
+{{- if or (eq $part "all") (eq $part "cards") -}}
+  {{- $cardTitle := cond $isOpen (printf "Book Embassy Suites (%s)" $event.hotel.rate) "Book Embassy Suites" -}}
+  {{- $cardSubtitle := cond $isOpen (printf "Group code %s · Book by %s at noon CT · Zero resort fee." $event.hotel.groupCode $event.hotel.cutoffDate) "Standard hotel rates apply (block closed Mar 17) · Zero resort fee." -}}
+  {{- $card1 := partial "shortcodes/card" (dict
+    "title" $cardTitle
+    "subtitle" $cardSubtitle
+    "icon" "office-building"
+    "link" $hotelUrl
+  ) -}}
+  {{- $card2 := partial "shortcodes/card" (dict
+    "title" "Get Driving Directions"
+    "subtitle" (printf "%s · %s, %s, %s %s." $event.venue.name $event.venue.street $event.venue.city $event.venue.state $event.venue.zip)
+    "icon" "location-marker"
+    "link" $event.links.directions
+  ) -}}
+  {{- partial "shortcodes/cards" (dict "cols" 2 "content" (printf "%s\n%s" $card1 $card2)) -}}
+{{- end -}}

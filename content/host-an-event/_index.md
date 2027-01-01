@@ -1,7 +1,7 @@
 ---
 title: Host an Event
 seoTitle: Host a Board Game Event or TTRPG (GM Guide) | TTGX 2027
-description: "Run board games, Learn-to-Plays, tournaments, or TTRPGs at TTGX 2027 in Brooklyn Center, MN. Earn a 3-Day Base badge refund at 32 player-hours. Early close Jan 22."
+description: "Run board games, Learn-to-Plays, tournaments, or TTRPGs at TTGX 2027 in Brooklyn Center, MN. Earn a 3-Day Base badge refund at 32 player-hours. {host_close_short}"
 toc: false
 type: blog
 faqs:
@@ -17,7 +17,7 @@ faqs:
 
 Run a board game, Learn-to-Play, tournament, or TTRPG at **TTGX 2027 (April 16-18, 2027)** at the Heritage Center of Brooklyn Center. Individual gamers, publishers, local clubs, and TTRPG Game Masters are all welcome to propose sessions (subject to approval). No badge is required to submit, though you will need a valid badge to attend.
 
-{{< hextra/hero-button text="Submit an Event on Tabletop.Events" link="https://tabletop.events/conventions/twin-cities-tabletop-games-expo/submit-events" >}}
+{{< host-submissions mode="cta" >}}
 
 ## Earn a Badge Refund (32 Player-Hours)
 

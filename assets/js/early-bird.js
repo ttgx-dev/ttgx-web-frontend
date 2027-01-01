@@ -35,7 +35,7 @@
       el.hidden = true;
     });
 
-    document.querySelectorAll('[data-banner-key="early-bird-dec-2026"]').forEach(function (el) {
+    document.querySelectorAll("[data-early-bird-banner-deadline]").forEach(function (el) {
       el.hidden = true;
       document.documentElement.classList.add("hextra-banner-hidden");
       document.documentElement.style.setProperty("--hextra-banner-height", "0px");
