@@ -1,0 +1,30 @@
+{{- $event := site.Data.event -}}
+{{- $status := $event.schedule.hostSubmissions | default "early_open" -}}
+{{- $mode := .Get "mode" | default "cta" -}}
+
+{{- if eq $mode "events-note" -}}
+  {{- if eq $status "closed" -}}
+    Event submissions for TTGX 2027 closed on <strong>March 19, 2027</strong>. Have a question about a submitted session? Email <a href="mailto:{{ $event.eventsEmail }}">{{ $event.eventsEmail }}</a>.
+  {{- else if eq $status "late_only" -}}
+    Early submissions closed <strong>{{ $event.schedule.earlyHostClose }}</strong>, and late submissions remain open through <strong>{{ $event.schedule.lateHostClose }}</strong> on a space-available basis.
+  {{- else -}}
+    Early submissions close <strong>{{ $event.schedule.earlyHostClose }}</strong> for guaranteed inclusion in the February 17 schedule preview.
+  {{- end -}}
+{{- else -}}
+  {{- if eq $status "closed" -}}
+<div class="ttgx-callout ttgx-callout--info" role="note">
+  <div class="ttgx-callout__body">
+    <p><strong>2027 event submissions are closed.</strong> The late submission window closed on {{ $event.schedule.lateHostClose }}. If you have a question about a submitted event, email <a href="mailto:{{ $event.eventsEmail }}">{{ $event.eventsEmail }}</a>.</p>
+  </div>
+</div>
+  {{- else -}}
+    {{- if eq $status "late_only" -}}
+<div class="ttgx-callout ttgx-callout--info" role="note">
+  <div class="ttgx-callout__body">
+    <p><strong>Early submissions closed {{ $event.schedule.earlyHostClose }}.</strong> Late event submissions remain open through <strong>{{ $event.schedule.lateHostClose }}</strong> and are scheduled on a space-available basis.</p>
+  </div>
+</div>
+    {{- end -}}
+<a href="{{ $event.links.submitEvents }}" class="not-prose ttgx-button-primary ttgx-hero-btn" target="_blank" rel="noopener">Submit an Event on Tabletop.Events<span class="hx:sr-only"> (opens in a new tab)</span></a>
+  {{- end -}}
+{{- end -}}

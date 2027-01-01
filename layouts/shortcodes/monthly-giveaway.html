@@ -1,0 +1,163 @@
+{{- $event := site.Data.event -}}
+{{- $giveaway := $event.giveaway -}}
+{{- $draws := $giveaway.monthlyDraws | default (slice) -}}
+{{- if not $draws -}}
+  {{- errorf "monthly-giveaway shortcode requires giveaway.monthlyDraws in data/event.yaml" -}}
+{{- end -}}
+{{- $active := $giveaway.active -}}
+{{- $currentTitle := "" -}}
+{{- if $active -}}
+  {{- $currentTitle = $giveaway.currentGiveaway | default "" -}}
+{{- end -}}
+{{- $allExhibitors := partial "exhibitors/all.html" (dict "includeSponsorsOnly" true) -}}
+
+<div class="ttgx-table-wrap" tabindex="0" role="region" aria-label="Monthly Drawings">
+  <table class="ttgx-table">
+    <thead>
+      <tr>
+        <th scope="col">Entry Period (Draw)</th>
+        <th scope="col">Prize</th>
+        <th scope="col">MSRP</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{- range $draws -}}
+        {{- $isCurrent := and $active (ne $currentTitle "") (eq .title $currentTitle) -}}
+        <tr>
+          <td>{{ if $isCurrent }}<strong>{{ .periodLabel }}</strong>{{ else }}{{ .periodLabel }}{{ end }}</td>
+          <td>{{ if $isCurrent }}<strong><em>{{ .title }}</em></strong>{{ else }}<em>{{ .title }}</em>{{ end }}</td>
+          <td>{{ if $isCurrent }}<strong>{{ .msrp }}</strong>{{ else }}{{ .msrp }}{{ end }}</td>
+        </tr>
+      {{- end -}}
+    </tbody>
+  </table>
+</div>
+
+{{- if not $active }}
+<div class="ttgx-callout ttgx-callout--info" role="note">
+  <div class="ttgx-callout__body">
+    <p><strong>All six monthly drawings are complete.</strong> Up next is the April 16, 2027 convention-wide drawing featuring 27 board game prizes below.</p>
+  </div>
+</div>
+{{- end -}}
+
+{{- $cards := slice -}}
+{{- range $draws -}}
+  {{- if or .exhibitorSlug .image -}}
+    {{- $publisher := .publisher | default "" -}}
+    {{- $link := .link | default "" -}}
+    {{- $external := eq .external true -}}
+    {{- $imagePath := .image | default "" -}}
+
+    {{- if .exhibitorSlug -}}
+      {{- $exMatches := where $allExhibitors "slug" .exhibitorSlug -}}
+      {{- if not $exMatches -}}
+        {{- errorf "monthly-giveaway shortcode references unknown exhibitor slug %q" .exhibitorSlug -}}
+      {{- end -}}
+      {{- $ex := index $exMatches 0 -}}
+      {{- if not $publisher -}}{{- $publisher = $ex.title -}}{{- end -}}
+      {{- if not $link -}}{{- $link = $ex.link -}}{{- end -}}
+      {{- if not $imagePath -}}
+        {{- $gameMatches := where ($ex.games | default (slice)) "title" .title -}}
+        {{- if not $gameMatches -}}
+          {{- errorf "monthly-giveaway shortcode could not find game %q under exhibitor %q" .title .exhibitorSlug -}}
+        {{- end -}}
+        {{- $imagePath = (index $gameMatches 0).image -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- if not $imagePath -}}
+      {{- errorf "monthly-giveaway entry %q is missing an image path" .title -}}
+    {{- end -}}
+    {{- $source := resources.Get $imagePath -}}
+    {{- if not $source -}}
+      {{- errorf "monthly-giveaway entry %q references missing image %q" .title $imagePath -}}
+    {{- end -}}
+
+    {{- $meta := .metaDate | default .month -}}
+    {{- if .msrp -}}
+      {{- $meta = printf "%s · %s MSRP" $meta .msrp -}}
+    {{- end -}}
+
+    {{- $cards = $cards | append (dict
+      "title" .title
+      "publisher" $publisher
+      "link" $link
+      "external" $external
+      "source" $source
+      "meta" $meta
+      "isCurrent" (and $active (ne $currentTitle "") (eq .title $currentTitle))
+    ) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $count := len $cards -}}
+{{- $window := 3 -}}
+{{- if lt $count $window -}}
+  {{- $window = $count -}}
+{{- end -}}
+{{- $start := sub $count $window -}}
+{{- if $active -}}
+  {{- $currentIdx := -1 -}}
+  {{- range $idx, $card := $cards -}}
+    {{- if $card.isCurrent -}}
+      {{- $currentIdx = $idx -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if ge $currentIdx 0 -}}
+    {{- $start = sub $currentIdx 1 -}}
+    {{- if lt $start 0 -}}
+      {{- $start = 0 -}}
+    {{- end -}}
+    {{- $maxStart := sub $count $window -}}
+    {{- if gt $start $maxStart -}}
+      {{- $start = $maxStart -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $visibleCards := first $window (after $start $cards) -}}
+{{- $hasExternal := false -}}
+{{- range $visibleCards -}}
+  {{- if .external -}}
+    {{- $hasExternal = true -}}
+  {{- end -}}
+{{- end -}}
+
+<p>{{ if $hasExternal }}Select a game below to visit its publisher's page:{{ else }}Select a game below to visit its publisher's TTGX exhibitor page:{{ end }}</p>
+
+<ul class="ttgx-prize-grid not-prose ttgx-prize-grid--cols-3" aria-label="Featured monthly giveaway prizes">
+  {{- range $visibleCards -}}
+    {{- $img400 := .source.Resize "400x q80 webp" | fingerprint -}}
+    {{- $img800 := .source.Resize "800x q80 webp" | fingerprint -}}
+    <li class="ttgx-prize-card{{ if .isCurrent }} ttgx-prize-card--current{{ end }}">
+      <div class="ttgx-prize-card__media">
+        <img
+          src="{{ $img800.RelPermalink }}"
+          srcset="{{ $img400.RelPermalink }} 400w, {{ $img800.RelPermalink }} 800w"
+          sizes="(max-width: 520px) 100vw, (max-width: 820px) 50vw, 360px"
+          alt=""
+          width="{{ $img800.Width }}"
+          height="{{ $img800.Height }}"
+          loading="eager"
+          decoding="async"
+          class="ttgx-prize-card__img"
+        />
+      </div>
+      <div class="ttgx-prize-card__body">
+        {{- if .isCurrent }}
+        <span class="ttgx-prize-card__badge">Current Draw</span>
+        {{- end }}
+        <a
+          class="ttgx-prize-card__link ttgx-stretched-link"
+          href="{{ .link }}"
+          {{- if .external }} target="_blank" rel="noopener"{{ end -}}
+        >{{ .title }}{{ if .external }}<span class="hx:sr-only"> ({{ .publisher }}, opens in a new tab)</span>{{ else }}<span class="hx:sr-only"> ({{ .publisher }})</span>{{ end }}</a>
+        <span class="ttgx-prize-card__publisher">{{ .publisher }}</span>
+        {{- with .meta }}
+        <span class="ttgx-prize-card__meta">{{ . }}</span>
+        {{- end }}
+      </div>
+    </li>
+  {{- end -}}
+</ul>

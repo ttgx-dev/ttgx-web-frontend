@@ -26,6 +26,7 @@ venue:
 
 hotel:
   name: Embassy Suites by Hilton Minneapolis North
+  blockOpen: true
   rate: "$145/night"
   taxRate: "Added at checkout"
   resortFee: "None ($0)"
@@ -51,7 +52,49 @@ giveaway:
   currentGiveawayMonth: January
   nextGiveaway: Lunar Rush
   nextGiveawayMonth: February
+  monthlyDraws:
+    - month: October
+      periodLabel: "Oct 2026 (Nov 1)"
+      metaDate: "Oct 2026"
+      title: "Squirrel Away"
+      msrp: "$30"
+    - month: November
+      periodLabel: "Nov 2026 (Dec 1)"
+      metaDate: "Nov 2026"
+      title: "Final Strike"
+      msrp: "$50"
+      exhibitorSlug: "looking-for-greatness-llc"
+    - month: December
+      periodLabel: "Dec 2026 (Jan 1)"
+      metaDate: "Dec 2026"
+      title: "Sprocketforge"
+      msrp: "$70"
+      exhibitorSlug: "sophisticated-cerberus-games"
+    - month: January
+      periodLabel: "Jan 2027 (Feb 1)"
+      metaDate: "Jan 2027"
+      title: "Planet Unknown"
+      msrp: "$80"
+      exhibitorSlug: "adams-apple-games"
+    - month: February
+      periodLabel: "Feb 2027 (Mar 1)"
+      metaDate: "Feb 2027"
+      title: "Lunar Rush"
+      msrp: "$85"
+      exhibitorSlug: "dead-alive-games"
+      image: "exhibitors/dead-alive-games/dead-alive-lunar-rush.png"
+    - month: March
+      periodLabel: "Mar 2027 (Apr 1)"
+      metaDate: "Mar 2027"
+      title: "Luthier"
+      msrp: "$130"
+      publisher: "Paverson Games"
+      link: "https://paversongames.com/"
+      external: true
+      image: "images/giveaways/paverson-games-luthier.jpg"
 schedule:
+  # Host submission state: early_open | late_only | closed
+  hostSubmissions: early_open
   published: February 17, 2027
   publishedTime: "7:00 PM CT"
   earlyRegistration: February 19, 2027
@@ -94,6 +137,8 @@ phases:
   reg_open:
     bannerKey: reg-open-feb-2027
     bannerMessage: "[Event registration is open! Hotel block closes Mar 17 at noon CT →](/events/)"
+    bannerKeyAfterHotelCutoff: reg-open-mar-2027
+    bannerMessageAfterHotelCutoff: "[Event registration is open! Grab your badge & reserve seats →](/events/)"
     mobileCtaText: Buy Badges
     mobileCtaLink: /#badges
     scheduleCallout: "Event registration is open now for all badgeholders on Tabletop.Events! Grab your badge and reserve seats for Learn-to-Plays, tournaments, and TTRPGs."

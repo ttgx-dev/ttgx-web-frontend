@@ -14,22 +14,7 @@ Every month leading up to Twin Cities Tabletop Games Expo (April 16-18, 2027), w
 
 The earlier you buy your badge, the more monthly drawings you are entered into automatically:
 
-| Entry Period (Draw) | Prize | MSRP |
-| --- | --- | --- |
-| Oct 2026 (Nov 1) | *Squirrel Away* | \$30 |
-| Nov 2026 (Dec 1) | *Final Strike* | \$50 |
-| Dec 2026 (Jan 1) | *Sprocketforge* | \$70 |
-| **Jan 2027 (Feb 1)** | ***Planet Unknown*** | **\$80** |
-| Feb 2027 (Mar 1) | *Lunar Rush* | \$85 |
-| Mar 2027 (Apr 1) | *Luthier* | \$130 |
-
-Select a game below to visit its publisher's TTGX exhibitor page:
-
-{{< game-showcase cols="3" label="Featured monthly giveaway prizes" highlightCurrent="true" eagerCount="3" >}}
-looking-for-greatness-llc | Final Strike | Nov 2026 · $50 MSRP
-sophisticated-cerberus-games | Sprocketforge | Dec 2026 · $70 MSRP
-adams-apple-games | Planet Unknown | Jan 2027 · $80 MSRP
-{{< /game-showcase >}}
+{{< monthly-giveaway >}}
 
 ## Convention-Wide Drawing
 

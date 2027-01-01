@@ -24,6 +24,15 @@
     Every badge purchase includes automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>), plus <strong>3-Day All-In</strong> unlocks early event registration on {{ $event.schedule.earlyRegistration }} at {{ $event.schedule.earlyRegistrationTime }}. Plans change? Badges are refundable with no TTGX fee through {{ $event.refund.deadline }}.
   </p>
 </aside>
+{{- else if and $event.giveaway.active (or (eq $event.phase "reg_early") (eq $event.phase "reg_open")) }}
+<aside class="ttgx-early-callout" aria-labelledby="ttgx-early-callout-heading">
+  <div class="ttgx-early-callout__header">
+    <h3 id="ttgx-early-callout-heading">{{ $event.giveaway.currentGiveawayMonth }} Giveaway &amp; Refund Flexibility</h3>
+  </div>
+  <p class="ttgx-early-callout__summary">
+    Every badge purchase includes automatic entry into {{ $event.giveaway.currentGiveawayMonth }}'s <em>{{ $event.giveaway.currentGiveaway }}</em> draw (<a href="/news/2026/09/monthly-giveaway/">prizes &amp; free entry</a>). Plans change? Badges are refundable with no TTGX fee through {{ $event.refund.deadline }}.
+  </p>
+</aside>
 {{- end }}
 
 <p class="ttgx-checkout-prep">Checkout runs on Tabletop.Events (your free account also handles event signup).</p>

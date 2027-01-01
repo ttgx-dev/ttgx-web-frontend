@@ -1,3 +1,25 @@
 {{- $text := . | default "" -}}
+{{- $event := site.Data.event -}}
 {{- $exhibitorCount := printf "%d+" (len (partial "exhibitors/all.html" site.Home)) -}}
-{{- return (replace $text "{exhibitor_count}" $exhibitorCount) -}}
+{{- $hotelOpen := ne $event.hotel.blockOpen false -}}
+{{- $hotelBlockFaq := "Our connected Embassy Suites room block is $145/night ($0 resort fee) with free parking and free made-to-order breakfast." -}}
+{{- $hotelBlockAttendeeFaq := "Yes. The connected Embassy Suites by Hilton Minneapolis North offers a TTGX room block at $145/night with $0 resort fee, free parking, and free made-to-order breakfast. Book by March 17, 2027 at 12:00 PM CT using code CES90K." -}}
+{{- $hotelBlockDesc := "$145 Embassy Suites hotel block" -}}
+{{- if not $hotelOpen -}}
+  {{- $hotelBlockFaq = "The connected Embassy Suites by Hilton Minneapolis North offers $0 resort fee, free parking, and free made-to-order breakfast (standard rates apply; the discounted block closed March 17, 2027)." -}}
+  {{- $hotelBlockAttendeeFaq = "Yes. The connected Embassy Suites by Hilton Minneapolis North offers $0 resort fee, free parking, and free made-to-order breakfast. Our discounted room block closed March 17, 2027, so rooms are now booked at standard rates." -}}
+  {{- $hotelBlockDesc = "connected Embassy Suites hotel" -}}
+{{- end -}}
+{{- $hostStatus := $event.schedule.hostSubmissions | default "early_open" -}}
+{{- $hostCloseShort := "Early close Jan 22." -}}
+{{- if eq $hostStatus "late_only" -}}
+  {{- $hostCloseShort = "Late submissions open through Mar 19." -}}
+{{- else if eq $hostStatus "closed" -}}
+  {{- $hostCloseShort = "2027 submissions closed." -}}
+{{- end -}}
+{{- $text = replace $text "{exhibitor_count}" $exhibitorCount -}}
+{{- $text = replace $text "{hotel_block_faq}" $hotelBlockFaq -}}
+{{- $text = replace $text "{hotel_block_attendee_faq}" $hotelBlockAttendeeFaq -}}
+{{- $text = replace $text "{hotel_block_desc}" $hotelBlockDesc -}}
+{{- $text = replace $text "{host_close_short}" $hostCloseShort -}}
+{{- return $text -}}

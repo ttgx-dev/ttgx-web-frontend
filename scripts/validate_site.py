@@ -127,12 +127,17 @@ def validate_event_yaml() -> dict[str, str]:
             elif is_active and dt.datetime.now(dt.timezone.utc) > parsed:
                 err(
                     f"data/event.yaml earlyBird.active is still true after deadline {deadline_str}! "
-                    "Run scripts/jan1_cutover.py."
+                    "Update data/event.yaml and data/badges.json to switch to regular pricing."
                 )
 
     for idx, line in enumerate(text.splitlines(), start=1):
         if "http://" in line and not line.strip().startswith("#"):
             err(f"data/event.yaml:{idx}: cleartext http:// URL found")
+        img_m = re.match(r"^\s+image:\s*(.+)$", line)
+        if img_m:
+            img_rel = unquote_yaml(img_m.group(1))
+            if not resolve_asset(img_rel):
+                err(f"data/event.yaml:{idx}: missing asset '{img_rel}'")
 
     return extracted
 

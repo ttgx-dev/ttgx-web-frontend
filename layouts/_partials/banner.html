@@ -2,7 +2,10 @@
 {{- $phaseCfg := index $event.phases $event.phase -}}
 {{- $bannerMsg := "" -}}
 {{- $bannerKey := "banner-closed" -}}
-{{- if and $phaseCfg $phaseCfg.bannerMessage -}}
+{{- if and $phaseCfg (eq $event.hotel.blockOpen false) $phaseCfg.bannerMessageAfterHotelCutoff -}}
+  {{- $bannerMsg = $phaseCfg.bannerMessageAfterHotelCutoff -}}
+  {{- $bannerKey = $phaseCfg.bannerKeyAfterHotelCutoff | default (printf "ttgx-phase-%s-post-hotel" $event.phase) -}}
+{{- else if and $phaseCfg $phaseCfg.bannerMessage -}}
   {{- $bannerMsg = $phaseCfg.bannerMessage -}}
   {{- $bannerKey = $phaseCfg.bannerKey | default (printf "ttgx-phase-%s" $event.phase) -}}
 {{- else if site.Params.banner -}}

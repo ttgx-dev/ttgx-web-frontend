@@ -10,7 +10,7 @@
     <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#travel-and-hotel">
       <strong>Connected Hotel</strong>
     </a>
-    <span>{{ $event.hotel.rate }}, $0 resort fee &amp; free breakfast</span>
+    <span>{{ if eq $event.hotel.blockOpen false }}Connected Embassy Suites · $0 resort fee &amp; free breakfast{{ else }}{{ $event.hotel.rate }}, $0 resort fee &amp; free breakfast{{ end }}</span>
   </div>
   <div class="ttgx-perks__item">
     <a class="ttgx-perks__link ttgx-stretched-link" href="/attendees/#accessibility-and-family-information">

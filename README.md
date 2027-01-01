@@ -42,7 +42,7 @@ hugo --panicOnWarning --gc --minify --environment production
 | `assets/js/` | Hugo-piped scripts (`consent.js`, `conversion-context.js`, `early-bird.js`, `exhibitor-filter.js`, `youtube-facade.js`, `schedule-filter.js`) |
 | `layouts/` | Page templates, shortcodes, `404.html`, and SEO/schema partials |
 | `schemas/` | JSON schemas for `data/badges.json` and exhibitor records |
-| `scripts/` | `validate_site.py`, `new_exhibitor.py`, `optimize_images.py`, and `jan1_cutover.py` |
+| `scripts/` | `validate_site.py`, `new_exhibitor.py`, `optimize_images.py`, and `scheduled_updates.py` |
 
 ## Operational Notes
 

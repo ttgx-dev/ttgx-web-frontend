@@ -58,13 +58,13 @@ Every TTGX badge includes open-play tables and unlimited access to our **1,000+ 
 | **General Event Registration Opens** | **February 26, 2027 · 7:00 PM CT** | [Download `.ics`](/calendar/ttgx-2027-general-reg.ics) |
 | **TTGX 2027 Convention Weekend** | **April 16-18, 2027** | [Download `.ics`](/calendar/ttgx-2027.ics) |
 
-{{< newsletter heading="Get Notified When the Full Schedule Drops" body="Sign up for our monthly newsletter for newly announced events and reminders ahead of the February 17 schedule preview and registration." >}}
+{{< newsletter heading="Get Notified When the Full Schedule Drops" body="Sign up for our monthly newsletter for newly announced events and reminders ahead of the February 17 schedule preview and registration." postScheduleHeading="Get TTGX 2027 Event Updates" postScheduleBody="Sign up for our monthly newsletter for newly added events, exhibitor updates, and reminders ahead of convention weekend." >}}
 
 {{< badge-cta secondaryText="Browse Exhibitors" secondaryLink="/exhibitors/" >}}
 
 ## Want to Host an Event? {#host-an-event}
 
-Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG (no badge required to submit). Hosts who complete **32 eligible player-hours** earn a refund up to a **3-Day Base badge (\$50.00 plus applicable taxes and fees)**. Early submissions close **January 22, 2027** for guaranteed inclusion in the February 17 schedule preview.
+Anyone can propose a board game session, Learn-to-Play, tournament, or TTRPG (no badge required to submit). Hosts who complete **32 eligible player-hours** earn a refund up to a **3-Day Base badge (\$50.00 plus applicable taxes and fees)**. {{< host-submissions mode="events-note" >}}
 
 {{< cards cols="1" >}}
   {{< card title="Host an Event at TTGX 2027" subtitle="See submission deadlines, 32-player-hour badge refund rules, and GM quick-reference." icon="star" link="/host-an-event/" >}}

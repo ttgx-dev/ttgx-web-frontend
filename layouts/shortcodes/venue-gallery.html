@@ -1,8 +1,10 @@
+{{- $hotel := site.Data.event.hotel -}}
+{{- $hotelCaption := cond (eq $hotel.blockOpen false) (printf "Connected %s - $0 resort fee, free parking & breakfast (block closed Mar 17)." $hotel.name) (printf "Connected %s - %s TTGX room block with free parking & breakfast." $hotel.name $hotel.rate) -}}
 {{- $items := slice
   (dict
     "image" "images/venue/embassy-suites-exterior.webp"
     "alt" "Exterior view of the connected Embassy Suites by Hilton Minneapolis North hotel at dusk with covered main entrance and surrounding grounds."
-    "caption" "Connected Embassy Suites by Hilton Minneapolis North - $145/night TTGX room block with free parking & breakfast."
+    "caption" $hotelCaption
   )
   (dict
     "image" "images/venue/heritage-center-carriage-hall.webp"
