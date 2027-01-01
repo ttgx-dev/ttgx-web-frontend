@@ -29,5 +29,5 @@
     "icon" "location-marker"
     "link" $event.links.directions
   ) -}}
-  {{- partial "shortcodes/cards" (dict "cols" 2 "content" (printf "%s\n%s" $card1 $card2)) -}}
+  {{- partial "shortcodes/cards" (dict "cols" 2 "content" (printf "%s\n%s" $card1 $card2 | safeHTML)) -}}
 {{- end -}}
