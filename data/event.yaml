@@ -9,8 +9,7 @@ exhibitorsEmail: exhibitors@ttgexpo.com
 
 # Lifecycle phase state machine:
 # early_bird | regular_sales | schedule_preview | reg_early | reg_open | kbyg_week | live_onsite | post_con
-phase: early_bird
-
+phase: regular_sales
 dates: April 16-18, 2027
 startDate: "2027-04-16T12:00:00-05:00"
 endDate: "2027-04-18T16:00:00-05:00"
@@ -41,18 +40,17 @@ refund:
   nonRefundableNote: "initial Tabletop.Events fees are non-refundable"
 
 earlyBird:
-  active: true
+  active: false
   deadline: "2026-12-31T23:59:59-06:00"
   deadlineLabel: December 31
   savings: "$10"
 
 giveaway:
   active: true
-  currentGiveaway: Sprocketforge
-  currentGiveawayMonth: December
-  nextGiveaway: Planet Unknown
-  nextGiveawayMonth: January
-
+  currentGiveaway: Planet Unknown
+  currentGiveawayMonth: January
+  nextGiveaway: Lunar Rush
+  nextGiveawayMonth: February
 schedule:
   published: February 17, 2027
   publishedTime: "7:00 PM CT"

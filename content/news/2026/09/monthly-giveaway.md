@@ -18,8 +18,8 @@ The earlier you buy your badge, the more monthly drawings you are entered into a
 | --- | --- | --- |
 | Oct 2026 (Nov 1) | *Squirrel Away* | \$30 |
 | Nov 2026 (Dec 1) | *Final Strike* | \$50 |
-| **Dec 2026 (Jan 1)** | ***Sprocketforge*** | **\$70** |
-| Jan 2027 (Feb 1) | *Planet Unknown* | \$80 |
+| Dec 2026 (Jan 1) | *Sprocketforge* | \$70 |
+| **Jan 2027 (Feb 1)** | ***Planet Unknown*** | **\$80** |
 | Feb 2027 (Mar 1) | *Lunar Rush* | \$85 |
 | Mar 2027 (Apr 1) | *Luthier* | \$130 |
 
