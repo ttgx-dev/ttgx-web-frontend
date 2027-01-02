@@ -25,6 +25,12 @@ socials:
   - title: "TikTok"
     link: "https://www.tiktok.com/@deadalivegames"
     icon: "link"
+  - title: "Twitter/X"
+    link: "https://twitter.com/deadalivegames"
+    icon: "twitter"
+  - title: "Discord"
+    link: "https://discord.gg/3c26bUy"
+    icon: "discord"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

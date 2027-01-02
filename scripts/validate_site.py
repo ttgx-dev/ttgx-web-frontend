@@ -41,6 +41,14 @@ APPROVED_CATEGORIES = {
     "Art & Accessories",
 }
 
+# Narrow allowlist for confirmed exhibitor domains that fail TLS handshakes and
+# only serve over cleartext HTTP. Keep this list as small as possible.
+HTTP_ONLY_ALLOWED_URLS = ("http://chesscubes.com",)
+
+
+def is_allowed_http(url: str) -> bool:
+    return any(url == prefix or url.startswith(prefix + "/") for prefix in HTTP_ONLY_ALLOWED_URLS)
+
 ASSET_WARN_BYTES = 500 * 1024
 ASSET_FAIL_BYTES = 5 * 1024 * 1024
 
@@ -80,6 +88,8 @@ def resolve_asset(rel_path: str) -> Path | None:
 def check_https(url: str, context: str) -> None:
     if not isinstance(url, str) or not url.strip():
         err(f"{context}: URL is empty")
+        return
+    if is_allowed_http(url):
         return
     if url.startswith("http://"):
         err(f"{context}: cleartext http:// URL not allowed ({url})")
@@ -283,7 +293,9 @@ def validate_exhibitors() -> tuple[int, int]:
 
         for idx, line in enumerate(text.splitlines(), start=1):
             if "http://" in line and not line.strip().startswith("#"):
-                err(f"{ctx}:{idx}: cleartext http:// URL found")
+                found_http = re.findall(r"http://[^\s\"'<>)]+", line)
+                if any(not is_allowed_http(u) for u in found_http):
+                    err(f"{ctx}:{idx}: cleartext http:// URL found")
 
     exhibitor_count = len(seen_slugs) - sponsor_only_count
     return exhibitor_count, sponsor_only_count

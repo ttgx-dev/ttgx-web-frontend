@@ -34,6 +34,9 @@ socials:
   - title: "Bluesky"
     link: "https://bsky.app/profile/czechgames.com"
     icon: "bluesky"
+  - title: "Twitch"
+    link: "https://www.twitch.tv/czechgamesedition"
+    icon: "link"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

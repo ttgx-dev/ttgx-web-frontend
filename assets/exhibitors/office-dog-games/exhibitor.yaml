@@ -27,6 +27,12 @@ socials:
   - title: "Bluesky"
     link: "https://bsky.app/profile/officedoggames.bsky.social"
     icon: "bluesky"
+  - title: "Twitter/X"
+    link: "https://x.com/OfficeDogGames"
+    icon: "twitter"
+  - title: "TikTok"
+    link: "https://www.tiktok.com/@officedoggames"
+    icon: "link"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

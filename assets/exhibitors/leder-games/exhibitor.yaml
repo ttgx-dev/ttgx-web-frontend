@@ -36,6 +36,9 @@ socials:
   - title: "Discord"
     link: "https://discord.gg/T7RsV88Qbw"
     icon: "discord"
+  - title: "Twitch"
+    link: "https://www.twitch.tv/ledergamesmedia"
+    icon: "link"
 gamesTitle: "Featured Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

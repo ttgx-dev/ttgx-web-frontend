@@ -24,6 +24,9 @@ socials:
   - title: "TikTok"
     link: "https://www.tiktok.com/@testyourconnection"
     icon: "link"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@testyourconnection"
+    icon: "youtube"
 gamesTitle: "Featured Games"
 gamesIntro: "Select the game to visit its official website."
 games:

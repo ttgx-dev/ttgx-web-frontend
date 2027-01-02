@@ -30,6 +30,9 @@ socials:
   - title: "TikTok"
     link: "https://www.tiktok.com/@hallofheroesgaming"
     icon: "link"
+  - title: "YouTube"
+    link: "https://www.youtube.com/@HallofHeroesGaming"
+    icon: "youtube"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:
