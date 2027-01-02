@@ -22,8 +22,11 @@ socials:
     link: "https://www.youtube.com/@OrcaIslandGames"
     icon: "youtube"
 gamesTitle: "Top Games"
-gamesIntro: "Select a game to visit its BoardGameGeek page."
+gamesIntro: "Select a game to learn more."
 games:
   - title: "Symptomatic"
     link: "https://boardgamegeek.com/boardgame/417230/symptomatic"
     image: "exhibitors/orca-island-games/orca-island-symptomatic.jpg"
+  - title: "Shinobi Spy & Supply"
+    link: "https://www.orcaislandgames.com/shinobi-spy-supply"
+    image: "exhibitors/orca-island-games/orca-island-shinobi-spy-supply.jpg"

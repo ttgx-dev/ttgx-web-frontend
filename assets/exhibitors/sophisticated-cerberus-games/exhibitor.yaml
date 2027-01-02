@@ -32,6 +32,12 @@ socials:
   - title: "YouTube"
     link: "https://www.youtube.com/@sophcerb"
     icon: "youtube"
+  - title: "Twitch"
+    link: "https://www.twitch.tv/sophcerb"
+    icon: "link"
+  - title: "Discord"
+    link: "https://discord.gg/6pAhHhvzKq"
+    icon: "discord"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

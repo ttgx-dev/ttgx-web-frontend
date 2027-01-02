@@ -29,6 +29,9 @@ socials:
   - title: "YouTube"
     link: "https://www.youtube.com/@AdamsAppleGames"
     icon: "youtube"
+  - title: "Twitch"
+    link: "https://www.twitch.tv/adamsapplegames"
+    icon: "link"
 gamesTitle: "Top Games"
 gamesIntro: "Select a game to visit its BoardGameGeek page."
 games:

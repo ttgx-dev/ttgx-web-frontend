@@ -2,6 +2,54 @@
 
 How to make common updates to `ttgexpo.com`.
 
+## Branch, PR, and Merge Workflow
+
+1. **Create a new branch from `main`:**
+   ```bash
+   git switch main
+   git pull --ff-only origin main
+   git switch -c <branch-name>
+   ```
+   (For example: `git switch -c update-exhibitor-links`. If you already have uncommitted edits sitting on `main`, running `git switch -c <branch-name>` moves them onto the new branch safely.)
+
+2. **Validate, commit, and push your changes:**
+   - Preview locally if needed with `hugo server -D`.
+   - Run the validator and a production build:
+     ```bash
+     python3 scripts/validate_site.py
+     hugo --panicOnWarning --gc --minify --environment production
+     ```
+   - Stage, commit, and push the branch:
+     ```bash
+     git status
+     git add <files>
+     git commit -m "Describe your change"
+     git push -u origin <branch-name>
+     ```
+
+3. **Cut a Pull Request against `main`:**
+   - Open the PR in GitHub, or run:
+     ```bash
+     gh pr create --base main --fill
+     ```
+   - `.github/workflows/pr-check.yaml` runs automatically to check data validation, a zero-warning Hugo build, SEO invariants, and internal links. For branches in this repo, it also posts a Cloudflare Workers preview URL comment on the PR.
+
+4. **Merge the PR:**
+   - After CI passes and the preview looks good, merge on GitHub and click **Delete branch**, or run:
+     ```bash
+     gh pr merge --squash --delete-branch
+     ```
+   - Merging to `main` triggers `.github/workflows/hugo.yaml` to deploy the live site.
+
+5. **Get back to square 1 on `main`:**
+   ```bash
+   git switch main
+   git fetch --prune origin
+   git pull --ff-only origin main
+   git branch -d <branch-name>
+   ```
+   If the PR was squash-merged and Git refuses `-d`, run `git branch -D <branch-name>` once you have confirmed the PR is merged on GitHub.
+
 ## Adding a New Exhibitor
 
 1. Prepare the images:
