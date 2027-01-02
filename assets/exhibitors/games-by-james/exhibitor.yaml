@@ -1,0 +1,27 @@
+slug: "games-by-james"
+title: "Games by James"
+link: "/exhibitors/details/games-by-james/"
+image: "exhibitors/games-by-james/logo.png"
+editions:
+  - 2027
+booth: ""
+categories:
+  - "Hobby & Strategy"
+  - "Family & Kids"
+  - "Party & Casual"
+subtitle: "Board Game & Puzzle Retailer"
+description: "Games by James is a Minnesota specialty board game and puzzle retailer with knowledgeable staff to help you find the right game for your next game night."
+websiteLabel: "Visit the Games by James website"
+website: "https://gamesbyjames.com"
+bio: |
+  We're serious about fun! Games by James specializes in having a friendly and knowledgeable staff that can help you find the perfect game for your next game night!
+socials:
+  - title: "Facebook"
+    link: "https://www.facebook.com/GamesByJames/"
+    icon: "facebook"
+  - title: "Instagram"
+    link: "https://www.instagram.com/instagamesbyjames/"
+    icon: "instagram"
+  - title: "Bluesky"
+    link: "https://bsky.app/profile/gamesbyjames.bsky.social"
+    icon: "bluesky"
