@@ -33,15 +33,9 @@ How to make common updates to `ttgexpo.com`.
      gh pr create --base main --fill
      ```
    - `.github/workflows/pr-check.yaml` runs automatically to check data validation, a zero-warning Hugo build, SEO invariants, and internal links. For branches in this repo, it also posts a Cloudflare Workers preview URL comment on the PR.
-   - If `main` moves ahead while your PR is open, rebase your branch to keep history linear:
-     ```bash
-     git fetch origin
-     git rebase origin/main
-     git push --force-with-lease
-     ```
 
-4. **Merge the PR (Squash and merge):**
-   - After CI passes and the preview looks good, use **Squash and merge** on GitHub and click **Delete branch**, or run:
+4. **Merge the PR:**
+   - After CI passes and the preview looks good, merge on GitHub and click **Delete branch**, or run:
      ```bash
      gh pr merge --squash --delete-branch
      ```
@@ -52,9 +46,9 @@ How to make common updates to `ttgexpo.com`.
    git switch main
    git fetch --prune origin
    git pull --ff-only origin main
-   git branch -D <branch-name>
+   git branch -d <branch-name>
    ```
-   After a squash (or rebase) merge, `-D` is required because the merged commit has a new SHA on `main`. Make sure the PR is merged on GitHub before deleting the local branch.
+   If the PR was squash-merged and Git refuses `-d`, run `git branch -D <branch-name>` once you have confirmed the PR is merged on GitHub.
 
 ## Adding a New Exhibitor
 
